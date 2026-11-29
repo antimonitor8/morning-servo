@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-29",
+    "weekday": "Sunday",
+    "number": 32,
+    "lead": "",
+    "stories": 0,
+    "readMinutes": 3,
+    "costUsd": 0.0065
+  },
+  {
     "date": "2026-11-28",
     "weekday": "Saturday",
     "number": 31,

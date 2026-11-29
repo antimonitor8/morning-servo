@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-29",
+  "weekday": "Sunday",
+  "sunday": true,
+  "number": 32,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [],
+  "india": [],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
+      "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
+      "source": "Inc42"
+    },
+    {
+      "kicker": "India",
+      "headline": "Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
+      "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
+      "source": "Inc42"
+    },
+    {
+      "kicker": "India",
+      "headline": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
+      "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
+      "source": "Analytics India Magazine"
+    }
+  ],
+  "money": {
+    "rounds": [],
+    "totalUsdM": 0
+  },
+  "playground": [
+    {
+      "headline": "Solar-powered robot jellyfish pulses through the water",
+      "body": "Robert Skinner built a jellyfish robot that stores solar energy in a capacitor bank, then releases it in bursts to drive a cam that flexes silicone arms and shoots the robot upward. The build is designed to look and move like a real jellyfish in an aquarium setting.",
+      "why": "Shows how slow energy harvesting can still produce lively, lifelike motion with the right mechanical design.",
+      "maker": "Robert Skinner",
+      "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Text model makes editable posters via code, not pixels",
+      "body": "Simon Willison used Gemini 4 Neon in AI Studio to generate an SVG poster for a kakapo recovery project, requesting a 1970s graphic design feel. Because the output is code, text and shapes can be edited directly or opened in vector software.",
+      "why": "Code-driven image generation makes designs fully editable, opening a path beyond fixed pixel outputs.",
+      "maker": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison"
+    },
+    {
+      "headline": "FART protocol sends Quake packets over 70cm radio",
+      "body": "Vlastimil Slinták wrote a TCP/IP-style protocol called Fast Amateur Radio Transport, or FART, to run a software-defined radio as a USB network adapter. A 161.7 km link was established using 2 W and Yagi antennas, though Quake III initially worked only as a chat client before updates made gameplay possible.",
+      "why": "Shows hobbyists can build custom packet networks that turn niche radio gear into a real-time gaming link.",
+      "maker": "Vlastimil Slinták",
+      "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Thanksgiving dinner cooked inside modified lava lamps",
+      "body": "Nate Scovill repurposed lava lamp bases with sealed jars to heat turkey, squash, mashed potatoes, apple cider, and pumpkin pie. Aluminum foil insulation helped the bulbs get the jars hot enough to cook, with squash and potatoes coming out particularly well.",
+      "why": "Demonstrates that even unsuitable household objects can be turned into working cooking devices with enough tinkering.",
+      "maker": "Nate Scovill",
+      "url": "https://hackaday.com/2026/11/27/repurposing-lava-lamps-to-cook-dinner/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0065,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 1,
+        "inTokens": 6351,
+        "outTokens": 1910,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 997,
+        "outTokens": 456,
+        "cost": 0.0021,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1426,
+        "outTokens": 171,
+        "cost": 0.0002,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2056,
+        "outTokens": 517,
+        "cost": 0.0025,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 59,
+    "unique": 47,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-11-29T00:15:50.837Z"
+}
