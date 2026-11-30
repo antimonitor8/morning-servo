@@ -1,0 +1,237 @@
+{
+  "date": "2026-11-30",
+  "weekday": "Monday",
+  "sunday": false,
+  "number": 33,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [
+    {
+      "id": "5e8e56494b",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia CEO Jensen Huang to testify before US Congress this week",
+      "takeaway": "Nvidia's CEO will answer questions from US lawmakers about chip sales that may have reached China through middlemen. The hearings could lead to tighter chip export rules and add pressure on Nvidia's leadership.",
+      "deck": "The Nvidia chief faces a private House session Tuesday and a public Senate hearing Thursday.",
+      "body": [
+        "Nvidia CEO Jensen Huang is set to testify before the US Congress this week, first in a private session with three House committees on Tuesday, then in a public Senate Banking Committee hearing on Thursday. Nvidia General Counsel Tim Teter will separately face a closed-door House session on Wednesday.",
+        "Lawmakers plan to question Huang about his relationship with Alice Huang, described as a suspected Chinese spy, and about Nvidia's sale of chips to intermediaries who may have smuggled them to China. Republicans and Democrats have both voiced skepticism about Huang's return as CEO, with questions raised about alleged White House pressure to reinstate him.",
+        "The hearings signal continued US scrutiny of advanced chip exports and their path to China. For companies building AI systems on Nvidia hardware, any tightening of export rules or leadership instability at Nvidia could ripple through the supply chain."
+      ],
+      "why": "Tighter US chip export controls would raise costs and lead times for the GPUs used to train robot foundation models, squeezing data-collection and model-training budgets.",
+      "hard": "It is unclear whether the hearings will produce new export restrictions or remain a political review without concrete policy changes.",
+      "terms": [
+        {
+          "meaning": "A company that buys products from a manufacturer and resells them, sometimes obscuring the final buyer.",
+          "term": "intermediary"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors"
+        ],
+        "task": [
+          "Policy and regulation"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "Rocket, Indian AI app builder, to shut down by December 31",
+      "what": "Rocket, a Gujarat-based AI startup that lets users build apps with simple prompts, told users it will close on December 31. The shutdown follows an investor funding round falling through after co-founder and CEO Vishal Virani suffered a serious medical condition in late September.",
+      "why": "The collapse of a fast-growing AI app builder shows how quickly India's early AI ventures can run out of runway when a key funding round fails.",
+      "who": "Rocket",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+    },
+    {
+      "headline": "Bengaluru startup pairs dogs with AI for cancer screening",
+      "what": "Dognosis uses trained dogs to sniff breath samples for signs of cancer, while AI models read the dogs' behaviour to make the test more consistent. The startup says its method has been validated in a clinical trial published in the Journal of Clinical Oncology.",
+      "why": "It is an early example of Indian AI being used not just in software but in healthcare hardware that tries to make specialised screening cheaper and easier to access.",
+      "who": "Dognosis",
+      "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+      "source": "Analytics India Magazine",
+      "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "UBTech unveils Walker S3 humanoid with 8-hour shifts and 2,070 TOPS",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5",
+      "source": "MLQ.ai"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "GXO sets a 2027 U.S. robot rollout and eyes up to 1,000 Apptronik humanoids",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0VLLUhDd1hTRkUxY043eUk5VmUxMnN2LWp5dzBLSWRLU3Z3VHNBdHZEVnJDLTQ3TTlVTUpQMExCekpSc0k3SHFfQm1WOXZFdko3OVppYWRHUjdKMVp6R1VySHEzN3ZDc2R1cVlPbmxmY2FCTHdQTUJtQkhmelhsalc4UWVMR1VUcDN2ZHYzZXRiUmpNQURBcA?oc=5",
+      "source": "MLQ.ai"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Samsung readies its first humanoid robot for a January CES debut",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkhtX2xyVDJOZ1pJaEJ5djJRbllMai1yZFgyeV9OMTJBX1hlMWNRVkhBQkhJb3piTWxrOFJVQjB0SFNReG92bkFVQWEtYnUyaTNnSXBpWUZLN2U4dHJFRXNuaEc1anRiN1A4RFNVeWRTUDBTTEp0T3ZmNE1WeTYzNUtURG5mLVNJVWNCT3pR?oc=5",
+      "source": "MLQ.ai"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Uber, Nuro Test Driverless Lucid SUVs in SF",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2N6VGxiS3UteXhIdk1IRlB6VklwdGtfamFSR0lvWUZsUTZOUWR1d3ljdFVBMVFZRER6QS16NUZzdmNJVjFZbGp1WFJXWjJYU25GdTJZbUZGQVpQZ1hJOHV2Q0prc2M0ZWJocmt6ZjFUTEdxTUk5TzUxYXVWXzZzZ3V0U0ZwNk1lcUFtakdkc2kwSzdrTnFOZnp2QjZ4YkFvcFdNY3J0aw?oc=5",
+      "source": "Wisevoter"
+    },
+    {
+      "kicker": "AI",
+      "headline": "[WOWTALE Global Weekly #6] Nvidia's CEO Is Back, CrowdStrike Buys Zscaler for $43.9B, and Agent Valuations Keep Climbing",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbndrbHgwZ3VPRVRqeW1ZbEV1TlEwRVc0M2ptdjBGYXlXUWhnRWhNNU84WmV5b0sxc1VxcDRUbC03d3hYV1FTaHRrb3lVWjV3Q3Bv?oc=5",
+      "source": "Wowtale"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "YZi Labs Invested $905 Million in Startups Over Two Years, With Focus on Robotics and Blockchain",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUVEpkMWJyVG1vdmlNMjJzaG52YkRpMG9TWEwyaTJrOUt5SXI2elh6bTQ4bEZPcGF5WEVvNDNnb0pwOUZrYnV6dTRPaDVXUUVEMldfQw?oc=5",
+      "source": "bloomingbit"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "Ripik.ai",
+        "what": "Factory vision AI for robotics",
+        "round": "Funding",
+        "amount_usd_m": 14,
+        "amount_text": "$14M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBFUjQ2dWIxMmN3QV9KdE1RZmktRGd1eVM4NlFxcThOb3UwbUhrb2luNHVDdHYxSHFRYzJjV19jVQ?oc=5",
+        "source": "jawlah.co"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Cybenergy",
+        "what": "Advanced robotics company",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Ekoscan",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXVpalpQRTBEWmNCVExwOE95QVRVX1NaTWxFX2lTb21jOVJNMWxrU1VQLWtBaDctTTY2UDl3eXcyWnhDdjhTLUhFMXBEQWZCdmc0Q1c2TGtydDZaaEgtQ1ZlMGhPRE1nU1owUGFkNFM4TWtCZnRuZWR6THlsckFGTS1HZDdZWWFKc2Ew?oc=5",
+        "source": "MLQ.ai"
+      }
+    ],
+    "totalUsdM": 14
+  },
+  "playground": [
+    {
+      "headline": "GitHub Copilot runs locally on a Raspberry Pi with an AI accelerator",
+      "body": "A step-by-step tutorial shows how to run GitHub Copilot's CLI on a Raspberry Pi 5 with an AI HAT+ 2 accelerator. It uses a local qwen2.5-coder:1.5b model, no cloud APIs, and boots headless. SSH in and ask for code.",
+      "why": "Shows small, private coding assistants can run on modest hardware without cloud dependency.",
+      "maker": "Martin Woodward",
+      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "ESP32 desk gadget gets AI-generated retro display themes",
+      "body": "A Waveshare ESP32-S3 touchscreen becomes a Phosphor desk gadget with clock, weather, radio, and games. AI-generated pixel art recreates VFD, Atari, C64, and Amiga aesthetics. The blackjack game uses accelerometer table knocks for input.",
+      "why": "Demonstrates AI can now generate convincing retro display facsimiles for embedded gadgets.",
+      "maker": "melihkoray",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Maker builds a modern split-flap display from scratch",
+      "body": "Ivan Marchand created a mechanical split-flap display like those once found in airports and train stations. The project avoids hunting for vintage hardware by building a new one from parts. It brings clattering analog charm into a home office.",
+      "why": "New fabrication techniques make classic mechanical displays feasible for individual makers.",
+      "maker": "Ivan Marchand",
+      "url": "https://www.hackster.io/news/taking-a-break-from-pixels-1e1581ed61d7",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Pocket-sized model railroad replaces locomotives with LEDs",
+      "body": "Fun Name Products' Light Rail shrinks a model railroad to a small electronic gadget. Instead of tiny mechanical trains, it uses LEDs to simulate movement. The whole layout fits in a pocket.",
+      "why": "Shows how simplified electronics can capture a complex hobby's fun at a tiny scale.",
+      "maker": "Fun Name Products",
+      "url": "https://www.hackster.io/news/off-the-rails-and-onto-a-circuit-board-bfc6d15618f3",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0098,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 9365,
+        "outTokens": 2498,
+        "cost": 0.0022,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 1,
+        "inTokens": 1106,
+        "outTokens": 403,
+        "cost": 0.0031,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1876,
+        "outTokens": 272,
+        "cost": 0.0017,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1275,
+        "outTokens": 346,
+        "cost": 0.0003,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1672,
+        "outTokens": 480,
+        "cost": 0.0025,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 62,
+    "unique": 60,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Hacker News",
+      "Google News: AI deals",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-11-30T00:15:50.730Z"
+}

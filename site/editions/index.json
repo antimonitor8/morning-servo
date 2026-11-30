@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-30",
+    "weekday": "Monday",
+    "number": 33,
+    "lead": "Nvidia CEO Jensen Huang to testify before US Congress this week",
+    "stories": 1,
+    "readMinutes": 3,
+    "costUsd": 0.0098
+  },
+  {
     "date": "2026-11-29",
     "weekday": "Sunday",
     "number": 32,
