@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-01",
+    "weekday": "Tuesday",
+    "number": 34,
+    "lead": "China restricts exports of certain robots, parts, software and training systems",
+    "stories": 5,
+    "readMinutes": 11,
+    "costUsd": 0.0666
+  },
+  {
     "date": "2026-11-30",
     "weekday": "Monday",
     "number": 33,
