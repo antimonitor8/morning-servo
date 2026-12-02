@@ -1,0 +1,905 @@
+{
+  "date": "2026-12-03",
+  "weekday": "Thursday",
+  "sunday": false,
+  "number": 36,
+  "paper": "The Morning Servo",
+  "readMinutes": 13,
+  "stories": [
+    {
+      "id": "a3c5f8b6ad",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Cognex buys depth camera maker RealSense for about $500 million",
+      "takeaway": "RealSense, which makes 3D depth cameras for robots, has been bought by Cognex for about $500 million in cash. The company gave up plans for a 2026 public listing and will now operate as a unit inside a larger industrial vision business.",
+      "deck": "RealSense turned profitable in 2026 and expected revenue above $90 million before accepting the cash offer.",
+      "body": [
+        "RealSense, which spun out of Intel in July 2025, has been bought by Cognex for about $500 million in cash. The deal closed today. RealSense makes 3D depth cameras that help robots judge distance and detect obstacles. Cognex sells machine vision systems used in factories for tasks like reading barcodes and inspecting parts.",
+        "RealSense had planned a 2026 initial public offering. It turned profitable in 2026 and expected more than $90 million in revenue this year. In a November interview, founder and CEO Nadav Orbach said Cognex approached RealSense rather than the company putting itself up for sale. He said a cash sale gave founders a chance at large payouts they would otherwise have had to wait for.",
+        "Orbach said RealSense will stay together as its own unit and report directly to Cognex CEO Matthew Moschner. Moschner said Cognex had the skills to build depth cameras but not the time to create a product line and developer community. RealSense gives Cognex a place in robotic perception, where cameras must work with moving robots and changing light rather than fixed inspection setups."
+      ],
+      "why": "Cognex is entering robotic perception by buying a profitable depth camera maker, which signals growing industrial demand for sensing on moving robots. For training data work, more depth cameras in warehouses and factories means more real deployments that can produce stereo video of physical tasks.",
+      "hard": "It is not yet clear how much independence RealSense will keep inside Cognex, or whether the payout to founders will slow product decisions.",
+      "terms": [
+        {
+          "meaning": "A type of camera that measures how far away objects are, helping robots sense depth and avoid obstacles.",
+          "term": "depth camera"
+        },
+        {
+          "meaning": "Technology that lets machines see and interpret the physical world, including reading labels, inspecting parts, or spotting obstacles.",
+          "term": "machine vision"
+        },
+        {
+          "meaning": "Initial public offering, the first sale of a company's shares to the public on a stock exchange.",
+          "term": "IPO"
+        },
+        {
+          "meaning": "A company division that operates with its own leadership and product focus rather than being merged into the parent's existing teams.",
+          "term": "business unit"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Industrial automation"
+        ],
+        "task": [
+          "Robotic perception",
+          "Mergers and acquisitions"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/"
+        }
+      ]
+    },
+    {
+      "id": "e053feff5b",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Motional launches driverless Uber rides in Las Vegas",
+      "takeaway": "Motional has started offering fully driverless rides in Las Vegas through the standard Uber app, with no separate download or waitlist. Riders can accept a robotaxi or choose a human driver, and the service will start small before expanding.",
+      "deck": "After a two-year technology overhaul, the Hyundai-backed company is running driverless cars through Uber.",
+      "body": [
+        "Starting Wednesday, Las Vegas riders who book an UberX, Uber Comfort, Uber Electric or Uber Comfort Electric can be matched with a Motional Hyundai Ioniq 5 robotaxi at no extra cost. There is no separate app, waitlist or fixed pick-up point. Riders unlock the car and start the trip through the Uber app, and can decline the robotaxi for a human driver.",
+        "The service begins with a small fleet limited to the Strip, the Downtown District and the Town Square shopping center, with no airport trips yet. Motional said the fleet and service area will expand over time. Inside, a touchscreen shows the route, controls cabin temperature, offers music through iHeartMedia, and supports English, Spanish, French and Korean.",
+        "Motional paused its commercial plans in 2024 after supplier Aptiv withdrew financial support and then cut about 40 percent of staff under a Hyundai-led restructuring. The company rebuilt its driving system around a single AI model that handles everything from sensing the road to controlling the car, replacing a mix of machine learning and rules-based software."
+      ],
+      "why": "The shift to an end-to-end AI stack is the same move many robot makers are making, so this is a real test of whether one general model can handle a messy public street environment. For training-data suppliers, it suggests demand will keep moving toward varied real driving video and less toward narrow, rules-based perception tasks.",
+      "hard": "The fleet is small, the Las Vegas service area is limited, and Motional still faces competition from Zoox, Tesla and Waymo in the same city.",
+      "terms": [
+        {
+          "meaning": "A software system that learns patterns from large amounts of data and is trained to handle a complete task, such as driving, in one piece rather than through many separate rules.",
+          "term": "AI foundation model"
+        },
+        {
+          "meaning": "A design where one AI system takes raw information such as camera images and directly produces the driving actions, instead of splitting the work among many separate modules.",
+          "term": "End-to-end"
+        },
+        {
+          "meaning": "A car that can operate on public roads without a human driver, using cameras, sensors and software to understand its surroundings and decide how to move.",
+          "term": "Autonomous vehicle"
+        },
+        {
+          "meaning": "A taxi-style ride where the car drives itself and no human driver is present, usually booked through an app.",
+          "term": "Robotaxi"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "autonomous vehicles",
+          "ridesharing"
+        ],
+        "task": [
+          "driverless robotaxi service",
+          "end-to-end AI driving system"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+        }
+      ]
+    },
+    {
+      "id": "9c772b408d",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Waymo to use AMD chips for onboard driving computers",
+      "takeaway": "Waymo will put AMD processors in its self-driving cars to handle seeing, planning and control. This gives AMD a foothold in a growing robotaxi fleet as Waymo expands to more US cities.",
+      "deck": "The chipmaker will supply processors for perception, planning and real-time vehicle control.",
+      "body": [
+        "Waymo will use AMD computing hardware inside its self-driving vehicles. The chips handle three jobs: seeing the road through sensors, deciding what to do, and sending commands to the steering, brakes and accelerator. Both companies call it a multiyear partnership.",
+        "AMD is building more chips for cars. In January it released new processor lines that combine a CPU, a GPU and a neural processing unit, the part designed for AI tasks. These chips target in-vehicle systems, industrial automation and autonomous machines.",
+        "Waymo says its driverless ride-hailing service now runs in 15 US cities. It plans to expand across Los Angeles, Nashville, Orlando, San Diego and the San Francisco Bay Area. The companies did not say which AMD chips Waymo will use or how much the deal is worth."
+      ],
+      "why": "Chipmakers are now competing for the computing inside robotaxis and autonomous vehicles. Watching which chip supplier Waymo chooses signals where automotive AI computing is heading and who is capturing that market.",
+      "hard": "Waymo's safety comparison covers only serious crash injuries in its own operating areas, and the companies have not named the specific chips being deployed.",
+      "terms": [
+        {
+          "meaning": "A type of computer processor widely used in cars, PCs and servers. Waymo will use it for general computing tasks in its vehicles.",
+          "term": "x86 processor"
+        },
+        {
+          "meaning": "A chip that combines a CPU, a GPU and a neural processing unit in one package. It is designed for AI and graphics-heavy workloads in cars and machines.",
+          "term": "Ryzen AI Embedded"
+        },
+        {
+          "meaning": "A part of a computer chip built to run AI programs quickly. In a car it can help with sensing and automated decisions.",
+          "term": "Neural processing unit"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Autonomous driving",
+          "Semiconductors"
+        ],
+        "task": [
+          "Autonomous vehicle computing",
+          "Robot deployment"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands"
+        }
+      ]
+    },
+    {
+      "id": "28c6317fa2",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia CEO admits some AI chips reached China despite earlier denial",
+      "takeaway": "Jensen Huang told US lawmakers that some Nvidia chips were diverted to China, reversing his earlier sworn denial. He also said he could not recall basic facts about a key Singapore-based customer.",
+      "deck": "He also said he could not recall how many chips went to the Singapore-based customer Megaspeed.",
+      "body": [
+        "Nvidia CEO Jensen Huang testified for nearly 12 hours before two House committees on Tuesday. He acknowledged under oath that some Nvidia chips had been diverted to China, despite stating in 2025 that there was no evidence of any AI chip diversion.",
+        "Lawmakers pressed Huang on Nvidia's sales to Megaspeed, a Singapore-based customer. He said he did not recall how many chips Nvidia sold to the firm, what due diligence was done, or how much revenue the sales generated. Reuters reported that Megaspeed recorded $13.3 billion in contracts for Nvidia hardware subject to US export controls on China.",
+        "Huang also said he did not recall whether he held an active security clearance or had received required training. He pointed to Nvidia General Counsel Tim Teter as the person responsible for export compliance and customer due diligence. Teter is scheduled to testify on Wednesday."
+      ],
+      "why": "The hearing shows US regulators are scrutinising how advanced AI chips reach China through intermediaries. For robotics and AI companies, this signals tighter enforcement of export rules and more pressure on hardware supply chains.",
+      "hard": "The full transcript has not been released, so the exact scope of chip diversion and what Nvidia knew remains unclear.",
+      "terms": [
+        {
+          "term": "AI chip",
+          "meaning": "A specialised computer processor designed to run artificial intelligence software, such as training large models."
+        },
+        {
+          "term": "Export controls",
+          "meaning": "Government rules that restrict the sale of certain goods, like advanced chips, to specific countries for national security reasons."
+        },
+        {
+          "term": "Due diligence",
+          "meaning": "The background checks a company performs on a customer or partner before doing business with them."
+        },
+        {
+          "term": "Security clearance",
+          "meaning": "Official permission to access classified government information, granted after a background investigation."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI hardware"
+        ],
+        "task": [
+          "Export compliance",
+          "Congressional oversight"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ]
+    },
+    {
+      "id": "2cde33259e",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Accenture and Jio to form new company with 480 million dollar investment",
+      "takeaway": "Accenture and Reliance's Jio are putting about 480 million US dollars into a new company that will sell AI services able to work with limited human oversight. It gives both firms a direct route into autonomous enterprise software.",
+      "deck": "The joint venture will sell AI-led autonomous services built on technology licensed from both parents.",
+      "body": [
+        "Accenture and Reliance's Jio are forming a new company backed by about 480 million US dollars of investment. The aim is to offer AI-led autonomous services, which means software and systems that can act with limited human supervision.",
+        "The new company will combine operating experience from Reliance group companies and technology products licensed to it by Jio and Accenture with Accenture's industry expertise and customer relationships.",
+        "The announcement was reported by YourStory. The source did not give further detail on which industries the autonomous offerings will target or specific product lines."
+      ],
+      "why": "For anyone tracking where demand for robot training data is heading, large service firms moving into autonomous enterprise work signals future interest in data that captures more end-to-end tasks, including physical operations.",
+      "hard": "The source is thin, with no detail yet on what the autonomous offerings will do, which customers they will serve, or how the 480 million dollars will be split and spent.",
+      "terms": [
+        {
+          "meaning": "Software or systems that can carry out tasks with limited human supervision.",
+          "term": "AI-led autonomous offerings"
+        },
+        {
+          "meaning": "A company jointly owned by two or more parent firms for a specific business purpose.",
+          "term": "Joint venture"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "IT and business services",
+          "Telecom"
+        ],
+        "task": [
+          "Autonomous enterprise services",
+          "Joint venture"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings"
+        }
+      ]
+    },
+    {
+      "id": "2ad3ebcebe",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Anthropic says Claude helped solve the Riemann hypothesis",
+      "takeaway": "A claimed solution to a famous math problem was checked by computers in under two days. The proof was written in a machine-checkable language and partly produced with an AI system, but humans still cannot fully follow the reasoning.",
+      "deck": "Mathematicians wrote the claimed proof in Lean, a language that lets computers check arguments step by step.",
+      "body": [
+        "Mathematicians used Lean, a programming language that checks proofs mechanically, to confirm a claimed solution to the Riemann hypothesis in under 48 hours. The work was led by Levent Alpoge at AI company Anthropic, who said the proof was produced together with the company's Claude model. The proof arrived as roughly 17.4 million lines of Lean code, enough to fill about 175,000 computer-checkable modules.",
+        "The Riemann hypothesis is a prize problem about prime numbers. It says the points where a special formula, the Zeta function, equals zero all sit on one straight line. If true, prime numbers would be spread along the number line as evenly as possible. A group at Stanford University quickly posted a rival all-human proof, but it ran to 940 pages and is far from complete; checking it could take years.",
+        "Verification of the AI-assisted proof was unusually fast because the argument was written in a formal language that computers can check step by step. Mathematicians such as Andrew Sutherland at MIT said they unpacked the files and checked all modules in about an hour using roughly 1,000 to 1,500 processing cores. Others confirmed the proof used the agreed statement of the problem and no simplified substitute."
+      ],
+      "why": "This shows a practical path for AI-assisted research where a result is immediately machine-checked at large scale. For a training-data business, the useful signal is the demand for rigorous, machine-checkable outputs and tools that translate dense formal work into readable form.",
+      "hard": "The proof has passed computer checking, but mathematicians have not yet turned it into an argument humans can read and understand, so it may not count as a solved problem under the Clay Mathematics Institute's rules for years.",
+      "terms": [
+        {
+          "meaning": "A programming language that expresses mathematical proofs so a computer can confirm every step is correct.",
+          "term": "Lean"
+        },
+        {
+          "meaning": "A problem about prime numbers whose solution has not been accepted by the wider math community.",
+          "term": "Riemann hypothesis"
+        },
+        {
+          "meaning": "Checks a mathematical argument step by step with software, rather than relying only on human review.",
+          "term": "Formal verification"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI",
+          "Research"
+        ],
+        "task": [
+          "Formal verification",
+          "Scientific research"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/riemann-ai-proof"
+        }
+      ]
+    },
+    {
+      "id": "b8d920698c",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Anthropic Claude to run in customer data centers via AWS",
+      "takeaway": "Businesses can now run Anthropic's Claude AI model on AWS-managed hardware inside their own data centers. The setup is designed so neither AWS nor Anthropic can see the data customers send to the model.",
+      "deck": "AWS AI Factories and Bedrock will serve the model from customer-owned data centers, with data isolated by new Nitro v7 hardware.",
+      "body": [
+        "Amazon Web Services and Anthropic say enterprises can now run the Claude AI model inside their own data centers. The option comes through AWS AI Factories, a managed service where Amazon supplies and runs AI hardware such as its Trainium chips or Nvidia GPUs, plus networking and storage, on the customer's premises.",
+        "A new version of Amazon's Nitro security chip, Nitro v7, isolates customer data so neither AWS nor Anthropic can see prompts, outputs, or uploaded files. AWS says this isolation is a key reason Anthropic agreed to the on-premises arrangement.",
+        "AWS and Anthropic also announced Claude Managed Agents for Amazon Bedrock. This lets companies run Claude-powered software agents on their own AWS infrastructure. The move could help Anthropic compete with open-weight models, which companies can already run on their own hardware without relying on an outside AI provider."
+      ],
+      "why": "For businesses selling training data or foundation models, this shows a path for proprietary models to reach heavily regulated customers who refuse to let sensitive data leave their own facilities. It may also increase demand for data captured inside such secure environments.",
+      "hard": "The sources do not say which customers have adopted this yet, how it performs against cloud-hosted Claude, or what it costs compared with open-weight alternatives.",
+      "terms": [
+        {
+          "meaning": "Systems hosted on a company's own premises rather than in a cloud provider's data center.",
+          "term": "On-premises"
+        },
+        {
+          "meaning": "AI models whose underlying parameters are public, so anyone can download and run them on their own hardware.",
+          "term": "Open-weight models"
+        },
+        {
+          "meaning": "Software that can carry out multi-step tasks, such as booking a meeting, with limited human oversight.",
+          "term": "Software agents"
+        },
+        {
+          "meaning": "Amazon's custom AI accelerator chips, an alternative to Nvidia graphics processing units for training and running models.",
+          "term": "Trainium chips"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Cloud computing",
+          "Enterprise AI"
+        ],
+        "task": [
+          "AI model deployment",
+          "Data security"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Open-source robot training data becomes the second most popular type on Hugging Face",
+      "what": "Hugging Face found that robot motion data was the second most used category of dataset on its platform in 2026, behind only text. Many people are now recording data from their own robots and sharing it online for others to train machines.",
+      "why": "More shared robot data could make it cheaper and faster to teach machines how to move through real spaces.",
+      "who": "Hugging Face",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI",
+      "title": "There’s a lot of open-source robotics data all of a sudden"
+    },
+    {
+      "headline": "AI can now predict how human cells react to drugs and genetic changes",
+      "what": "Google DeepMind released an open model called CellGemma that predicts how cells respond to medicines and DNA changes. It was trained on more than 560 million cell snapshots and can run on an ordinary workstation instead of expensive cloud computers.",
+      "why": "It could help labs screen drug combinations on a computer first, saving time and money in the search for cancer and other disease treatments.",
+      "who": "Google DeepMind",
+      "url": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
+      "source": "Analytics India Magazine",
+      "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies"
+    },
+    {
+      "headline": "A robot learned to keep pulling heavy carts by facing the load during training",
+      "what": "Researchers ran a walking humanoid robot in simulation, pulling a wheeled frame of different weights. A robot trained while dragging a 5 kg frame kept 85% of its commanded speed, compared with 51% after being trained with free hands, and a feedback loop helped it hold speed and path with light loads.",
+      "why": "It could make humanoid robots more useful for moving carts, furniture and other heavy objects in warehouses, hotels or emergency sites.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.00188",
+      "source": "arXiv cs.RO",
+      "title": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads"
+    },
+    {
+      "headline": "One human correction now teaches a robot to repeat a task in new situations",
+      "what": "Researchers stored a human operator's correction as data and replayed it whenever the robot met a similar situation. After one corrected run, a robot's success rate on six tasks jumped from 24% to 68%, matching the result of a much longer training process.",
+      "why": "It would let workers teach robots on the spot without any retraining delay, making fixes cheap and immediate on a factory or warehouse floor.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.00519",
+      "source": "arXiv cs.RO",
+      "title": "MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering"
+    },
+    {
+      "headline": "A robot learns complex kitchen tasks faster when it also predicts how things should feel",
+      "what": "Researchers gave robots tools such as spoons, forks, tongs and chopsticks fitted with touch sensors, then asked them to predict future touch signals together with motion. This raised the average success rate on long, touch-heavy kitchen and assembly tasks from 33% to 83%.",
+      "why": "It could make robots more reliable at cooking, assembly and other tasks where knowing when and how an object is gripped matters as much as knowing where it is.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.00125",
+      "source": "arXiv cs.RO",
+      "title": "SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Azim Premji commits $1.5 billion to new AI and hardware fund",
+      "what": "Wipro founder Azim Premji has committed $1.5 billion from his endowment to Premji Invest's fifth fund. The fund will focus on AI, semiconductor chips, hardware and robotics, and plans to back around 25 companies across early-stage, growth-stage and public markets.",
+      "why": "It is one of India's largest private capital commitments to the underlying infrastructure of AI, including chips and computing hardware, rather than just software applications.",
+      "who": "Premji Invest",
+      "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+      "source": "Inc42",
+      "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund"
+    },
+    {
+      "headline": "Eternal launches Ether, a no-code enterprise AI platform",
+      "what": "Deepinder Goyal's Eternal has launched Ether, a platform that lets employees build apps, workflows and AI agents without coding. More than 3,300 employees across 92 teams have used it since March, and it supports over 1,100 software integrations.",
+      "why": "It shows a large Indian consumer-tech group moving from using AI internally to selling enterprise AI tools, which could shape how Indian companies adopt workplace automation.",
+      "who": "Eternal",
+      "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+      "source": "Inc42",
+      "title": "Eternal Launches Enterprise AI Platform Ether"
+    },
+    {
+      "headline": "Anthropic and Karnataka to partner on AI skills and citizen services",
+      "what": "Anthropic and the Karnataka government announced a partnership to train students in AI skills and improve citizen services. The plan was discussed in Bengaluru by Anthropic's chief global affairs officer and state minister Priyank Kharge.",
+      "why": "It brings a major global AI lab into direct cooperation with an Indian state government, potentially widening access to frontier AI models for public services and education.",
+      "who": "Anthropic and Government of Karnataka",
+      "url": "https://yourstory.com/2026/12/anthropic-ktaka-govt-to-partner-to-train-students-in-ai-skills-boost-citizen-services",
+      "source": "YourStory",
+      "title": "Anthropic, K'taka govt to partner to train students in AI skills, boost citizen services"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "SpaceX could spend $19B a year on Nvidia chips for its orbital data centres",
+      "url": "https://techfundingnews.com/spacex-could-spend-19b-a-year-on-nvidia-chips-for-its-orbital-data-centres/",
+      "source": "Tech Funding News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "NVIDIA Unveils Nemotron 4, Vera Rubin Ramps to 1,000 Racks a Month",
+      "url": "https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Pune-Based Unbox Robotics Partners with Germany's BUDDE Group to Expand in Europe",
+      "url": "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Enchanted Tools enters liquidation, seeks buyer",
+      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "Premji Invest",
+        "what": "Investment firm's AI fund commitment",
+        "round": "Funding",
+        "amount_usd_m": 1500,
+        "amount_text": "$1.5B",
+        "lead": "Azim Premji",
+        "india": true,
+        "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+        "source": "Inc42"
+      },
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "Discovery Loop",
+        "what": "AI startup founded by Jeff Dean",
+        "round": "Seed",
+        "amount_usd_m": 1200,
+        "amount_text": "$1.2B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+        "source": "Reuters"
+      },
+      {
+        "i": 2,
+        "sector": "robotics",
+        "company": "RealSense",
+        "what": "Depth camera and vision maker",
+        "round": "Acquisition",
+        "amount_usd_m": 500,
+        "amount_text": "$500M",
+        "lead": "Cognex",
+        "india": false,
+        "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 3,
+        "sector": "ai",
+        "company": "Accenture-Jio JV",
+        "what": "AI-led autonomous enterprise offerings",
+        "round": "Funding",
+        "amount_usd_m": 480,
+        "amount_text": "$480M",
+        "lead": "Accenture and Jio",
+        "india": true,
+        "url": "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
+        "source": "YourStory"
+      },
+      {
+        "i": 10,
+        "sector": "ai",
+        "company": "Eon",
+        "what": "Enterprise data infrastructure for AI agents",
+        "round": "Funding",
+        "amount_usd_m": 250,
+        "amount_text": "$250M",
+        "lead": "Georgian",
+        "india": false,
+        "url": "https://techfundingnews.com/eon-raises-250m-at-7b-valuation-led-by-georgian-as-it-moves-from-cloud-backup-into-ai-agents/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 11,
+        "sector": "robotics",
+        "company": "Remedy Robotics",
+        "what": "Robotics company, Australia",
+        "round": "Series B",
+        "amount_usd_m": 62,
+        "amount_text": "$62M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFg1RE92c29vbGJLa2tKd0loNlNDU0tMYjlRaTJKNzYzT3VRUno4NXVLaUhtOS10RWo5SFFjV2dia0t3WUxNM0FPRUd0ZzloY1VhVm1XZXptU0R6cm5aOHJFVGYwbFVhRnJXbTdvUlNHMkhKRGpSSkg2aENJWW1JWmJ3VjBlTW05WTBHRFMtWUJBUQ?oc=5",
+        "source": "Healthcare Today"
+      },
+      {
+        "i": 29,
+        "sector": "deeptech",
+        "company": "LionVolt",
+        "what": "Graphite-free batteries",
+        "round": "Funding",
+        "amount_usd_m": 33.5,
+        "amount_text": "€31M ($33.5M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0lIMGlfTWxtbHc2Y3l3VmtLRmxKQW9zYTBvdWZtQzV1cTlKVC1CSEpsT2dsUWlla01GZmMwNHotQzFZdk0tSGtQVkNVc2M1R2NvcEgzMi1pQXEtbkItVnVtMlc4WTVxQUxydmRFVEJ1ZVh1NlFmeVY0UzBGZUJoNUJZa1pjelRERmd1N1pILVBYSC1tV1lVcnM4ZEJsOW56T25CMG90djF2YmtReE93d0ZBblpQQWFnRFZEX1FuQWdoU19vR3JTNzZXdEEwSXpVS0pUYm1tSGtjTlIyd0E?oc=5",
+        "source": "Google News: robotics deals"
+      },
+      {
+        "i": 23,
+        "sector": "deeptech",
+        "company": "Rangsons Aerospace",
+        "what": "Aerospace, defence technology",
+        "round": "Funding",
+        "amount_usd_m": 19.3,
+        "amount_text": "₹170 Cr ($19.3M)",
+        "lead": "ValueQuest Tristar Fund",
+        "india": true,
+        "url": "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566",
+        "source": "Entrackr"
+      },
+      {
+        "i": 13,
+        "sector": "deeptech",
+        "company": "Prithwish Kundu drone engine startup",
+        "what": "High-speed drone engines",
+        "round": "Funding",
+        "amount_usd_m": 14,
+        "amount_text": "$14M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUVAzVEQ0UVRXWXZaMXNoTXZNTnB0bm9IOER1aFI5NGlSSlp5YXJ4ZW5jWF9LUXBPQllnN0ttS3ZpWEJURko0bkNUd0FzWFdSc3VvbFBvdTRybmZrQzAtWnYybTVsWVgtaWFqb2x5OFR6dmNCYTJqS1RRRGhIMVYwTUZVVWQwbTNaNVQxSEdLUWpCVjV1eG5oSkhyOUZNUXd0VmVjanMwRF83OWhtRUxxYXdUcXFneTl0WEF0bVh2dkhvRXItZmx2X1dpRGR3RGpPZk9oR0NYZ0VjNE53dVpJeFJBa28ta2tvZ2lNUzByU3YxdDlwbGfSAfsBQVVfeXFMT3EwRTJVelphekVlampUWWJXWXVnVFZtTWQzMWZPbHJrdHdHdm1Ob2pUR2tfVjVBWVJCX3hoWWhmN1l4eUp4Nk1XaTBBN0FGWDFPcldCMTlqby1RYXRjZHRVMXVsU2N1UVU5TEM1YS1OdXBGbVFFVncyWDQ0cV9qNlBrQzZCM2VUdWI2dkNudWlXTkpGNVJTR0ZxdkFGNlRmaXRrYUVSQWJEZmJrRzNYSzBxUHhWWk9yakNrZktjbE9zTjJkenlLZFBMeUphZ0gxY0p4TllSZ296cUxzbDZTbFd5NHczUTg4X1dJc1l3OUdGZmtRdFE3X3RnT3M?oc=5",
+        "source": "Moneycontrol.com"
+      },
+      {
+        "i": 21,
+        "sector": "robotics",
+        "company": "ANRA Technologies",
+        "what": "Airspace management for drones",
+        "round": "Funding",
+        "amount_usd_m": 10.3,
+        "amount_text": "$10.3M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHhrVlJCSmxVNGhCUFpZRTVOZktoT3Bid2VobjFrUG5zRk9jTVpZUDNXdFB4ek10RU94Z1QwaWJNZDV6dl9jTThVS2FkbUhIdTAzNXc1a1dVMEVROHJIWTQwbkxYa0h4akc2WUlOaVluZld4c1B1R3JzTV8yMWdlQ3dlcVVhQQ?oc=5",
+        "source": "Dronelife"
+      },
+      {
+        "i": 25,
+        "sector": "robotics",
+        "company": "Urban Ray",
+        "what": "Drone delivery",
+        "round": "Early VC",
+        "amount_usd_m": 9.1,
+        "amount_text": "€8M ($9.1M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDF0aGR6QUVxRW1PdG1Fd1IySzh5LUJ1Q0x0M2QwVnY4SFp5QjlhWVhBUUlnaXZKVktsdXZSMnpqbFlFcWptRkgtcmNZOW03N3ktb0NfVmJKd0IwdUh4bTdtTmFpSWFuRjVhSndsZVkwaGMxdjZEN2ZUaEluTEZVRVJza3YybzM3d1ZmWm14SU0wWFNzZ3IwM0R3?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 18,
+        "sector": "robotics",
+        "company": "Applied Impact Robotics",
+        "what": "Oil tank inspection robots",
+        "round": "Series A",
+        "amount_usd_m": 5,
+        "amount_text": "$5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanlyS1lnTWdOY1FpMTBFUV9DcnRkUlNSSGtGMldtcmdsZU42Qng3Z2JtN3kydVdNM3BDb014Y3NLOHFPc3NQb3RKUHg0OThrR0VDNXpCeGJYd3RjQjhRb1Y5cUxEMGt6X2pVVVc2TXFpYUt6RC1MVzB3VmxIYjZKQUotSms5d2pKOFppd0NEbWRNdGJkcko2XzY3ODRkd3ZaZTg4am1VejcwVWNWMDM4Z3R3TQ?oc=5",
+        "source": "Pulse 2.0"
+      },
+      {
+        "i": 22,
+        "sector": "robotics",
+        "company": "Zero Industries",
+        "what": "Drone navigation",
+        "round": "Funding",
+        "amount_usd_m": 3.5,
+        "amount_text": "€3.2M ($3.5M)",
+        "lead": "Expeditions",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMTZGbGxfZFlYd3p1R0dHYkxCNTZjSkNxai1leG1aWHdrZFZZbGFsd0p2OUMzOXJud2pmaVlSYWwzeHZuQWtsZTZVbDJTc0hwczE2X0ZZdmNST0o0bmdWQUZXdV81YUJpTVotUmJJbDdZTHBHZHg4U2lKTG1Uc2xMeDM5cVk4OTNHZHpjam84MmNSaUt2aVFvT2dXNWJoQ09xLWxQY0VYTTBLMUQwWVA3ZFhpNXVnOG1KSm1fTU11RXE2eDJUZ0g3dU1B?oc=5",
+        "source": "The Recursive"
+      },
+      {
+        "i": 27,
+        "sector": "deeptech",
+        "company": "Caelus Space",
+        "what": "Satellite AI infrastructure prediction",
+        "round": "Pre-Seed",
+        "amount_usd_m": 3,
+        "amount_text": "$3M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 26,
+        "sector": "robotics",
+        "company": "MoveEz",
+        "what": "Robotaxis for snowy roads",
+        "round": "Seed",
+        "amount_usd_m": 2.36,
+        "amount_text": "$2.36M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3lhbnZLVXYxdEZYVE5pQS0xekVNR3c1MFNGYy1pYTNpb29tdjkyRk5SOTJidU15ejNfN0FXYzdkdFZXVkNTYmZydl9sR2ptODNXdHFDUDlBYjh4RC1nSm1Vd2ZlUG9ZOE1hNXVyeEVYOHU3Qk0zRWRTc3k3YThpQ2Rfa2hEd3U3cHNaMmhQNzFCdk5KYnF1Y2Y5RG5taHlYVVE?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 31,
+        "sector": "ai",
+        "company": "Raison",
+        "what": "AI adoption software",
+        "round": "Funding",
+        "amount_usd_m": 2.2,
+        "amount_text": "€2M ($2.2M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlJybWNGcTB4V2ZPb2RQWkl5TlFSMU9SMTNpaWZZUVVkMktJWmVQS2VfQXlTb0thbEFjcklZNEFMVC1waWRjNUlsR0NoaGlpWDJoOGdfR092N1VWWnhVQzVEMXZmc3N4UkN4Y3NObzkyNEo2SE9Zb2tiNnVhcFJ6MWV3?oc=5",
+        "source": "Wisevoter"
+      },
+      {
+        "i": 41,
+        "sector": "robotics",
+        "company": "Caddis Technologies",
+        "what": "Autonomous water technology",
+        "round": "Funding",
+        "amount_usd_m": 1,
+        "amount_text": "$1M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYldET2dyeGFtb0RyTzZla2pMRl9JWVVjTjJpcHJkTkkzQ0JyQUVZRmkwQkJjM1pTNnRNSTFwRVQwRl9LaE9HZGdqQ3lIelZKTDkwNDlwa3FIc1hXdWRMdjI4NFZHRkdtbmJKRS1MQ0k5M0hteDd3czB3bzhiM2tSRGNJazBYeE0?oc=5",
+        "source": "www.golfdom.com"
+      },
+      {
+        "i": 35,
+        "sector": "deeptech",
+        "company": "HandyPanda",
+        "what": "Construction materials quick commerce platform",
+        "round": "Seed",
+        "amount_usd_m": 0.85,
+        "amount_text": "₹7.5 Cr ($0.85M)",
+        "lead": "Stargazer Fund",
+        "india": true,
+        "url": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund",
+        "source": "YourStory"
+      },
+      {
+        "i": 42,
+        "sector": "ai",
+        "company": "Aptly",
+        "what": "AI driving testing",
+        "round": "Funding",
+        "amount_usd_m": 0.5,
+        "amount_text": "€500K ($0.5M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaVJnXzhRVUFGTXJFWVBuTjF6VERONFNjU2lqTmwteU5ZLVZTZnpuZ3J0Y3pBalVsbXM3VFdpM3ItSVhRNUxCNzRVajFSSUlZeDg2TmxhSmk2aFhodTBGVUs4WWFSRkJ2OThKRHlOcWdiMzFqalpRQkR4MEtZVzBsamtpOUFvSUgtY1lxampB?oc=5",
+        "source": "IO+"
+      },
+      {
+        "i": 12,
+        "sector": "robotics",
+        "company": "Orchard Robotics",
+        "what": "Agricultural robotics",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "John Deere",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40OXljU1JuNnZCYjRoTC1iSS1CdE9wR0R6RDUtREZrU0tJTXlFTlFRTlA0d0FBSXBkZ1RNSGJiMmNHWlJBNTRKNnl5NVFkdkpMbERPanVZTl8zMWx5dVF4Wm9XQ1FiVVFpSXc?oc=5",
+        "source": "Hort News"
+      },
+      {
+        "i": 28,
+        "sector": "robotics",
+        "company": "Aero Velocity",
+        "what": "Drone technology and services",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Ucommune",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUDNqd0xSRWhMRWNVU0lQZ21QMXF6d09DTmhEWFRNLXBxYXpoWEt5UmNzbllUMzVVQkZFSzVnQnBpd0dQUnh1d0Q3Q2lBWC0xWW91blRIS1VsWkVzU2gzX1l3UTRHbXV4TjQ4VlBZUktyVlF3a3FOSHE3aldZUkF5dTIzZk1QOEZYMDZVZ0dIYjRXVUR1ckR1c1d5aXhqQzI3WVJfb2JTQmozWU83NW53NkZhcmh2UGJsblcyWnM5SzR3QXBnT2lRSTdvUXpaOV83TGQ2OUVBMNIB3AFBVV95cUxQTmo1UE1hSnk4SFZ1QlVBNUFuWExuMUtiU1E0a0Y3Nzdmdkg3T3RocE1vcHJaR2w1UGZXcUxSYjhhVkQ1Q1FJNEhOZ1o0N2NrcHFDNXJPSzY4SnNDcjI0NFFmR3VYYllsMXlPaUgtRHZ3eHpLblNXUmZMeFY3M3MzTFUzYVFrbzVpNUxZbkZPbUVrcGF4ZXB4MVdQckZRcW11eWRONThiSHBPcW1NcDhPSFlsVlBVUlBLTEJxQzRsb2xGUkRCYlJzMmk0dHB2bU5VblZ5YUJsS1RnRGhF?oc=5",
+        "source": "The Manila Times"
+      }
+    ],
+    "totalUsdM": 4097
+  },
+  "playground": [
+    {
+      "headline": "Meta's pocket-sized AI companion goes on sale",
+      "body": "Meta's new Tamagotchi-like device, Charm, is now on sale for $299. It pairs with the Muse AI assistant and lets users talk to customizable cartoon personas. The device is roughly the size of a stopwatch and can be worn or carried.",
+      "why": "A standalone AI gadget that people actually carry around, rather than just another phone app.",
+      "maker": "Meta",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "headline": "DIY synth teaches music theory with seven-note chords",
+      "body": "The TYPE-2 is a budget polyphonic synthesizer built around an ESP32-S3 and a capacitive touch keyboard. It plays up to seven voices at once and includes USB MIDI, so you can plug it into other gear. The build is open source and the explainer walks through sound synthesis basics.",
+      "why": "A cheap, hackable instrument that lowers the barrier to experimenting with chord voicings.",
+      "maker": "alxdreee",
+      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "One ten-dollar board emulates fifteen retro computers",
+      "body": "A $10 LILYGO ESP32 VGA board can emulate over 15 classic computers, from the Apple II to the ZX Spectrum and Macintosh Classic. It runs emulation on bare metal with a PS/2 keyboard and mouse, plus VGA video out. Files are available for anyone to try.",
+      "why": "A tiny, cheap microcontroller can now stand in for a shelf full of vintage hardware.",
+      "maker": "Fernando",
+      "url": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Old Jeep learns new tricks with a dev board upgrade",
+      "body": "A 1994 Jeep Cherokee gets modern conveniences without losing its old-school soul. Muhammad Zulali added some newer comfort features to the classic 4x4 using a handful of development boards. The details are still emerging, but the goal is blending simplicity with updated tech.",
+      "why": "Shows how accessible hardware can bring older machines up to date without replacing them.",
+      "maker": "Muhammad Zulali",
+      "url": "https://www.hackster.io/news/teaching-an-old-jeep-new-tricks-bd76efce04e7",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 1,
+        "label": "Cognex buys RealSense depth camera maker"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 3,
+        "label": "Pune's Unbox Robotics expands into Europe with BUDDE"
+      },
+      "headline": "Mount depth cameras on Indian parcel-sorting robots and sell the paired robot-plus-human footage as warehouse handling data",
+      "body": "Cognex buying RealSense means depth cameras, which measure how far away each point in a scene is, will spread across factory and warehouse robots. Unbox Robotics runs parcel-sorting robots in Indian warehouses, where human workers still load, unjam and re-route parcels beside the machines. A data company could fit these sites with fixed depth cameras and give workers chest-mounted stereo cameras, then record the same sorting floor from both the robot's view and the worker's view, labelling every moment a person steps in to fix a robot.",
+      "who_pays": "Warehouse robot makers such as Unbox and robot foundation model labs that need examples of humans recovering from machine errors.",
+      "data_needed": "Time-synced depth camera feeds from sorting robots, egocentric stereo video from floor workers, and logs of robot faults and human interventions with signed site and worker consent.",
+      "why_fail": "Warehouse operators and Unbox may refuse to share footage of their floors and failure rates, treating it as commercially sensitive."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "Cognex paying about $500 million for RealSense proves that depth cameras will be the key sensor for the coming wave of mobile robots.",
+      "against": [
+        "Many robot makers, Tesla among them, are betting that ordinary color cameras plus AI models can estimate depth well enough, which would shrink the market for dedicated depth hardware.",
+        "RealSense revenue of about $90 million is small, so the price may reflect Cognex buying a known brand and engineering team rather than proof of strong robot demand.",
+        "Cognex mainly sells fixed inspection cameras to factories, and moving that culture onto humanoids and mobile robots, where buyers want cheap chips from phone-style supply chains, may prove hard."
+      ],
+      "bets_otherwise": "Camera-only robot and driving teams such as Tesla, plus low-cost Chinese stereo camera makers like Orbbec, are betting that depth hardware becomes cheap and commoditised or unnecessary.",
+      "settle_it": "Count how many new humanoid and mobile robot models shipping in 2027 include a dedicated depth camera, and what share of those use RealSense."
+    }
+  },
+  "cost": {
+    "usd": 0.0659,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 5,
+        "inTokens": 34921,
+        "outTokens": 9051,
+        "cost": 0.008,
+        "models": {
+          "anthropic/claude-haiku-5.5": 5
+        }
+      },
+      "write": {
+        "calls": 7,
+        "inTokens": 13020,
+        "outTokens": 3931,
+        "cost": 0.0128,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 7
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 3793,
+        "outTokens": 406,
+        "cost": 0.0066,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5655,
+        "outTokens": 660,
+        "cost": 0.0012,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 4564,
+        "outTokens": 2353,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1985,
+        "outTokens": 509,
+        "cost": 0.0046,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3470,
+        "outTokens": 859,
+        "cost": 0.0311,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 267,
+    "unique": 214,
+    "feeds": 29,
+    "failedFeeds": [
+      "Crunchbase News",
+      "Import AI",
+      "r/robotics",
+      "r/LocalLLaMA"
+    ]
+  },
+  "generatedAt": "2026-12-02T21:35:46.492Z"
+}
