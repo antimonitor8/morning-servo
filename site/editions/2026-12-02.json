@@ -1,0 +1,847 @@
+{
+  "date": "2026-12-02",
+  "weekday": "Wednesday",
+  "sunday": false,
+  "number": 35,
+  "paper": "The Morning Servo",
+  "readMinutes": 11,
+  "stories": [
+    {
+      "id": "05b11dbe11",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Proception ships $65,000 two-armed research robot built around dexterous hands",
+      "takeaway": "Proception started selling a $65,000 upper-body research robot with two dexterous hands and a glove for collecting human demonstration data. It is aimed at researchers and industrial teams working on two-handed manipulation skills.",
+      "deck": "The robot's tendon-driven hands make up about 77 percent of its price.",
+      "body": [
+        "Proception, a Mountain View, California startup, began shipping the Pro-1, a two-armed upper-body research robot priced at $65,000. The price includes two ProHand Gen 2 dexterous hands, which the company sells on their own for $50,000. The robot sits on a non-motorized wheeled stand and can be moved between workstations.",
+        "The Pro-1 has 59 degrees of freedom, meaning 59 independently movable joints, including 20 joints in each hand. Its fingers are moved by tendon-like cables with motors housed in the forearm. Proception says the current hand has six times the thermal margin of its previous version and has been tested for two million movement cycles.",
+        "The company also sells a sensing glove so people can record tactile data while doing tasks by hand. In one study, Proception reported an average 81.7 percent success rate across three short manipulation tasks using policies, or learned action rules, trained only on human demonstrations. It said collecting demonstrations for one object took about one to two hours, compared with more than ten hours through conventional teleoperation."
+      ],
+      "why": "The Pro-1 packages dexterous hands, tactile sensing and a human-demonstration data glove into one product. That combination points to growing demand for manipulation-specific training data, especially two-handed tasks where first-person or glove-collected examples can shorten data collection time.",
+      "hard": "The demonstrations shown so far were largely teleoperated, and Proception says turning the hardware's capability into reliable autonomous manipulation skills still needs significant work on data collection and model training.",
+      "terms": [
+        {
+          "term": "Dexterous manipulation",
+          "meaning": "Using a robot hand or gripper to move, turn or adjust objects with fine control, similar to how a human hand handles everyday items."
+        },
+        {
+          "term": "Tendon-driven hand",
+          "meaning": "A robot hand whose fingers move through cables, or tendons, pulled by motors placed elsewhere, allowing a more compact and human-like shape."
+        },
+        {
+          "term": "Degrees of freedom",
+          "meaning": "The number of independent ways a robot can move its joints, such as bending a finger or rotating a wrist."
+        },
+        {
+          "term": "Policy",
+          "meaning": "The learned decision-making part of a robot system: given what the robot sees and feels, it chooses what action to take next."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Industrial automation"
+        ],
+        "task": [
+          "Dexterous manipulation",
+          "Robot training data"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/"
+        }
+      ]
+    },
+    {
+      "id": "1d4e632921",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia CEO resigns, then returns, after affair with suspect in China chip probe",
+      "takeaway": "Nvidia's chief executive stepped down after reports linked him to a woman U.S. officials suspect of spying for China and to a company accused of moving chips there. The board then brought him back after the U.S. president intervened, leaving Nvidia's export-control problems unresolved.",
+      "deck": "Huang faces closed-door congressional questioning on December 1 about what he knew regarding Nvidia chips reaching China.",
+      "body": [
+        "Nvidia co-founder and CEO Jensen Huang resigned on November 13 after the New York Times reported an affair with a Megaspeed executive named Alice Huang, a Chinese citizen U.S. officials suspect of sending information to Beijing. Megaspeed, a Singapore-based AI infrastructure firm, reportedly bought $4.8 billion of Nvidia chips over two years.",
+        "U.S. and Singapore authorities had already investigated Megaspeed over suspicions it illegally shared chips with China. The Times later reported another affair with a senior Nvidia executive who reports directly to Huang. Nvidia, Huang and that executive have not confirmed the report. Two weeks after his resignation, the board reinstated him as CEO, following what Semafor reported was a personal call from President Donald Trump urging Huang's return.",
+        "Nvidia is trying to regain trust by creating chief compliance officer and chief security officer roles and by requiring non-U.S. cloud customers to use monitoring software that tracks chip activity. Huang has denied knowing his affair partner was an alleged spy and has argued that restricting U.S. chip sales to China would help competitors such as Huawei."
+      ],
+      "why": "The case shows how personal conduct at a key AI chip supplier can collide with export controls. It may change how Nvidia tracks chips after sale, which could affect buyers of AI hardware and the data-center companies that host robot model training.",
+      "hard": "The Justice Department investigation into Megaspeed is ongoing, and Huang has yet to testify publicly, so it is not known whether any export-control violations actually occurred.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "AI chips",
+          "Data centers"
+        ],
+        "task": [
+          "Export control"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+        }
+      ]
+    },
+    {
+      "id": "4bf7fccf28",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "SpaceX plans to spend $19 billion a year on Nvidia chips for space data centers",
+      "takeaway": "SpaceX and Nvidia revealed a new space-ready computer system for a planned network of data center satellites. If SpaceX hits its 2027 launch target, it would buy about $19 billion of these chips each year.",
+      "deck": "The new Nvidia system packs 72 GPUs and 36 CPUs into a radiation-shielded package built for SpaceX's Starmind satellites.",
+      "body": [
+        "Nvidia announced a new space-configured computer system co-designed with SpaceX, called the Nvidia Kyber Galaxy. It replaces the company's previously announced but never released Vera Rubin Space-1 chips. The system includes 72 Vera Rubin GPUs and 36 Vera CPUs, similar to Nvidia's ground-based NVL72 racks but with extra radiation shielding and fault tolerance.",
+        "The chips in one Kyber Galaxy system would cost about $4 million, compared to $7.8 million for the equivalent ground server. If SpaceX meets its goal of deploying 1 gigawatt of compute per year by the end of 2027, that means launching about 4,500 satellites annually and spending roughly $19 billion a year on chips alone.",
+        "SpaceX has an FCC license requiring it to launch half of its planned one million satellite constellation by 2038. The FCC declined SpaceX's request to waive rules about burning up satellites at end of life, saying the company did not share enough information about alternatives. SpaceX is also planning a ground data center in Texas to test space-optimized GPUs before launch."
+      ],
+      "why": "This signals a major new buyer for AI chips and a new source of demand for space-rated computing hardware. It also shows how large-scale AI infrastructure is pushing beyond terrestrial data centers, which could shift where training and inference compute gets built.",
+      "hard": "It is not clear whether SpaceX can actually build and launch satellites at this scale, or whether its own chip fabrication plant with Tesla and Intel will be ready in time.",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A graphics processing unit, a chip originally built for images that now does most of the heavy computation in AI training and inference."
+        },
+        {
+          "term": "Data center satellite",
+          "meaning": "A spacecraft that holds computers and runs them in orbit, acting like a data center in space."
+        },
+        {
+          "term": "Constellation",
+          "meaning": "A large group of satellites working together as one system, like SpaceX's Starlink internet network."
+        },
+        {
+          "term": "FCC",
+          "meaning": "The US Federal Communications Commission, the agency that licenses satellite launches and radio use."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Space infrastructure",
+          "Semiconductors"
+        ],
+        "task": [
+          "Orbital data centers",
+          "AI hardware deployment"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        }
+      ]
+    },
+    {
+      "id": "32ec22bcd4",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "OpenAI struggles to close reduced $20 billion funding round",
+      "takeaway": "OpenAI cut its fundraising target from $30 billion to $20 billion and lowered its valuation to $1.25 trillion. Investors remain cautious because running the company costs far more than it earns today.",
+      "deck": "The ChatGPT maker has extended the round because it has not attracted enough follow-on commitments.",
+      "body": [
+        "OpenAI is having trouble closing a funding round that it has already shrunk. The company originally targeted $30 billion, then cut the goal to $20 billion and lowered its expected valuation from $1.4 trillion to $1.25 trillion.",
+        "It raised about $11 billion in an initial close in November but has struggled to get enough additional commitments. It has extended the fundraising period. SoftBank, MGX, Sequoia Capital and Andreessen Horowitz are among the participants.",
+        "OpenAI projects revenue of about $35 billion in 2026 and $105 billion in 2027. But investors are weighing that against infrastructure costs and quarterly operating losses estimated at roughly $13.5 billion. SoftBank's own debt is also under scrutiny."
+      ],
+      "why": "This shows investors are tightening their view of AI companies whose costs are still far above revenue. It could signal slower capital flowing to AI infrastructure projects that depend on large external funding rounds.",
+      "hard": "The revenue and loss figures are partly projections or estimates, and OpenAI's accounting differs from Anthropic's, making direct comparisons unreliable.",
+      "terms": [
+        {
+          "term": "Valuation",
+          "meaning": "The total price investors agree a company is worth, used to set the price of new shares."
+        },
+        {
+          "term": "Funding round",
+          "meaning": "A coordinated effort by a company to raise money from a group of investors at one time."
+        },
+        {
+          "term": "Run rate",
+          "meaning": "A company's recent revenue or spending stretched over a full year, used as a quick estimate of its pace."
+        },
+        {
+          "term": "Operating loss",
+          "meaning": "The money a business loses from its main activities before accounting for some financial items such as taxes or interest."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI infrastructure",
+          "Foundation models"
+        ],
+        "task": [
+          "Funding",
+          "Financial reporting"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report"
+        }
+      ]
+    },
+    {
+      "id": "91808a9b19",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia CEO defends China chip sales in congressional testimony",
+      "takeaway": "Nvidia's chief executive told US lawmakers that selling limited chips to China keeps America ahead, while denying any export control violations. The testimony addresses scrutiny over chip diversion and a personal relationship with a suspected Chinese intelligence asset.",
+      "deck": "Huang says restricting US suppliers would give Huawei a protected home market to build competing standards.",
+      "body": [
+        "Jensen Huang, chief executive of chipmaker Nvidia, defended selling AI chips to China in written testimony to the US Congress on Tuesday. He argued that with limits, such sales keep American firms dominant. \"Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours,\" he wrote.",
+        "Huang is also facing questions about Alice Huang, a former executive at Megaspeed whom US officials suspect of spying for Beijing. He denied passing her sensitive information and said he never received a defensive intelligence briefing about her, a formal warning used to alert potential targets of foreign spying. He also said Nvidia complied with export laws and did not sell restricted chips to customers believed to be diverting them to China.",
+        "The hearing continues scrutiny of how advanced US chips reach China. Earlier this week Nvidia added new controls, including tracking requirements, to its chips. Huang conceded not every sale should be allowed, writing that national security must set boundaries, but said within those boundaries America is stronger when US companies compete."
+      ],
+      "why": "Export rules and chip diversion shape which firms can get advanced AI hardware in Asia. If controls tighten, it could shift demand and partnerships across the region, including for robotics firms sourcing compute.",
+      "hard": "The testimony is Huang's account; whether Nvidia chips were diverted or controls breached remains under investigation by US authorities.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "task": [
+          "Export control compliance",
+          "Government relations"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Google's new open model predicts how human cells respond to drugs",
+      "what": "Researchers built an open model that predicts how human cells react to potential medicines, trained on more than 564 million cell states. Collaborating labs used it to identify drugs that made previously resistant tumor cells respond to CAR T immunotherapy, a finding later verified in experiments.",
+      "why": "It could let biologists screen thousands of candidate drugs virtually on an ordinary workstation, making early drug discovery much cheaper and faster than physical trial and error.",
+      "who": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+      "headline": "Prosthetic hand learns to grasp objects on its own",
+      "what": "Researchers trained software to control a prosthetic hand during grasping and manipulation, using camera views and the hand's own sensor readings. In tests with 20 able-bodied participants wearing the prosthesis, it completed tasks between 78.5% and 97% of the time.",
+      "why": "It could reduce the mental and physical effort needed to use advanced prosthetic hands, helping users coordinate multiple joints during everyday tasks.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2611.37972",
+      "source": "arXiv cs.RO",
+      "title": "Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning"
+    },
+    {
+      "headline": "Humanoid robot learns whole-body tasks from one human video",
+      "what": "Researchers built a system that takes a single video of a person performing a task, such as climbing stairs while carrying an object, and transfers the motion to a humanoid robot. On three whole-body pick tasks, the robot succeeded in at least 28 of 30 attempts using only its onboard sensors.",
+      "why": "It could make teaching robots new physical skills much cheaper, since they would learn from one video instead of hundreds of robot demonstrations per task.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2611.39194",
+      "source": "arXiv cs.RO",
+      "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video"
+    },
+    {
+      "headline": "Robotics datasets on Hugging Face grew fifteen-fold in a year",
+      "what": "Hugging Face's semi-annual report found that robotics datasets and evaluation datasets each grew fifteen-fold in a year. Robotics data is now the second most popular dataset category on the platform, behind only text generation.",
+      "why": "A growing pool of shared robot experience data makes it easier for more groups to train physical AI systems, lowering the barrier to building capable robots.",
+      "who": "Hugging Face",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "title": "State of Open Source on Hugging Face: Fall 2026"
+    },
+    {
+      "headline": "Robot test scores swing sharply with small changes to setup",
+      "what": "Researchers showed that a robot model's success rate is not a fixed property but depends heavily on test conditions. For example, two models both succeeded on about 98% of standard test positions, but on slightly different positions one dropped to 22.1% while the other stayed at 89.5%.",
+      "why": "It suggests that published robot performance comparisons can mislead, and that evaluation should report how a model responds to changed conditions rather than a single score.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2611.38676",
+      "source": "arXiv cs.RO",
+      "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Soket AI raises $27 million seed round led by government",
+      "what": "Bengaluru startup Soket AI closed a $27 million seed round, with about $21 million in IndiaAI Mission support, mostly computing and storage resources, and $6 million from Bajaj Finance, Pennant Technologies and Finvolve. It is scaling from a 26.3 billion parameter model toward a 120 billion parameter model expected in early 2027.",
+      "why": "It is one of the clearest tests of India's sovereign AI push to build domestic foundation models, the large general-purpose systems behind modern AI tools.",
+      "who": "Soket AI, IndiaAI Mission, Bajaj Finance, Pennant Technologies, Finvolve",
+      "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+      "source": "Inc42",
+      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model"
+    },
+    {
+      "headline": "Google to build AI hardware integration facility in Visakhapatnam",
+      "what": "Google announced a rack-scale AI system integration facility in Visakhapatnam, Andhra Pradesh, along with a three-year energy programme and Gemini-powered healthcare solutions. The facility will assemble and integrate large AI computing systems at rack scale, meaning entire server racks rather than individual machines.",
+      "why": "It deepens India's role in making and assembling AI hardware, not just consuming foreign-built systems.",
+      "who": "Google",
+      "url": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
+      "source": "YourStory",
+      "title": "Google to build AI hardware integration facility, logistics hub in Andhra Pradesh"
+    },
+    {
+      "headline": "Ixana raises $16 million for wearable wireless chips",
+      "what": "Semiconductor startup Ixana, with most employees in Bengaluru, raised $16 million in equity from investors including Samsung Next and Purdue Innovates. Its chips let wearable devices such as smartwatches and earbuds send data through the human body using electric fields instead of Bluetooth or Wi-Fi, using far less power.",
+      "why": "The technology could make AI-powered wearables more energy-efficient and is an example of India-linked work on physical AI hardware.",
+      "who": "Ixana",
+      "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
+      "source": "Inc42",
+      "title": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables"
+    },
+    {
+      "headline": "Persistent and Microsoft launch agentic AI deployment programme",
+      "what": "Persistent Systems and Microsoft launched a Forward Deployed Engineering programme that places Persistent engineers inside client organisations to build AI systems using Microsoft Azure, Foundry, Copilot Studio and GitHub. The work will target multi-agent systems, where several AI agents work together, in HR, finance, supply chain and customer service.",
+      "why": "It signals Indian IT services expanding from outsourcing into hands-on deployment of agentic AI, software that can carry out tasks with less human supervision.",
+      "who": "Persistent Systems, Microsoft",
+      "url": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
+      "source": "Analytics India Magazine",
+      "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Anthropic, OpenAI Propose Guardrails To Preserve Human Control Over AI",
+      "url": "https://inc42.com/buzz/anthropic-openai-propose-guardrails-to-preserve-human-control-over-ai/",
+      "source": "Inc42"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
+      "url": "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "How Generative Bionics built a humanoid robot in six months",
+      "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "An AI chip every 14 seconds: AWS chief details cloud blitz for the agentic era",
+      "url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
+      "source": "YourStory"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference",
+      "url": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
+      "url": "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic Claude Finds Mathematical Weakness in 2 Post-Quantum Encryption Standards",
+      "url": "https://analyticsindiamag.com/ai-news/anthropic-claude-finds-mathematical-weakness-in-two-post-quantum-encryption-standards",
+      "source": "Analytics India Magazine"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 2,
+        "sector": "ai",
+        "company": "OpenAI",
+        "what": "Frontier AI model developer",
+        "round": "Funding",
+        "amount_usd_m": 20000,
+        "amount_text": "$20B (in progress)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "Aries Global",
+        "what": "AI-driven software company rollup",
+        "round": "Debt",
+        "amount_usd_m": 500,
+        "amount_text": "$500M",
+        "lead": "General Catalyst",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "TerraFirma",
+        "what": "Robotic construction bulldozer startup",
+        "round": "Funding",
+        "amount_usd_m": 290,
+        "amount_text": "$290M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0E4cXVlLVhEa0FyS2hyMG9hRWIzMDNZcmNzc0VEMFZsMHF1YldnT1MtNUt6WHdmUjU4RFc1cTMzNWxxQnJDZkc4V0JaT1R5cjRFaXVVS0tfLTNiVjZWVDM4VTdETmZFV1dkMExYLTNBaDB5cUFtUmNIcjBUV0hqaXdRQ2h0RFBET0ZNd25Ja2F0V3lzTG1xTndHem84ckdramc?oc=5",
+        "source": "The Business Journals"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "MWM",
+        "what": "Paris app publisher",
+        "round": "Funding",
+        "amount_usd_m": 150,
+        "amount_text": "$150M",
+        "lead": "Agila Capital",
+        "india": false,
+        "url": "https://techfundingnews.com/mwm-raises-150m-app-acquisitions-ai-platform/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 19,
+        "sector": "deeptech",
+        "company": "Quandela",
+        "what": "Photonic quantum computer maker",
+        "round": "Funding",
+        "amount_usd_m": 140.4,
+        "amount_text": "€130M ($140M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techfundingnews.com/quandela-raises-130m-fault-tolerant-photonic-quantum-computing/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "Cenotian",
+        "what": "Lender for factory robots",
+        "round": "Funding",
+        "amount_usd_m": 48,
+        "amount_text": "$48M",
+        "lead": "Plural",
+        "india": false,
+        "url": "https://techfundingnews.com/plural-leads-48m-pre-seed-cenotian-factory-robots/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 20,
+        "sector": "ai",
+        "company": "Reonic",
+        "what": "AI operating system for energy installers",
+        "round": "Series B",
+        "amount_usd_m": 43.2,
+        "amount_text": "€40M+ ($43M+)",
+        "lead": "Lazard Elaia Capital",
+        "india": false,
+        "url": "https://techfundingnews.com/reonic-raises-e40m-series-b-led-by-lazard-elaia-capital-to-bring-ai-agents-to-energy-installers/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 5,
+        "sector": "robotics",
+        "company": "Sunrise Robotics",
+        "what": "AI robot cells for factories",
+        "round": "Series A",
+        "amount_usd_m": 40,
+        "amount_text": "$40M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GdUJVbG9ndVVoekp0eUhERjBBUWJKNG1yQlNLZ01kUkVkOWVoTkZaODUxcXRSR2Zaa3VaSDVkdTEteHJ1T2N5cW9KcjVQc0FpMHJV?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "Soket AI",
+        "what": "Bengaluru AI startup building large models",
+        "round": "Seed",
+        "amount_usd_m": 27,
+        "amount_text": "$27M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+        "source": "Inc42"
+      },
+      {
+        "i": 14,
+        "sector": "deeptech",
+        "company": "Ixana",
+        "what": "Wireless chips for wearables",
+        "round": "Funding",
+        "amount_usd_m": 16,
+        "amount_text": "$16M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
+        "source": "Inc42"
+      },
+      {
+        "i": 34,
+        "sector": "ai",
+        "company": "Ambak",
+        "what": "AI-led construction and business lending",
+        "round": "Series A",
+        "amount_usd_m": 15,
+        "amount_text": "$15M",
+        "lead": "Z47 and Quona Capital",
+        "india": true,
+        "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey",
+        "source": "YourStory"
+      },
+      {
+        "i": 12,
+        "sector": "robotics",
+        "company": "Polarity Surgical",
+        "what": "MRI-guided surgical robot maker",
+        "round": "Funding",
+        "amount_usd_m": 10.5,
+        "amount_text": "$10.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1BIcDNKclNESU5tYV9zUkRFMzdLUEUtVFdveUVPRjN4bWRoNDJNTFc0SzkxUFZXTk1YUGFKQ3lhR3VQQVV3OTFqejlVNUlEWXNLS3VWbUNGUXFuTkFTNXZ2RXJVVDhpUlBhdXN2SDAtbzEtSHNwbUJueThncFVPcDItbVliN242Mk91Y0Q0cnY?oc=5",
+        "source": "Axios"
+      },
+      {
+        "i": 22,
+        "sector": "robotics",
+        "company": "HALI BUTTONS",
+        "what": "Physical AI devices maker",
+        "round": "Angel",
+        "amount_usd_m": 10,
+        "amount_text": "$10M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY19wbG9qM2RPR2s3NGQyZFZobGs0dDlTb2RyY0IwNlRKVkFjR0FDSlV5T3Z3a0dkZ2tTVG1UTjh1dHRESV9SOGF0c1FQdDZmWEFPS1dCQzdTbERjOTV5SENFSno5YXJDd24tbVdKODMzdXBTRkpfejZDRUd2SGdybjRYamotajRDME5xb3Zha1F2ZWZxU1kwag?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 28,
+        "sector": "ai",
+        "company": "Visium",
+        "what": "Swiss AI company",
+        "round": "Funding",
+        "amount_usd_m": 9,
+        "amount_text": "$9M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techfundingnews.com/visium-funding-20m-annual-run-rate-life-sciences-ai/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 25,
+        "sector": "ai",
+        "company": "FoodMarble",
+        "what": "AI gut microbiome breath testing",
+        "round": "Funding",
+        "amount_usd_m": 8.9,
+        "amount_text": "$8.9M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "AgiBot",
+        "what": "Chinese humanoid robotics company",
+        "round": "Funding",
+        "amount_usd_m": 8.3,
+        "amount_text": "60B yuan valuation round (amount undisclosed)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpQmQwRlRvbFZIckpJRldOSUw1MHdYdmdiWWNzTWN2ZFFRX0RDQjF5Rk5zM3M2dWpmU0t3MTRaUGp0Vkh6V2FGRmhoUU0yMHFsMmFPOU5QNFZjUnQxWHR1a1Zn?oc=5",
+        "source": "Global Times"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "Newtwen",
+        "what": "Physical AI inside microcontrollers",
+        "round": "Funding",
+        "amount_usd_m": 7.5,
+        "amount_text": "€7.5M ($8.1M)",
+        "lead": "Future Energy Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDBsaG5rbTZLTGQycXMxVGU1dHk0b3NwMUZDUE9BVkhLYkU4dnVPRlNxWTlvelg3anF1NjNEZEF3eE5uTDczbGh1V1RycWVjOW56NGdfaWhZS2kwZmVEeFdXOG5PX0FlSWFaOEQzOWxSZzV6cTd6eVg5TTY0d0NsUXJtSnJiVDBYU1VQaDVtSmVyWW5HZE1LNnpRT0k1X3o0M1FGa2VoQ1AxUWJtdzlUVmlvNEsxY0xhbEpXcWdBTQ?oc=5",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 27,
+        "sector": "ai",
+        "company": "Veridox",
+        "what": "AI detection of faked insurance claims",
+        "round": "Funding",
+        "amount_usd_m": 6.5,
+        "amount_text": "$6.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techfundingnews.com/veridox-raises-6-5m-ai-insurance-fraud-detection/",
+        "source": "Tech Funding News"
+      },
+      {
+        "i": 32,
+        "sector": "ai",
+        "company": "NeuralGarage",
+        "what": "AI video models for studios",
+        "round": "Series A",
+        "amount_usd_m": 3,
+        "amount_text": "$3M",
+        "lead": "Navam Capital",
+        "india": true,
+        "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+        "source": "Inc42"
+      },
+      {
+        "i": 33,
+        "sector": "ai",
+        "company": "Away AI",
+        "what": "AI-powered travel booking platform",
+        "round": "Seed",
+        "amount_usd_m": 1.1,
+        "amount_text": "$1.1M",
+        "lead": "IndiaQuotient",
+        "india": true,
+        "url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+        "source": "Entrackr"
+      },
+      {
+        "i": 36,
+        "sector": "robotics",
+        "company": "Kathedra",
+        "what": "Robotics innovation startup",
+        "round": "Grant",
+        "amount_usd_m": 0.05,
+        "amount_text": "$50,000",
+        "lead": "NC IDEA",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWkFHVEdtalU1NzZuQVZxOWZWbkREd2stS25pWVNMTXdESkExQUw0alBnZmQ2VjcxSGMxTmtENkxubzBXT0dIa2tyVUtBV2t3MmJRNTZTVl9CNHphSDZHUFB5ZERPNU5SRktJX2ZwY3Rjc3VULTNNRzI0SkR3VDlGYWh3Y3dPRVRLeE5ra0Z4ZThxbzRMNjBjZWxtdlctcHh6ZFo5WDN4M1ltd2lmcHlxcDlyY0FUaVZPY3drR1J5UXlacGhEQk5DaHJGb0VDZ08yblNkWnBR?oc=5",
+        "source": "Textile World"
+      },
+      {
+        "i": 21,
+        "sector": "ai",
+        "company": "Hoop",
+        "what": "AI task manager app",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Superhuman",
+        "india": false,
+        "url": "https://www.alleywatch.com/2026/12/superhuman-acquires-hoop-ai-task-manager-trello-executives/",
+        "source": "AlleyWatch"
+      },
+      {
+        "i": 29,
+        "sector": "ai",
+        "company": "LinkGevity",
+        "what": "AI drug discovery biotech",
+        "round": "Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Salsano Group",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLUdoVE5RVF9kUTRYVnZ3V0ExN3BDbGhHYld2V0NKaHNDMElkSFNsS1QtSHpHMHQ2b1I1YzhMNjl3WE9faEtudnFzS25HRjdpZEJ2c0ZlSjItZ0pQbGFtQzNtOGZhR2YxY214cFlrbnB2LXE5U0FVTGFzZXFvLUF4SE5fd2VBN2VyZ1UybUVtLXRCMlFkVGYzQjJtdldQMmdHX010MnY4aUZQNFdmZ3RXME9NNWY0aXZyQ0ZpVnhxYkhOM3RRZUs5SVFn?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 30,
+        "sector": "robotics",
+        "company": "Injet Power",
+        "what": "Physical AI for energy systems",
+        "round": "Series C",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PUXRSQ0hFOWZKZGhQd0F0dkFZN0FCb2luV1ZjZDFBMGxseEs2UnZGZ2NFZTh3TnRIT19JSjI3c0lGbWEzQWJBMDhsSjI1al94eEZZ?oc=5",
+        "source": "eu.36kr.com"
+      },
+      {
+        "i": 31,
+        "sector": "robotics",
+        "company": "SOTA Boundless",
+        "what": "Robotics startup",
+        "round": "Angel",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVh5NVF0TlM1cDAwQkQ4NUd3b2d2VzFCaHduOVAzWXJNdXFHanItTzMwMWU0TnF0dGFfXzA4MUNZNkJCd3JRZlNzSE9zd0dvMkZaS1RTcHJHZHBEUjdxNjF4ek45a0l0VWJVRVpDVDhSX2pfdXBNRElWZmNfMnBTa0NNSjYyV1Fs?oc=5",
+        "source": "Wisevoter"
+      }
+    ],
+    "totalUsdM": 21334
+  },
+  "playground": [
+    {
+      "headline": "BirdBox logs backyard birds with AI and a 3D-printed birdhouse",
+      "body": "Jim Bruges built BirdBox, an Arduino-powered device housed in a 3D-printed birdhouse that keeps a detailed record of feathered visitors. It uses inexpensive hardware and AI to identify birds without anyone watching.",
+      "why": "Shows how cheap hardware and on-device AI can turn a passive birdhouse into an always-on naturalist.",
+      "maker": "Jim Bruges",
+      "url": "https://www.hackster.io/news/birdwatching-without-the-watching-655a333d3661",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Lumirion is a budget 3D scanner that works in total darkness",
+      "body": "Tyler from the 9nl YouTube channel built Lumirion, a DIY 3D scanner around a Hesai Pandar 40P LiDAR sensor on a rotating platform. A Raspberry Pi 5 records the data and serves a phone-friendly web interface for starting scans and previewing point clouds.",
+      "why": "Brings high-detail LiDAR scanning to hobbyist budgets, with all design files and software shared freely.",
+      "maker": "Tyler from 9nl",
+      "url": "https://www.hackster.io/news/building-a-3d-scanner-on-a-budget-13eb92d622ba",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "ViSiR-Parkour lets legged robots leap through unseen terrain",
+      "body": "Researchers trained a visual policy for legged robot parkour using simulated stereo depth, then transferred it directly to a real robot without fine-tuning. The robot handled varied indoor and outdoor obstacles, and generalization improved as training terrain variety grew.",
+      "why": "Points toward robots that can confidently scramble over unfamiliar real-world obstacles straight out of simulation.",
+      "maker": "Haitong Wang and colleagues",
+      "url": "https://arxiv.org/abs/2611.39105",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "A Commodore 128 gets a second life tracking ships",
+      "body": "Software engineer Ioannis Anagnostopoulos pulled his old Commodore 128 from the cellar and built AIS4CBM, an application that lets the 1980s machine handle maritime tracking data. The project grew out of his professional work with maritime tracking systems.",
+      "why": "A reminder that clever software can make vintage hardware useful for modern data tasks.",
+      "maker": "Ioannis Anagnostopoulos",
+      "url": "https://www.hackster.io/news/a-commodore-that-lives-up-to-its-name-34f536711b97",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 1,
+        "label": "Proception's $65,000 robot built around dexterous hands"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 5,
+        "label": "Bankrupt Character.AI selling user data for $10M"
+      },
+      "headline": "Build a licensing broker that buys glove and hand-demonstration datasets from failed robotics startups, cleans the consent records, and resells them",
+      "body": "Proception's robot comes with a data glove, a wearable that records how a person's fingers move, and that tells us two-handed demonstration data is becoming a product in its own right. Character.AI's bankruptcy shows that when an AI company fails, its data gets sold off cheaply, often with unclear consent. A broker that buys hand and egocentric datasets from struggling robotics firms, checks or renews worker consent, and converts them to one shared format could sell them to robot labs at a fraction of the cost of new collection.",
+      "who_pays": "Robot labs and research groups that buy hands like Proception's and need two-handed demonstration data quickly and cheaply.",
+      "data_needed": "Distressed or orphaned datasets of glove recordings, first-person video and teleoperation logs, each with the original consent forms and recording-setup details.",
+      "why_fail": "Most orphaned datasets will have consent terms too vague to allow resale, and the bad press from Character.AI-style sales could scare buyers away."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "Expensive dexterous hands with touch sensing are where robot manipulation is heading, so demand for fine-grained hand data will rise quickly.",
+      "against": [
+        "The hands make up about 77 percent of the robot's price, which suggests they are fragile and costly to keep running, so most paying deployments may stick with simple two-finger grippers.",
+        "A research robot sold to labs measures what academics want to study, not what factories will buy, and lab buying does not reliably predict commercial demand.",
+        "If each hand has its own tendon layout and sensors, data gathered on one product may not transfer to another, which favors cheap first-person video over device-specific glove data."
+      ],
+      "bets_otherwise": "Warehouse and logistics robot makers that use suction cups and simple grippers are betting the other way, as are humanoid teams that prioritize low-cost hands over high finger counts.",
+      "settle_it": "Repair and downtime records, together with sales outside research labs, for multi-fingered hands over the next 18 months would show whether they leave the lab."
+    }
+  },
+  "cost": {
+    "usd": 0.0727,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 5,
+        "inTokens": 36090,
+        "outTokens": 9465,
+        "cost": 0.0083,
+        "models": {
+          "anthropic/claude-haiku-5.5": 5
+        }
+      },
+      "write": {
+        "calls": 5,
+        "inTokens": 9656,
+        "outTokens": 2715,
+        "cost": 0.022,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 5
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 3536,
+        "outTokens": 579,
+        "cost": 0.0035,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5787,
+        "outTokens": 654,
+        "cost": 0.0035,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 3927,
+        "outTokens": 2297,
+        "cost": 0.0015,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2290,
+        "outTokens": 514,
+        "cost": 0.0051,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3155,
+        "outTokens": 812,
+        "cost": 0.0289,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 262,
+    "unique": 224,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google News: AI deals",
+      "r/LocalLLaMA",
+      "r/robotics"
+    ]
+  },
+  "generatedAt": "2026-12-02T00:16:29.592Z"
+}

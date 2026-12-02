@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-02",
+    "weekday": "Wednesday",
+    "number": 35,
+    "lead": "Proception ships $65,000 two-armed research robot built around dexterous hands",
+    "stories": 5,
+    "readMinutes": 11,
+    "costUsd": 0.0727
+  },
+  {
     "date": "2026-12-01",
     "weekday": "Tuesday",
     "number": 34,
