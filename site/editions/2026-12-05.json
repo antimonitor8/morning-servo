@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-05",
+  "weekday": "Saturday",
+  "sunday": false,
+  "number": 38,
+  "paper": "The Morning Servo",
+  "readMinutes": 9,
+  "stories": [
+    {
+      "id": "42241cbf9e",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Baseten and Cognition each raise $3 billion in busy AI funding week",
+      "takeaway": "Two AI startups raised $3 billion each this week. A robotic construction company also raised $290 million at a $2.9 billion valuation, showing investor appetite for physical-work automation.",
+      "deck": "Baseten and Cognition led the week with $3 billion rounds each, while robotic construction startup TerraFirma raised $290 million.",
+      "body": [
+        "Two artificial intelligence startups raised $3 billion each this week. Baseten, which rents out computing power for AI, is now valued at $30 billion. Cognition, which sells AI tools that write enterprise software, is valued at $78 billion.",
+        "Robotic construction also drew money. TerraFirma, a startup focused on robotic construction, raised $290 million at a $2.9 billion valuation. The Austin-based company is now worth nearly three times its new funding round.",
+        "Other notable rounds included $1.2 billion for Discovery Loop, an AI research startup co-founded by Jeff Dean, Google's former chief scientist. Defense tech firm Covenant raised $500 million. Nuvacore, which designs chips for AI data centers, raised $200 million."
+      ],
+      "why": "Robotic construction funding is rising, and TerraFirma's $2.9 billion valuation signals growing demand for robots that do physical site work. That points to more need for egocentric video and teleoperation data from real construction tasks.",
+      "hard": "Valuations for AI infrastructure and agentic coding startups are rising steeply, but the article does not report revenue or customer counts, so it is unclear whether these prices reflect proven demand.",
+      "terms": [
+        {
+          "meaning": "A company valued at $1 billion or more by investors.",
+          "term": "Unicorn"
+        },
+        {
+          "meaning": "The estimated total worth of a company, based on what investors pay for a share of it.",
+          "term": "Valuation"
+        },
+        {
+          "meaning": "A later-stage investment round; Series G means the company has raised outside money at least seven times.",
+          "term": "Series G"
+        },
+        {
+          "meaning": "AI systems that can carry out multi-step tasks on their own, such as writing and updating software.",
+          "term": "Agentic AI"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI infrastructure",
+          "Robotic construction"
+        ],
+        "task": [
+          "Funding rounds",
+          "Enterprise AI"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "Crunchbase News",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"
+        }
+      ]
+    },
+    {
+      "id": "8a34a115ff",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Cognition Valued at $78 Billion After Raising $3 Billion",
+      "takeaway": "The maker of coding assistant Devin raised $3 billion at a $78 billion valuation. The money will fund AI agents that work alongside engineers and expand the company's software.",
+      "deck": "The new capital will go to AI agents that work with engineering teams and to expanding its software.",
+      "body": [
+        "Cognition, the company behind the AI coding assistant Devin, raised $3 billion in new funding. The round values the company at $78 billion. Analytics India Magazine reported the news.",
+        "Cognition said the money will go toward building AI agents that work alongside engineering teams and expanding its software. Devin is designed to handle coding tasks on its own, rather than only suggesting code as a person types.",
+        "The deal shows how quickly investors are moving into tools that automate skilled desk work. Coding assistants need large amounts of examples of real software work, including video of people navigating code and solving problems, to learn from."
+      ],
+      "why": "Agentic coding tools signal growing demand for training data that shows real sequences of software work, not just isolated code snippets. If these tools expand beyond code into other skilled tasks, buyers may next need egocentric video of those workflows.",
+      "hard": "The source material is only a two-sentence summary, so details of the round, investors, and what the $78 billion valuation is based on are not confirmed.",
+      "terms": [
+        {
+          "meaning": "Software that can carry out multi-step work with less human guidance, such as handling parts of a coding project.",
+          "term": "AI agent"
+        },
+        {
+          "meaning": "A tool that writes or edits code, either by suggesting lines or by completing larger programming tasks on its own.",
+          "term": "AI coding assistant"
+        },
+        {
+          "meaning": "The estimated worth of a company based on the price paid for a share in a funding round.",
+          "term": "Valuation"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI and software development",
+          "Venture capital"
+        ],
+        "task": [
+          "Coding assistance",
+          "AI agents"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn"
+        }
+      ]
+    },
+    {
+      "id": "dde2fffd59",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "OpenAI revenue reportedly stayed flat at $50B as new model sales lag",
+      "takeaway": "OpenAI's yearly revenue was about $50 billion in late November, largely unchanged from two months earlier. A billing error gave subscribers discounts on its newest models, so their launch did not quickly boost sales.",
+      "deck": "A billing mistake gave subscribers discounts on GPT-6.2 models, blunting their launch.",
+      "body": [
+        "OpenAI hit about $50 billion in annualized revenue by late November, sources told the Wall Street Journal. That was nearly the same as two months earlier, meaning growth fell short of the company's projections for the quarter.",
+        "The new GPT-6.2 models launched on November 17. But OpenAI said a billing error incorrectly discounted GPT-6.2 Astra and Sol usage for most users. After fixing it, the company told subscribers they would reach their usage limits faster, which may push heavy users to buy more credits.",
+        "The company is also expanding its advertising business. CFO Sarah Friar said ad revenue on Cyber Monday would annualize to a $3 billion run rate, up from $2 billion a month earlier, though she cautioned that a single shopping day is not a reliable estimate."
+      ],
+      "why": "OpenAI's revenue signals how quickly the core market for AI models is growing. Slower-than-expected uptake of new flagship models may point to weaker near-term demand from customers who would otherwise buy or upgrade subscriptions.",
+      "hard": "Quarterly growth fell short of projections, and the Cyber Monday ad figure was extrapolated from a single, unusually busy shopping day.",
+      "terms": [
+        {
+          "term": "Annualized revenue",
+          "meaning": "A company's revenue over a recent period, often one month, scaled up to show what a full year would look like."
+        },
+        {
+          "term": "Run rate",
+          "meaning": "An estimate of yearly revenue based on a short, recent period, such as one day's sales."
+        },
+        {
+          "term": "Frontier models",
+          "meaning": "The most advanced, newest AI systems a company offers."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI"
+        ],
+        "task": [
+          "Business and finance"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "id": "0e8759300a",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "TSMC adds $100 billion to its Arizona chip factory campus",
+      "takeaway": "TSMC is putting another $100 billion into its Arizona chip plants. This means more advanced chips will be made in the US, which could ease supply worries for AI and robotics companies.",
+      "deck": "The announcement came at a groundbreaking for the site's fifth factory, with Apple, AMD, Broadcom, and Qualcomm executives present.",
+      "body": [
+        "Taiwan Semiconductor Manufacturing Company (TSMC), the world's leading maker of advanced chips, said on Friday it will invest another $100 billion into its chip-making campus in Phoenix, Arizona. The site already has five factories. CEO C.C. Wei made the announcement during a groundbreaking ceremony for the fifth wafer factory.",
+        "The buyers of those chips were also on stage. Apple's Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon all attended and made remarks. Nvidia CEO Jensen Huang was notably absent, according to CNBC.",
+        "TSMC first picked Phoenix for its first advanced US chip plant in 2020, starting with a $12 billion investment. That has since grown to $265 billion, according to the company."
+      ],
+      "why": "More US-based advanced chip capacity reduces the risk of supply shortages for the processors that robot foundation models and AI training pipelines depend on. It also signals that major chip buyers expect sustained demand.",
+      "hard": "The announcement does not say when the new capacity will come online or how much of it will be allocated to AI and robotics customers versus other buyers.",
+      "terms": [
+        {
+          "term": "TSMC",
+          "meaning": "Taiwan Semiconductor Manufacturing Company, the world's largest maker of advanced computer chips for other companies."
+        },
+        {
+          "term": "wafer factory",
+          "meaning": "A plant that makes silicon wafers, the thin round discs that are cut into individual computer chips."
+        },
+        {
+          "term": "advanced chips",
+          "meaning": "The newest, most powerful processors used for demanding tasks like training AI models and running robots."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI hardware"
+        ],
+        "task": [
+          "Manufacturing expansion",
+          "Supply chain"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Robots learn to catch and grip objects moving at running speed",
+      "what": "Researchers built a system that pairs a fast camera feed with a robot control program trained to grasp objects moving on a conveyor belt. In simulations it grasped moving objects with an 87% success rate, while the best previous approach managed 15%.",
+      "why": "This could let robots reliably pick up items from fast-moving conveyor belts in warehouses and factories, where objects often move too quickly for today's robot arms to grab.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.05027",
+      "source": "arXiv cs.RO",
+      "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision"
+    },
+    {
+      "headline": "Robot planning and action stay in sync with new training method",
+      "what": "Researchers trained a robot planner that knows what to do and a controller that acts to double-check each other during learning. In tests, the approach reached a task success level 1.3 times higher than prior methods and made plans that contradicted reality three times less often.",
+      "why": "This could improve robots that follow multi-step home or workplace instructions, helping them notice when a step did not go as planned before giving the next command.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.04415",
+      "source": "arXiv cs.RO",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning"
+    },
+    {
+      "headline": "A robot learns to pick apples with 83% success",
+      "what": "Researchers taught a robot to harvest apples by guiding it through the picking motion hundreds of times. The robot then used separate learned routines for approaching the fruit, touching it, and pulling it free, succeeding in 95%, 88%, and 97% of each phase and 83% of full pick sequences.",
+      "why": "This addresses a real agricultural bottleneck: selective crop picking still requires hand labor, and more reliable robotic harvesting could lower cost and waste for fresh fruit.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.04687",
+      "source": "arXiv cs.RO",
+      "title": "Learning from kinodynamic demonstrations for robotic selective fruit harvesting"
+    },
+    {
+      "headline": "Robot arm adjusts in moments to work better after its camera is moved",
+      "what": "A robot arm learned to locate its own external camera by making a short sweeping motion. After the camera was moved to new positions, the robot still completed tasks at a similar success rate, with no retraining needed.",
+      "why": "This could reduce downtime and reconfiguration costs on factory and lab floors, where cameras get bumped or moved and robot programs usually need to be retaught or adjusted.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.04817",
+      "source": "arXiv cs.RO",
+      "title": "Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation"
+    },
+    {
+      "headline": "Findings show robots need practice with tight-fitting parts",
+      "what": "Researchers tested precise insertion tasks where clearances are smaller than a millimeter. They found that training a robot only on straight-in insertions made success drop sharply as fits got tighter; adding examples of wiggling and force feedback improved performance and reduced contact force.",
+      "why": "This suggests how to train robots for electronics assembly and other tight-clearance work, where small misalignments can ruin parts or slow production.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.04960",
+      "source": "arXiv cs.RO",
+      "title": "FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Unacademy founder raises $11 million for new consumer AI startup",
+      "what": "Gaurav Munjal has raised $11 million for Magic Inc, a new consumer AI venture, at a valuation of $55 million. The round was led by Peak XV Partners with participation from Blume Ventures, Activate and 3one4 Capital.",
+      "why": "It shows established Indian founders and venture funds betting on consumer-facing AI applications rather than only enterprise tools.",
+      "who": "Magic Inc, Peak XV Partners",
+      "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+      "source": "Inc42",
+      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation"
+    },
+    {
+      "headline": "Pune startup raises pre-seed funding for compact nuclear reactor",
+      "what": "IYNS TechSolutions has raised an undisclosed pre-seed round led by Speciale Invest and co-led by Navam Capital. The company is developing SUK-M, a small molten salt reactor that would use a uranium-thorium fuel mix to supply electricity and high-temperature heat to industrial users.",
+      "why": "It is an early sign of private capital moving into advanced nuclear and industrial energy technology, an area India has long pursued through state programmes but not startups.",
+      "who": "IYNS TechSolutions, Speciale Invest, Navam Capital",
+      "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
+      "source": "Inc42",
+      "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "In Depth: After a Funding Frenzy, China’s Humanoid-Robot Makers Face a Freeze",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaG5ldkNVSEhQaGxMeE9ya3hQeDQwRjJBMUVxOEcya19nOWUwM2NCbU1pUi13ZDgyZEFZYkxyaGJmbUZkWU1jNGhLcjJVQ1ViSlNraV8ycFVXQVlEaXFNaUlvZzJ1dFlpVkhxT3MyLU1VVTBaQUxoYzl2VkRNNVJydlhWYVNVX0pzT29wNXlOSWFhb2NHaWxfNFFYWGU4VkZkTGxQbWxOZUpOaDhEcjRJQ2l1QUhhUE14MVhPZnh4WjEwLWlva2d1eA?oc=5",
+      "source": "Caixin Global"
+    },
+    {
+      "kicker": "India",
+      "headline": "Physical AI In India: MeitY Pushes Robotics Innovation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEVzQUdrRE1HcFRmRmRXcC1QWVZSSnBhT2NzWFJ1SkduQkcyWHA2d0JuZFctcDZyeURycjhCUEtyZFFYZHY5YVZCbDVjeDdwY254QXg3amNURmd6aTJxVHgxelR0dG9Pb3daUXJySkI1ZVNOZTFaeXNKRXVRT3VGenA1LU9Fdw?oc=5",
+      "source": "Sarkaritel.com"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Huawei Could Make NVIDIA Irrelevant in China",
+      "url": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Samsung Says It Has Land Secured for 11 US Chip Factories",
+      "url": "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+      "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Tecnalia Launches Sitebot Robot Swarm Project",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzB3cnhuZlBjbUFLZnJ1ZWZyYTAtaVFPQTVqX3JEM2dtbGRoX3BuUDZaQWo5UWRhWDhCbGwydWlMZV9lczB6cEZ4TWl5QWFzNlNzTUoycHp2NjFJSG9YQkc4OUFkLXMxeUhMS2hTYldDcXFqQTV0RE0za0xFLTlpRFB1MFdGSWxlMlkxY0dSQVMwcm8?oc=5",
+      "source": "Wisevoter"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "source": "The Robot Report"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 15,
+        "sector": "ai",
+        "company": "Biotech-AI startups (aggregate)",
+        "what": "Biotech and AI companies funding",
+        "round": "Funding",
+        "amount_usd_m": 15000,
+        "amount_text": "$15B (aggregate)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+        "source": "Crunchbase News"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "Zenity",
+        "what": "AI agent security software",
+        "round": "Acquisition",
+        "amount_usd_m": 700,
+        "amount_text": "$700M",
+        "lead": "F5",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0p5V0FMRWZBUzJrUkdSSEU2TjhCbXZMTFBrWjduZEhKeURySlJURG1tdFFaV2tjZWVhWEZEeXkxdWVMZTM2S1JPV2IzcDdRTnNTdFU0Yzg2YlNuaGhUdEg2Q2piOUZDR1R4SlI4MFRPcm1qc1RZUTB6YlF2WVMzcVFTdmVjRm80anhiQXEzZUlRRWF6MkHSAZYBQVVfeXFMTWdKeVdBTEVmQVMya1JHUkhFNk44Qm12TExQa1o3bmRISnlEckpSVERtbXRRWldrY2VlYVhGRHl5MXVlTGUzNktST1diM3A3UU5zU3RVNGM4NmJTbmhoVHRINkNqYjlGQ0dUeEpSODBUT3JtanNUWVEwemJRdllTM3FRU3ZlY0ZvNGp4YkFxM2VJUUVhejJB?oc=5",
+        "source": "SecurityWeek"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Genesis AI",
+        "what": "Humanoid robot Eno developer",
+        "round": "Funding",
+        "amount_usd_m": 500,
+        "amount_text": "$500M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY09MQzFWVHhSbWdXRExJQXBUbUZUUGlQd3FaVjJjRjRsSjVGUnpCREp6bnZ0NTJiZ3o1UGctWXpFVHg2cWQ2bE85U1BPZ0xtUi1sdTlOZno3ZFpzazlGeTYwTVZuNU1Fek9iUHZlejQ2RU5oY2NSY1lLaWpoSTZpemlkWEVRajNHeDRFbGNTcEprdw?oc=5",
+        "source": "Briefs Finance"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "Panthalassa",
+        "what": "Wave-powered AI compute startup",
+        "round": "Funding",
+        "amount_usd_m": 250,
+        "amount_text": "$250M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjNNOWNUOGRIdXFDaTk1dkd2VWRfcDZUYS14eEoxY2hLNlpIeXk0azlpY0FabHlSSHpwekRsREo3SnlLRmtrNEl1V2xKSHhOZVJZSTFOSVRsYlFTcDZmZ1JqTDN1UDZvUVhTWDYtNGV0cFBVN1lWemVBRzllZ1E1U0FOWl9oWnM3a0ZBZA?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 9,
+        "sector": "robotics",
+        "company": "Elroy Air",
+        "what": "Cargo drone developer",
+        "round": "Funding",
+        "amount_usd_m": 175,
+        "amount_text": "$175M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQTRPWUdGTWI2Smd1ZVNfbk0zZ1UyZ1JzRmc2Tl9FcUxaM25SSTU4VzhDcVNCSDlNaU54TWhrVXM3aFdQODlaaGdPbWozN3JXVVRFUVBRLW1falQyVDRtRGVtdWNvQnMwOGxXWUIybWh0dUZiWmpqZ0IwSUFmbDhtd1lmMknSAYoBQVVfeXFMTjBweHFScXoyQUppQzBRTThvMXdEQThNeUViYk9wT3dwOU5Hb2xwdEVWQkdtWUFHeHVsSV9LeHhGUTZheTREZkdINmdGbW1OQ2RWNnVJc2llOHp4dkFra2VzYlYwcHZLelNLWWwtVWRWZk52VEdiTC0zVm90OVBNWUVwanc3VU9DRy1n?oc=5",
+        "source": "AeroTime"
+      },
+      {
+        "i": 4,
+        "sector": "ai",
+        "company": "Augment",
+        "what": "AI platform for logistics",
+        "round": "Series B",
+        "amount_usd_m": 100,
+        "amount_text": "$100M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUkweURHZzNWUWtmeHZrLWhiUHpJb3RHdVltTGFsbk5LT2l0S0Z5Y2d1N1VqSS14MUcyMWtkeW9nMXozY2J0TjdjRHlfNWxKWUFNSFVISGRhNUYtSFdEd3Vwd2NQM0ZBYS1lNEU3MzFkemhjcVFRSmJ1dzRVS0RrQWFLdlVob1NPVlhRWmVvTlZGakNyQ2NDYXZ2a1NZcnJWMmc?oc=5",
+        "source": "Wisevoter"
+      },
+      {
+        "i": 23,
+        "sector": "ai",
+        "company": "KERNEL",
+        "what": "Internet infrastructure for AI agents",
+        "round": "Series B",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "Lightspeed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 34,
+        "sector": "ai",
+        "company": "Narrative",
+        "what": "AI for compliance reviews",
+        "round": "Funding",
+        "amount_usd_m": 25,
+        "amount_text": "$25M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://www.alleywatch.com/2026/12/narrative-ai-risk-bank-compliance-automaton-fintech-platform-jeff-silver/",
+        "source": "AlleyWatch"
+      },
+      {
+        "i": 13,
+        "sector": "ai",
+        "company": "Magic Inc",
+        "what": "Consumer AI startup",
+        "round": "Funding",
+        "amount_usd_m": 11,
+        "amount_text": "$11M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+        "source": "Inc42"
+      },
+      {
+        "i": 39,
+        "sector": "ai",
+        "company": "Measurem",
+        "what": "Sports AI startup",
+        "round": "Funding",
+        "amount_usd_m": 6,
+        "amount_text": "A$6M",
+        "lead": "Aura Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQME1STlQyS1otNXFGQlpfTjF4TUVqN2V4ell5ZEROdmRoNXNYcUFTb25VMmtucHlCa3FxWEtoZ0FDbC10VEtxYnd1TTUzQURKTWZUYmxEWFpURUhVUGJUelVaY21GeDhyZXpuZHF0a1ZDeFAxTTNFY2FvaDQ0VnB0SDZ2ZUh4cW4xdFJWRFNDdTJFcnBiTFNIc05saDBoRUZxV2pHTlJ4aF9zZw?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 36,
+        "sector": "deeptech",
+        "company": "First Breach",
+        "what": "Drone and fuze manufacturer",
+        "round": "Funding",
+        "amount_usd_m": 3.5,
+        "amount_text": "$3.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1ptX050Wk1sOGx6VHpXdVdralFDZmZEdEtoVEgtUFhCZ2tXcHZ2ZTROSG5Ma29lQ3RMM0owdFp0OExOTFBSQV9jRnpfNjRXRURBUE5RQ3dQSTRIODRMWTVvc1NTOUFFc29XWU12TEFiaC1hTHIzVTVXMmxTNThzemlnSlBYOG5ZRVdxRURlWjRVQ19n?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 32,
+        "sector": "robotics",
+        "company": "xup",
+        "what": "Physical AI startup",
+        "round": "Pre-Series A",
+        "amount_usd_m": 1.22,
+        "amount_text": "$1.22M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkpSQ2F5VHpyWDhvN09WbFFXSlJ2ZzgwNTRjaHJraUZNQzEzbjBSMFJHZjRoRHdDeWFXdk56ZkJ6QUtRZktQU19XdGtQaVBxZEhhaEJYVDluOUQxdjR2LWx1VFZQcTFnQ2haX1BWNGJqQURkOFZxWEpFenBfb0IzLUpLUGhBNmhucVFIaGVKenR2OFlzZjc4OWp5WUMtajNpeWZpWldoOVdDVXRMdDEzcWo4eW1na04yN1E?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 33,
+        "sector": "deeptech",
+        "company": "OGO Energy India",
+        "what": "Battery value chain energy company",
+        "round": "Acquisition",
+        "amount_usd_m": 0.91,
+        "amount_text": "₹8 Cr ($0.9M)",
+        "lead": "Zetwerk",
+        "india": true,
+        "url": "https://yourstory.com/2026/12/zetwerk-to-acquire-ogo-energy-india-for-rs-8-cr",
+        "source": "YourStory"
+      },
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "Unidentified AI megadeal startups",
+        "what": "Multiple AI startups funded this week",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+        "source": "Crunchbase News"
+      },
+      {
+        "i": 16,
+        "sector": "deeptech",
+        "company": "SUK-M",
+        "what": "Nuclear power for industrial users",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/",
+        "source": "Inc42"
+      },
+      {
+        "i": 20,
+        "sector": "robotics",
+        "company": "Embo",
+        "what": "Robot world models developer",
+        "round": "Seed",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QWHg4TWZsZTRnNms5SndUbDJxTjBHWkVuX0hZUl9DeFRzWU9CZkVzXzFvNGZJVDZDZ0F0czRRVTlSTVBNVU52Qm9QZFNwSFg4X2dHdlB6NnVhMWF2RjdkSE8zaUhOVFJZV2NTQzFMTGZhZnhxNW93?oc=5",
+        "source": "remio"
+      },
+      {
+        "i": 29,
+        "sector": "robotics",
+        "company": "Hetwin",
+        "what": "Livestock robotics business",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "DeLaval",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQREU2c20xdnozcndnUE1HSGF6cnVXbkFqRWRBNGt0WndyRW9iZEZwZy1wZTZhcHA3WUU5RjBUTGNjOGlwUmhjTEYxcmRjM1RkcXZZNlJIYW5wMHY1b3VnWmJLOTRLX2xubmFwUFJnS3RIS0FJamJfWmpFcWFsMWdOdzZGbFNCTW5YaUV5OUlfSnNuekZiX0JjNFlhSHU2Zw?oc=5",
+        "source": "Maquinac"
+      }
+    ],
+    "totalUsdM": 16833
+  },
+  "playground": [
+    {
+      "headline": "An LLM codes a smooth 3D game for the 1982 Commodore 64",
+      "body": "A first-person 3D game called \"Lest\" runs on an unmodified Commodore 64 with a decent frame rate using character-mode graphics and heavy optimization. The project uses ray casting hints, precalculated math, hardware sprites, and per-frame occlusion stamps. It plays in the browser or on real hardware via cartridge or disk.",
+      "why": "It shows that AI-assisted assembly coding can squeeze modern game techniques into 40-year-old hardware.",
+      "maker": "needlestack",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "OrganizeIt turns messy tabletops into tidy arrangements from a photo",
+      "body": "Given an RGB-D image of clutter and a simple instruction, a vision-language model plans where objects should go and an image generator renders a tidy preview. The system then extracts spatial relations and object poses to place real objects with a robot. Tests across over 1,000 scenes and real-robot trials show it can physically execute the arrangements.",
+      "why": "Bridging AI image generation and robotic execution means robots can learn tidiness from pixels.",
+      "maker": "Junshan Huang and colleagues",
+      "url": "https://arxiv.org/abs/2612.04581",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "Face robot with 65 artificial muscles recreates subtle expressions",
+      "body": "A new anatomically inspired robot from the University of Tokyo includes bones, 65 artificial muscles, and silicone skin based on 3D anatomical data. Manually pulling the muscle wires reproduced 30 of 47 target facial action units, including fine movements and wrinkles. The work was accepted to Humanoids 2026.",
+      "why": "It hints at robots whose faces convey emotion well enough to feel familiar rather than uncanny.",
+      "maker": "JSK Lab, University of Tokyo",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "source": "IEEE Spectrum Robotics"
+    },
+    {
+      "headline": "ePaper handheld console idle power drops from 72 mA to 2.2 mA",
+      "body": "An ESP32-S3 based ePaper game console got a software optimization pass to cut idle current from 72 mA to 2.2 mA. Tweaks included powering down an unused microphone and headphone amp, adjusting core clock and idle behavior, and fixing a bug in the greyscale algorithm. The display runs at up to 30 FPS.",
+      "why": "Careful software tuning makes reflective ePaper displays a practical option for low-power handheld gaming.",
+      "maker": "Bo Made It",
+      "url": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 1,
+        "label": "TerraFirma raises $290 million for robotic construction"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 9,
+        "label": "Tecnalia launches Sitebot construction robot swarm project"
+      },
+      "headline": "Record Indian construction crews coordinating on shared tasks, sold as multi-worker data for teams of site robots.",
+      "body": "TerraFirma's round shows investors now pay for robots that do physical site work. Tecnalia's Sitebot project points to the next step: several robots working together on one site, like a crew rather than a lone worker. Most egocentric datasets show one person doing one job, so a dataset of two to four Indian masons, rebar fixers or scaffolders wearing synced head cameras, with time-aligned footage of hand-offs, signals and turn-taking, would fill a gap no one has yet.",
+      "who_pays": "Construction robotics startups and European research consortia building multi-robot site systems would pay for licensed, synced crew footage.",
+      "data_needed": "Time-synchronised stereo head-camera video from every member of small crews, plus one fixed overview camera and labels marking hand-offs, waits and spoken or hand signals.",
+      "why_fail": "Keeping several cameras in sync and getting consent from every worker on busy, dusty sites may cost more than buyers will pay while multi-robot construction is still at the research stage."
+    },
+    "contrarian": {
+      "story_n": 4,
+      "consensus": "TSMC's extra $100 billion in Arizona means steady, secure supply of the advanced chips that AI and robots need.",
+      "against": [
+        "Robots increasingly run small models on cheap on-device chips, like the edge model Ash in today's briefs, so the most advanced factory chips matter less for robots than for data centres.",
+        "Arizona plants have faced delays and higher costs than Taiwan, and a groundbreaking is a promise, not output; supply relief may arrive years later than the headline suggests.",
+        "Samsung is lining up land for 11 US chip factories and Huawei is building its own supply in China, so the real outcome may be a glut and split supply chains rather than a single secure source."
+      ],
+      "bets_otherwise": "Huawei is betting China can run AI on domestic chips without TSMC, and edge-chip makers building low-power robot processors are betting robots will not need top-end data-centre silicon.",
+      "settle_it": "Compare the actual wafer output from the Arizona campus in 2028 against announced capacity, alongside what share of shipped robots use leading-edge chips."
+    }
+  },
+  "cost": {
+    "usd": 0.0639,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 4,
+        "inTokens": 31359,
+        "outTokens": 8386,
+        "cost": 0.0073,
+        "models": {
+          "anthropic/claude-haiku-5.5": 4
+        }
+      },
+      "write": {
+        "calls": 4,
+        "inTokens": 4960,
+        "outTokens": 2000,
+        "cost": 0.0138,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 4
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 4857,
+        "outTokens": 285,
+        "cost": 0.0061,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5611,
+        "outTokens": 654,
+        "cost": 0.0011,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 3915,
+        "outTokens": 2319,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 3746,
+        "outTokens": 578,
+        "cost": 0.0055,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 2988,
+        "outTokens": 831,
+        "cost": 0.0286,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 231,
+    "unique": 198,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA"
+    ]
+  },
+  "generatedAt": "2026-12-05T00:16:28.374Z"
+}
