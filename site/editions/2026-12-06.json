@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-06",
+  "weekday": "Sunday",
+  "sunday": true,
+  "number": 39,
+  "paper": "The Morning Servo",
+  "readMinutes": 7,
+  "stories": [
+    {
+      "id": "03ab832ce1",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "OpenAI and Anthropic say AI found flaws in internet encryption math",
+      "takeaway": "OpenAI and Anthropic found weaknesses in the mathematics behind common internet encryption. They say the flaws are not an immediate threat but support a faster move to newer encryption standards.",
+      "deck": "The companies say the flaws have always existed in the math itself and are not publishing their methods.",
+      "body": [
+        "OpenAI and Anthropic said researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The flaws are in the underlying mathematics, not in any particular software, and have always existed. The companies said they disclosed the findings to the US government and restricted access to the details.",
+        "The National Security Agency and other agencies said this week that recent AI advances do not present an immediate and widespread threat to existing encryption. But they called on industry and government to work together to upgrade digital infrastructure quickly. Amazon, Apple, Google, Meta, Microsoft, Cloudflare, and Oracle joined OpenAI and Anthropic in supporting a faster transition to post-quantum cryptography.",
+        "Cloudflare CEO Matthew Prince fueled concern when he posted that people should assume anything using RSA or Elliptic Curve cryptography could be affected. Bitcoin and other cryptocurrencies sold off as traders worried about AI cyberattacks. OpenAI and Anthropic said they are not publishing their methods or exact discovery timelines, calling this standard practice in cryptography."
+      ],
+      "why": "If widely used encryption is weakened, secure data collection, storage, and transfer for robotics training pipelines could face new risks. Buyers of egocentric video and teleoperation data may start asking vendors about encryption standards for data at rest and in transit.",
+      "hard": "The companies have not published their methods or findings, so independent researchers cannot verify how serious the weaknesses are or whether they can be exploited in practice.",
+      "terms": [
+        {
+          "term": "Cryptography",
+          "meaning": "The practice of scrambling information so only intended recipients can read it, used to secure internet traffic and financial transactions."
+        },
+        {
+          "term": "Post-quantum cryptography",
+          "meaning": "New encryption standards built on math problems that are hard for both regular computers and quantum computers to solve."
+        },
+        {
+          "term": "RSA and Elliptic Curve cryptography",
+          "meaning": "Two widely used encryption methods that protect most internet traffic today, based on math problems that are very hard for normal computers."
+        },
+        {
+          "term": "Super Intelligence",
+          "meaning": "The Trump administration's term for advanced artificial intelligence systems."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI research",
+          "Cybersecurity"
+        ],
+        "task": [
+          "Encryption vulnerability disclosure",
+          "Post-quantum cryptography transition"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "8925283b2a",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia CEO said he could not recall 138 times in Congress testimony",
+      "takeaway": "Nvidia's chief executive repeatedly said he could not remember details about a Singapore chip partner and a personal relationship during a closed-door congressional hearing. Lawmakers called this willful blindness and want export control laws passed this year.",
+      "deck": "The House Foreign Affairs Committee released the transcript after criticizing Jensen Huang for avoiding basic questions.",
+      "body": [
+        "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door testimony with the House Foreign Affairs Committee, according to a committee statement. The transcript is now public.",
+        "Lawmakers asked Huang about Megaspeed, a Singapore chip company that Nvidia approved as a cloud access partner. Huang said Nvidia did standard customer screening but could not recall seeing diligence materials. He also acknowledged an affair with Alice Huang, a former Megaspeed executive, but said he did not recall dates of their interactions.",
+        "Committee Chairman Brian Mast, a Republican, called Huang's answers \"willful blindness\" and said Congress must pass export control legislation before the end of the year. Huang also faced sharp questions from senators of both parties in a separate hearing on Thursday."
+      ],
+      "why": "Export controls on advanced chips directly affect which buyers can access Nvidia hardware, and therefore which companies can train large AI and robotics models. Tighter rules could shift where training data and compute demand grows.",
+      "hard": "The testimony does not establish whether Huang genuinely lacked memory of the events or was deliberately avoiding answers.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "task": [
+          "Export controls",
+          "Corporate governance"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "Industrial AI startup Ripik.ai raises $14 million",
+      "what": "Ripik.ai, which builds AI tools for industrial companies, raised $14 million in a Series B round. Gaja Capital led the round, with Accel and Force Ventures also participating.",
+      "why": "The deal shows investor appetite for AI that works inside factories and supply chains, rather than consumer apps.",
+      "who": "Ripik.ai",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
+      "source": "Entrackr",
+      "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]"
+    },
+    {
+      "headline": "Magic Inc raises $11 million for AI tools",
+      "what": "Magic Inc, an AI startup building application-layer products, raised $11 million in a funding round. Peak XV Partners led the round, with Blume Ventures, Activate and 3one4 Capital also taking part.",
+      "why": "The deal shows continued funding for startups building AI applications for businesses, a category that is growing quickly in India.",
+      "who": "Magic Inc",
+      "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+      "source": "Inc42",
+      "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE9ETUZ0aFY4TENQdlhaVmVjcl9uWTdESFNWek5IYlFTcThQUHMzLUU4X0IzeXdxRjJLdEFCdUVseFRiQVRGOVRzZHdrRFZKNktvbUhhM0lDRzBUdEFScmprSUVFRDNua2xRaEd4d2FwcFJqY3Npa24xQjhvMFAtdnNZWmpUQVQzSE5Qd3lGdjJ4N1ZuUzYwWW9qU29LRVpsc0k0SWZrSWV6b0pZVEE?oc=5",
+      "source": "AI Insider"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "SafeWorld and Nvidia Collaborate on Robot Safety Testing and Benchmarking",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT08tTkN4dF9KbkpMekJSVTl6VHEzZmZUaVM0ZTFlNXM5dW82Y1UweDhiMlJPZXZ5YUhCc2Z1VUZYWXlxb0JNV0pOZ3RpRW80bExfMzBva2pHazRXZ2EyZ2FUZXBWZFVPRlEyVkdwdWl3TnhCYzF2NE82WHhHcnZlZlNPSm51WkwtbnY0ZDl6UXVQLXN6UW53ZkhaVFNEcFZkcm92MGk5TkNTTmJkRk9jRQ?oc=5",
+      "source": "AI Insider"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Xpeng puts a bullish price on its consumer humanoid robots",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpEUkZfbTJrM3Y0SWJXT2k5OU1ZaFljMS0zeG5tMm1nQ1QwU2dtVEdrMHN5SkZKaDlSSjFfQkxfX1pCaFR2WG9kc245Ul90OGZmRWNtRlhpaUNwdkJuRU0yUEZZQkRHODB4ZlBJSzBzNnQ0bHF3MjgzQ0RaNlVRenVRM1I5VUhWRXQxc2I3ek5GMWRG?oc=5",
+      "source": "Electrek"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Flexoo",
+        "what": "Tactile intelligence for robots",
+        "round": "Funding",
+        "amount_usd_m": 2.64,
+        "amount_text": "€2.4M ($2.6M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2szYzM2ZE1LRHlnd3B3dmFBMFhEY1BOeWR0LU1zYVdsbElzU0V6QUNTM3dleUM4R2hZRjIyR2tKZ1VhQ2ZHV3BZVWNKdHdpd3NvV1hTb3MtN0dVdlYydFMxbWN2ck8yOXZHeVJuYVp1SkJmMVQyU1cxS2pKc2hxcEFqb29BamVjTEpfN0VSanJkLXFKZ3NRQThkNVg2YTYyQjE0UW0wdEpBOGYyMVpDSXZpcGtqR3IyZ0tRVml2Mzg1THNoU3c?oc=5",
+        "source": "Robotics & Automation News"
+      }
+    ],
+    "totalUsdM": 3
+  },
+  "playground": [
+    {
+      "headline": "Your forearm becomes a trackpad with radar",
+      "body": "The EpiPad prototype uses a compact millimeter-wave radar array mounted on the wrist to detect finger movements on the forearm. It can track multiple fingers and detect taps and presses, effectively turning skin into a touch interface. The sensor is small enough to be built into a smartwatch.",
+      "why": "This shows that wearables could soon have much larger interaction surfaces without sacrificing screen space.",
+      "maker": "A research team from the University of St Andrews and other institutions",
+      "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "One fabric machine to weave, knit, and braid",
+      "body": "Kneadix combines weaving, knitting, and braiding into one machine with a bed of motorized horn gears. Threads can be aligned to weave, or twisted to knit or braid, enabling multiple fabric types within a single piece. The project is in early academic stages, with hardware open-sourced for 3D printing.",
+      "why": "This points toward on-demand fabrication of fabrics with mixed mechanical properties, like rigid and stretchy sections in one garment.",
+      "maker": "Shuhong Wang and a team of collaborators",
+      "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Tiny magnetic core memory shows up as a USB drive",
+      "body": "A 32-byte magnetic core memory array was hand-woven on a small loom and mounted on a custom PCB with an RP2040. It acts as a USB drive that can hold small text strings and show memory contents on an LED array. The build files are available on Hackaday.io.",
+      "why": "It makes obsolete storage technology tangible and interactive, while pointing to a future of creative, single-purpose computing artifacts.",
+      "maker": "LCLDIY",
+      "url": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A giant breadboard for giant tinkering",
+      "body": "UncleStem built a functional 7:1 scale breadboard, continuing their experiments in making everyday electronics items extra large. The giant breadboard makes ordinary components usable in oversized form, likely for play or demonstration purposes.",
+      "why": "It shows that classic electronics tools can be reimagined at unusual scales, opening up playful and educational builds that were physically awkward before.",
+      "maker": "UncleStem",
+      "url": "https://www.hackster.io/news/a-very-big-breadboard-for-very-big-components-1ef18694c577",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 1,
+        "label": "AI labs report flaws in encryption math"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 6,
+        "label": "SafeWorld and Nvidia benchmark robot safety"
+      },
+      "headline": "Offer certified chain-of-custody for egocentric video: tamper-evident capture logs that safety auditors and data buyers can verify independently.",
+      "body": "If the math behind encryption is in question, buyers will want proof that training footage was not altered between the camera and their servers, without relying on one cipher alone. Safety benchmarking groups like SafeWorld need trustworthy records of what a robot was trained on to judge its failures. A service that logs every clip at capture with layered checks, like a sealed evidence bag with several independent seals, serves both.",
+      "who_pays": "Robot makers seeking safety certification and the foundation-model teams that buy data under audit pressure.",
+      "data_needed": "Capture-time metadata from each headset (device ID, timestamps, location, vendor, consent record) plus checksums kept by more than one independent party.",
+      "why_fail": "Buyers may treat provenance as a nice-to-have and refuse to pay more until a regulator or insurer demands it."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "AI has broken the math of internet encryption, so everyone's data is suddenly exposed.",
+      "against": [
+        "The companies have not published their methods, so nobody outside can yet check how serious or practical the flaws are.",
+        "A weakness in the math often means an attack is somewhat faster in theory, not that messages can be read today; past findings of this kind usually led to upgrades, not collapse.",
+        "Replacement schemes already exist, including post-quantum standards from the US National Institute of Standards and Technology, so the likely result is a faster migration rather than a breach wave."
+      ],
+      "bets_otherwise": "Large cloud providers and browser makers that have already begun rolling out post-quantum encryption are betting that swapping algorithms will contain the problem.",
+      "settle_it": "An independent cryptographer reproducing an attack that recovers real keys from standard settings in practical time."
+    },
+    "outside": {
+      "field": "Medicine",
+      "headline": "Morbidity and mortality conferences turn errors into shared lessons",
+      "body": "In many hospitals, doctors meet regularly to review cases that went wrong. The focus is on what happened and why, not on blame. The cases become teaching material that spreads lessons across the staff.",
+      "pull": "What if robot data buyers paid for curated case files of human near-misses and recoveries at work, recorded and reviewed like a hospital case review?",
+      "why_helps": "Robots learn most from the rare moments where things go wrong, and those are the moments ordinary footage rarely captures or explains.",
+      "who_might": "A data vendor partnering with factory safety officers who already log incidents and near-misses."
+    },
+    "wildcard": {
+      "headline": "It's 2031. Indian courts accept egocentric work footage as evidence, so every recorded shift doubles as a legal record.",
+      "changed": "Workers and employers began demanding copies and veto rights over first-person video, since it could decide injury and wage disputes.",
+      "won": "Vendors with clean consent records, worker-facing access apps and secure storage became the preferred suppliers for robot labs.",
+      "broke": "Cheap bulk collection collapsed, because footage without clear consent and custody became a legal liability.",
+      "your_move": "Could your company show today, for any single clip, who consented, who handled it, and that it was never altered?"
+    },
+    "week": [
+      {
+        "date": "2026-12-01",
+        "weekday": "Tuesday",
+        "headline": "Record Indian lab technicians handling vials and pipettes with egocentric video plus fingertip force gloves, labelling every human correction step."
+      },
+      {
+        "date": "2026-12-02",
+        "weekday": "Wednesday",
+        "headline": "Build a licensing broker that buys glove and hand-demonstration datasets from failed robotics startups, cleans the consent records, and resells them"
+      },
+      {
+        "date": "2026-12-03",
+        "weekday": "Thursday",
+        "headline": "Mount depth cameras on Indian parcel-sorting robots and sell the paired robot-plus-human footage as warehouse handling data"
+      },
+      {
+        "date": "2026-12-04",
+        "weekday": "Friday",
+        "headline": "Record Indian aircraft maintenance crews doing repetitive inspection checklists, packaged as long-shift reliability data for humanoid inspection robots."
+      },
+      {
+        "date": "2026-12-05",
+        "weekday": "Saturday",
+        "headline": "Record Indian construction crews coordinating on shared tasks, sold as multi-worker data for teams of site robots."
+      }
+    ]
+  },
+  "cost": {
+    "usd": 0.0546,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 10785,
+        "outTokens": 2295,
+        "cost": 0.0022,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 2,
+        "inTokens": 3170,
+        "outTokens": 970,
+        "cost": 0.008,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 2
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1622,
+        "outTokens": 454,
+        "cost": 0.0039,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1398,
+        "outTokens": 269,
+        "cost": 0.0003,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1504,
+        "outTokens": 539,
+        "cost": 0.0041,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3265,
+        "outTokens": 1147,
+        "cost": 0.036,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 78,
+    "unique": 55,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "Hacker News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-06T00:16:12.637Z"
+}

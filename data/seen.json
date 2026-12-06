@@ -1,110 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
-    "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "UBTech unveils Walker S3 humanoid with 8-hour shifts and 2,070 TOPS",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHVfWUx5cXVDN1ZzODRlNVdhR1huaGM1SEdTSGo5UFlMWDY5dXpYaElNU2V3cXBNMk1tcWktM0R0UW9VLWlrVU01STloa1RHS0xqM3hmLWVXQTFia0U2MC1PQ1BNWVJxdUFtZFRJT0lsT2xOa1RjTGRrV1NUNTlZaDI1d3BqQUYwS0FIc0xfSjc?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "GXO sets a 2027 U.S. robot rollout and eyes up to 1,000 Apptronik humanoids",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0VLLUhDd1hTRkUxY043eUk5VmUxMnN2LWp5dzBLSWRLU3Z3VHNBdHZEVnJDLTQ3TTlVTUpQMExCekpSc0k3SHFfQm1WOXZFdko3OVppYWRHUjdKMVp6R1VySHEzN3ZDc2R1cVlPbmxmY2FCTHdQTUJtQkhmelhsalc4UWVMR1VUcDN2ZHYzZXRiUmpNQURBcA?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Samsung readies its first humanoid robot for a January CES debut",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkhtX2xyVDJOZ1pJaEJ5djJRbllMai1yZFgyeV9OMTJBX1hlMWNRVkhBQkhJb3piTWxrOFJVQjB0SFNReG92bkFVQWEtYnUyaTNnSXBpWUZLN2U4dHJFRXNuaEc1anRiN1A4RFNVeWRTUDBTTEp0T3ZmNE1WeTYzNUtURG5mLVNJVWNCT3pR?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Uber, Nuro Test Driverless Lucid SUVs in SF",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR2N6VGxiS3UteXhIdk1IRlB6VklwdGtfamFSR0lvWUZsUTZOUWR1d3ljdFVBMVFZRER6QS16NUZzdmNJVjFZbGp1WFJXWjJYU25GdTJZbUZGQVpQZ1hJOHV2Q0prc2M0ZWJocmt6ZjFUTEdxTUk5TzUxYXVWXzZzZ3V0U0ZwNk1lcUFtakdkc2kwSzdrTnFOZnp2QjZ4YkFvcFdNY3J0aw?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "[WOWTALE Global Weekly #6] Nvidia's CEO Is Back, CrowdStrike Buys Zscaler for $43.9B, and Agent Valuations Keep Climbing",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbndrbHgwZ3VPRVRqeW1ZbEV1TlEwRVc0M2ptdjBGYXlXUWhnRWhNNU84WmV5b0sxc1VxcDRUbC03d3hYV1FTaHRrb3lVWjV3Q3Bv?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "YZi Labs Invested $905 Million in Startups Over Two Years, With Focus on Robotics and Blockchain",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUVEpkMWJyVG1vdmlNMjJzaG52YkRpMG9TWEwyaTJrOUt5SXI2elh6bTQ4bEZPcGF5WEVvNDNnb0pwOUZrYnV6dTRPaDVXUUVEMldfQw?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Embo Funding: $110M Seed Round Led by Andreessen Horowitz",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mbmVVN1M5LWNSYUgxemNMRXRycmNoVzUtTkdwajBxTkg0MHB2aXZ4OElaX01KVURmdGpWWEZEdzhfcF9WdWcxejFUSWZyeWp0MWdKeg?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "10 robotics companies capture $47 billion of 2026 funding",
-    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBFUjQ2dWIxMmN3QV9KdE1RZmktRGd1eVM4NlFxcThOb3UwbUhrb2luNHVDdHYxSHFRYzJjV19jVQ?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxON1hQcjVDLXFCWHN6YVZkcTdsTjZnUHNoTGc1SUtwdkRTb0FNdmN3eTltb1FkaFNnb2RieDFUN3NzYUx5MHUwQktKWWdYcktvd0tvQk0wckNSTzgxcktpXzBvbFB1amRnS2ZicDVMcGEwMzRmODhpQlRuTEVnenN0Rkx2YVFsTDdpaTZkMEJ0SXprYWJVS2hPRFRhSm5GZFg2eURadDY4LTAtZ0pxNEhDbWJacmRtemlsUjYzNTNpTFNjUjUxY0xybTg0aXNUX0M5dFRzRVBxNHBadVlGcHhHTkowTXlFVWF0TDVnMVVIZm5oaFFpTDV3Q9IB_gFBVV95cUxNSnNpdHZ4N19qVm9sT0UwelZwRTIwa1paaGhVYnIwYWdiMy11VVdMU2tSM1BsOWZtOUFSQ1Q1UWkxdU9LcXctSTY0c0xpX3RQMXNtUTJmano2aUpNRHdRSTlTeDJNM1AwYkZYbHZsNnN5T1NlLXdfTm9SSFZhWUNfUUI4SUxaYWdVLVBfWXgtcFhEdjRLeEViNENfZjhGazROcU5ERDVqQVJCb3JBT3c5WVB1dFJKd19GVVo3SFE1ampRaHMtR014RUpqV18wNEVDN0RFb1JBcUlmOEgtSS1kZllQUUY2UHIwRTJaQ1p1eUIyTjJId2t3ZXlrbV95dw?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Warsaw startup Lute raises $20 million to teach robots by touch",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXVpalpQRTBEWmNCVExwOE95QVRVX1NaTWxFX2lTb21jOVJNMWxrU1VQLWtBaDctTTY2UDl3eXcyWnhDdjhTLUhFMXBEQWZCdmc0Q1c2TGtydDZaaEgtQ1ZlMGhPRE1nU1owUGFkNFM4TWtCZnRuZWR6THlsckFGTS1HZDdZWWFKc2Ew?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
-    "link": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Ekoscan acquires 100% of Cybenergy for advanced robotics",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iRWU3OE5ITGF1VEc4bTQ2dktfMWZuM1Jvck8yeGdWZXlZUzR0N0NnTk4xeUk0QWJqdnJHQkk0VVZUa0lBY25PQU9RQWVrdHU1V3J1eFNVbWVRSFMtX3FwLTdFS21IZDhlYkxWSDdHcEI0emZF?oc=5"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Taking a Break From Pixels",
-    "link": "https://www.hackster.io/news/taking-a-break-from-pixels-1e1581ed61d7"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Taking the Trash Out of the Air",
-    "link": "https://www.hackster.io/news/taking-the-trash-out-of-the-air-0c25249decc1"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Off the Rails and Onto a Circuit Board",
-    "link": "https://www.hackster.io/news/off-the-rails-and-onto-a-circuit-board-bfc6d15618f3"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "3D Printed Pocket Watch For People With Big Pockets",
-    "link": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
-    "link": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/"
-  },
-  {
-    "date": "2026-11-30",
-    "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
-    "link": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/"
-  },
-  {
     "date": "2026-12-01",
     "title": "China imposes export controls on robotics",
     "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
@@ -1798,5 +1693,110 @@
     "date": "2026-12-05",
     "title": "Optimizing an ePaper-based Device’s Software",
     "link": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+    "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+    "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE9ETUZ0aFY4TENQdlhaVmVjcl9uWTdESFNWek5IYlFTcThQUHMzLUU4X0IzeXdxRjJLdEFCdUVseFRiQVRGOVRzZHdrRFZKNktvbUhhM0lDRzBUdEFScmprSUVFRDNua2xRaEd4d2FwcFJqY3Npa24xQjhvMFAtdnNZWmpUQVQzSE5Qd3lGdjJ4N1ZuUzYwWW9qU29LRVpsc0k0SWZrSWV6b0pZVEE?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "How to choose the right perception for mobile robots",
+    "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "SafeWorld and Nvidia Collaborate on Robot Safety Testing and Benchmarking",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT08tTkN4dF9KbkpMekJSVTl6VHEzZmZUaVM0ZTFlNXM5dW82Y1UweDhiMlJPZXZ5YUhCc2Z1VUZYWXlxb0JNV0pOZ3RpRW80bExfMzBva2pHazRXZ2EyZ2FUZXBWZFVPRlEyVkdwdWl3TnhCYzF2NE82WHhHcnZlZlNPSm51WkwtbnY0ZDl6UXVQLXN6UW53ZkhaVFNEcFZkcm92MGk5TkNTTmJkRk9jRQ?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpEUkZfbTJrM3Y0SWJXT2k5OU1ZaFljMS0zeG5tMm1nQ1QwU2dtVEdrMHN5SkZKaDlSSjFfQkxfX1pCaFR2WG9kc245Ul90OGZmRWNtRlhpaUNwdkJuRU0yUEZZQkRHODB4ZlBJSzBzNnQ0bHF3MjgzQ0RaNlVRenVRM1I5VUhWRXQxc2I3ek5GMWRG?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2szYzM2ZE1LRHlnd3B3dmFBMFhEY1BOeWR0LU1zYVdsbElzU0V6QUNTM3dleUM4R2hZRjIyR2tKZ1VhQ2ZHV3BZVWNKdHdpd3NvV1hTb3MtN0dVdlYydFMxbWN2ck8yOXZHeVJuYVp1SkJmMVQyU1cxS2pKc2hxcEFqb29BamVjTEpfN0VSanJkLXFKZ3NRQThkNVg2YTYyQjE0UW0wdEpBOGYyMVpDSXZpcGtqR3IyZ0tRVml2Mzg1THNoU3c?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+    "link": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+    "link": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Isomorph raises $3.5 million from RTP Global, Anupam Mittal, others just three months after founding",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa2ZCbWtkQmt1VXVMczMza2lRdEVoOVRrRUtwOF82OE8xYkJXaHlpLWNPTzhyS1RpVnB6YjVCdElxblNOM2dEemF1Mko2ekpVeTZhMHZNX1YyRUV1eTBHdlBVNjQ4OHZVNVRHcE42SDgxYkM5WXUwTFBxeHMybmFfUVV1bnpIY3plVXk1N2RJWF8xM3owQUNLZGVHT3JERFdsNGs5OVNqWTJkS3NSWjMwc205MElFVGtTQjB3NmZkZU5PdEhaSXZLNkQwUHZUcUpQdFV4M2ZDMjU1OG_SAdsBQVVfeXFMT2tmQm1rZEJrdVV1THMzM2tpUXRFaDlUa0VLcDhfNjhPMWJCV2h5aS1jT084cktUaVZwemI1QnRJcW5TTjNnRHphdTJKNnpKVXk2YTB2TV9WMkVFdXkwR3ZQVTY0ODh2VTVUR3BONkg4MWJDOVl1MExQcXhzMm5hX1FVdW56SGN6ZVV5NTdkSVhfMTN6MEFDS2RlR09yRERXbDRrOTlTalkyZEtzUlozMHNtOTBJRVRrU0IwdzZmZGVOT3RIWkl2SzZEMFB2VHFKUHRVeDNmQzI1NThv?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "IDFC First Bank to raise $808-M led by ADIA, CPPIB, Warburg Pincus, Others",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1h6SGdRejRLSWxGdG80VXFTMnk2LU9fUEVMRHBjTDN6SVBFYkVJOENvNlNaUzBpdkNOYk5JRlpJOWo5TTkyRFhRMU5OT2p4TnB5YmNPdWVpcDdjYW9PdmdkTEczZHlKcXkyVm5IcGdfX2RWcWQwdTdlUWgzMjlPdkRoNVRrYWR6MXQ0d2NEbDktOXoycFdpdTVyNVhTTERRMDhncm9KQmdxbjJXNm91R0FybWhsYjhyX010WE4xa1pTY282?oc=5"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "A Little LiDAR Goes a Long Way",
+    "link": "https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "A Very Big Breadboard For Very Big Components",
+    "link": "https://www.hackster.io/news/a-very-big-breadboard-for-very-big-components-1ef18694c577"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "That’s Not My Forearm, It’s My Trackpad",
+    "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
+    "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Magnetic Core Memory as a USB Drive",
+    "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/"
   }
 ]

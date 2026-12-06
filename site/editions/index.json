@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "weekday": "Sunday",
+    "number": 39,
+    "lead": "OpenAI and Anthropic say AI found flaws in internet encryption math",
+    "stories": 2,
+    "readMinutes": 7,
+    "costUsd": 0.0546
+  },
+  {
     "date": "2026-12-05",
     "weekday": "Saturday",
     "number": 38,
