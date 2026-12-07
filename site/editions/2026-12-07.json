@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-07",
+  "weekday": "Monday",
+  "sunday": false,
+  "number": 40,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [],
+  "india": [],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "200 new places created by £1.8m new robotics and manufacturing centre at college",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb19LS0Fad2pfYTFGVGVRS3p3M2pxd3dNbTh1Q2FNeDNUcEZtQUoyMGFYMk5Ia0c2Mi1Pck95WlZja2RtX1NJUGFzeWRLRC1qWHpNeWhEUmN2Q2hOOFpQeUszdmR5NzlfaVV6cjd6TW9paDhHMHJZQnIxT0U0RWRSZzZId005aUN6YWVNSmw0QQ?oc=5",
+      "source": "East Anglian Daily Times"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI Cryptography Research Raises New Security Questions for Crypto",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybkRGTS1KYmpRTnBYZnR1YjlMeGpWUkFaTWdXTEFsVGJpWDAyX2VydHhVOEdLbzY2MjZPNlNoTUtmWHFKNU81aTBjU0tuNWNiMzc1Sl9oUHJ1YjQ?oc=5",
+      "source": "www.tokenpost.com"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "Automated research startup",
+        "what": "Automated scientific research with AI",
+        "round": "Seed",
+        "amount_usd_m": 1200,
+        "amount_text": "$1.2B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 1,
+        "sector": "deeptech",
+        "company": "Starcloud",
+        "what": "Orbital data center compute in space",
+        "round": "Funding",
+        "amount_usd_m": 250,
+        "amount_text": "$250M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBsclVDMmtiRFJuN00tOXJfUWhyTDVBWVdLeWNRLXlzUW5VbEF2a0dmNTJPS0tDdlBZWHNjWGNHbzRSQQ?oc=5",
+        "source": "Digg"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "CMO",
+        "what": "Automated manufacturing systems specialist",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Wieland",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVJiU1JoSVFCWXlUVm5hOVRrWUQ4Mng1VTJyZjYzelE4ZTV1SFNMWUt4OThFQlp2eEM4MHJmVHJ6V1VqdnJVQXJhZlZQNzhfNkFVbDgwWno5N0ZBaE5LWjBVeWFFXzBNM0dZVkNPRzIzcjMtUEJrNmVlUmtJclFqUVYwZTNYd091MHZ5V2M5cUZXNWVEcVRWV09nMl9FUGFEbkhnaXoxd2FrSVFVdE9iTFd3bHJONnJqRTJaUw?oc=5",
+        "source": "Robotics & Automation News"
+      }
+    ],
+    "totalUsdM": 1450
+  },
+  "playground": [
+    {
+      "headline": "C64 gets 3D puzzle game with help from Claude Code",
+      "body": "Needlestack built LEST, a first-person 3D puzzle game for the Commodore 64, using a coding LLM to optimize every cycle. The renderer uses custom character cells instead of bitmap drawing, caches unchanged areas, and mirrors the top half of the screen for the bottom. Players can run it on real hardware or in an emulator.",
+      "why": "It shows LLM-assisted coding can squeeze modern-feeling 3D out of 40-year-old hardware that was never meant for it.",
+      "maker": "needlestack",
+      "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Alphabetical clock reorders time with stepper motors and ESP32",
+      "body": "Torsten Martinsen turned a meme into a physical IKEA clock whose hour numbers appear in alphabetical order rather than numeric. An ESP32 drives each hand with a stepper motor, and a hall sensor handles homing. WiFi lets the clock sync time over NTP or be set manually.",
+      "why": "It proves absurd constraints can become working physical objects, not just internet jokes.",
+      "maker": "Torsten Martinsen",
+      "url": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "AI-generated film gets theatrical debut",
+      "body": "An AI-generated movie titled 'Gods Don't Give Gifts' has made it into theaters, prompting questions about the future of filmmaking. The article covers both the release and the industry reaction.",
+      "why": "Feature-length AI film reaching a paying audience suggests generative tools are moving from experiments to distribution.",
+      "maker": "Unknown",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNnBiOWIzaFlzTjgycW1zem9EYWJlb084TkdWb1ZoblkwQlNGdzIwUWRsTklBV2RsZWxtdDRoYjlBTlZyeWcwSDB5TlEtOF9ablA3ejJlY2Z3bjVsZi1XQjZfbkpGRXpva1FoNHpiZVRpTzVYM2V1dlRVcVJMajZXZ2p1VmkzMHVlazVpMEQ0eUg0SlI1QUxFbE14UGxRdkk5RE1kY3BmRHl1Qi1HNUhKSDVaWHJKRzV3YW1fSHVJdHFCRTRwTlZFUzNqVmRnYlk5eWpqTHEyTXlOZEhsb1JBZS1nQ3dKMVZTdXhlT0FhcXBWdmp5VW8yUk9pSGFBSWRFVS1HT245dGc3RkdJREZz0gGPAkFVX3lxTE02cGI5YjNoWXNOODJxbXN6b0RhYmVvTzhOR1ZvVmhuWTBCU0Z3MjBRZGxOSUFXZGxlbG10NGhiOUFOVnJ5ZzBIMHlOUS04X1puUDd6MmVjZnduNWxmLVdCNl9uSkZFem9rUWg0emJlVGlPNVgzZXV2VFVxUkxqNldnanVWaTMwdWVrNWkwRDR5SDRKUjVBTEVsTXhQbFF2STlETWRjcGZEeXVCLUc1SEpINVpYckpHNXdhbV9IdUl0cUJFNHBOVkVTM2pWZGdiWTl5ampMcTJNeU5kSGxvUkFlLWdDd0oxVlN1eGVPQWFxcFZ2anlVbzJST2lIYUFJZEVVLUdPbjl0ZzdGR0lERnM?oc=5",
+      "source": "ET Enterprise AI"
+    },
+    {
+      "headline": "SNL lampoons Jensen Huang's Senate hearing",
+      "body": "Saturday Night Live opened with a sketch about Nvidia CEO Jensen Huang's Senate testimony, with Bowen Yang playing Huang and Kate McKinnon as Senator Elizabeth Warren. The sketch pokes fun at Huang's claim to be the only one who can run Nvidia while also not knowing how it works.",
+      "why": "Comedy about AI leaders is now mainstream enough to anchor SNL, reflecting how deeply tech CEOs entered public culture.",
+      "maker": "Saturday Night Live",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0068,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 10270,
+        "outTokens": 2479,
+        "cost": 0.0023,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 398,
+        "outTokens": 8,
+        "cost": 0.0006,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1856,
+        "outTokens": 520,
+        "cost": 0.0004,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1712,
+        "outTokens": 522,
+        "cost": 0.0036,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 76,
+    "unique": 59,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-07T00:15:43.193Z"
+}
