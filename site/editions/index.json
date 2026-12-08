@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-08",
+    "weekday": "Tuesday",
+    "number": 41,
+    "lead": "AMD buys Robotec.ai to add robot simulation software",
+    "stories": 4,
+    "readMinutes": 10,
+    "costUsd": 0.0607
+  },
+  {
     "date": "2026-12-07",
     "weekday": "Monday",
     "number": 40,
