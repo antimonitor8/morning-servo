@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "weekday": "Wednesday",
+    "number": 42,
+    "lead": "Microsoft calls for legally binding AI controls",
+    "stories": 4,
+    "readMinutes": 9,
+    "costUsd": 0.0692
+  },
+  {
     "date": "2026-12-08",
     "weekday": "Tuesday",
     "number": 41,
