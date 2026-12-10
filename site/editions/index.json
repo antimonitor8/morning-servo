@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-10",
+    "weekday": "Thursday",
+    "number": 43,
+    "lead": "Neuralink users control robot arms independently",
+    "stories": 5,
+    "readMinutes": 10,
+    "costUsd": 0.0591
+  },
+  {
     "date": "2026-12-09",
     "weekday": "Wednesday",
     "number": 42,

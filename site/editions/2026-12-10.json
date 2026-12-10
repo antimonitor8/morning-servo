@@ -1,0 +1,818 @@
+{
+  "date": "2026-12-10",
+  "weekday": "Thursday",
+  "sunday": false,
+  "number": 43,
+  "paper": "The Morning Servo",
+  "readMinutes": 10,
+  "stories": [
+    {
+      "id": "a8cad9fa18",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Neuralink users control robot arms independently",
+      "takeaway": "Neuralink's brain implant now lets users control a robotic arm on their own, handling tasks like eating without help. The company also gets useful home-use data to improve its system faster.",
+      "deck": "Users can now move all seven joints and the gripper at the same time instead of one at a time.",
+      "body": [
+        "Neuralink has shown that its brain-computer interface, or BCI, can now let people control a robotic arm on their own. The BCI is an implant placed in the motor cortex, the brain region that plans movement. It records signals when a person intends to move, then translates those signals in real time into commands for a robot arm.",
+        "A large part of the work has gone into controlling many movements at once. A robotic arm has seven degrees of freedom: six to position and angle the hand, plus one for opening and closing the gripper. Early users could move only one degree at a time, which made everyday tasks slow. Neuralink developed new training where users imagine several combined movements at once, like turning a wrist while reaching forward. This cut the time taken for an eating cycle by more than 40 percent, the company said.",
+        "The company recently received US Food and Drug Administration approval to start a study on independent robotic arm use. One participant said it was the first Thanksgiving in nine years where they could feed themselves. Neuralink also said that with users controlling the arm at home, it now gets far more data, which helps it build, test, and release updates faster."
+      ],
+      "why": "This is direct evidence that brain signals can serve as a control source for physical robots, which sits next to egocentric video and teleoperation as a way to capture human skill. The fast iteration from at-home use also shows how real-world user data speeds up model improvement, a pattern that matters for any robot learning company.",
+      "hard": "Moving from seven degrees of freedom to the more than 27 needed for a human-like arm and hand could make decoding much harder, because similar brain signals can leak into one another.",
+      "terms": [
+        {
+          "meaning": "An implanted device that records brain signals and translates them into commands for a computer or machine.",
+          "term": "Brain-computer interface"
+        },
+        {
+          "meaning": "A movement direction, such as moving up and down, rotating, or opening and closing a gripper.",
+          "term": "Degree of freedom"
+        },
+        {
+          "meaning": "The part of the brain that plans and controls voluntary movement.",
+          "term": "Motor cortex"
+        },
+        {
+          "meaning": "A software system that converts recorded brain signals into intended movements.",
+          "term": "Decoder"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Healthcare",
+          "Robotics"
+        ],
+        "task": [
+          "Robotic arm control",
+          "Neural decoding"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"
+        }
+      ]
+    },
+    {
+      "id": "8040a17154",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Reflection Robotics reveals model for existing factory robot arms",
+      "takeaway": "Reflection Robotics has released RM-1, a model that can learn precise factory tasks like fastening screws after a short demonstration. It is designed to work with robot arms already on factory floors, which could cut the months-long setup time for new manufacturing lines.",
+      "deck": "The startup says its camera system helps the model handle tasks with sub-millimeter precision.",
+      "body": [
+        "Reflection Robotics has introduced RM-1, a new AI model for factory robots. The company, co-founded by former researchers from Nvidia and Meta, says the model can learn tasks like sorting parts and fastening screws after only a brief demonstration. This differs from standard factory automation, which often takes six to twelve months to install and configure.",
+        "The key claim is that RM-1 works with existing robot arms rather than requiring factories to buy new hardware. Reflection has designed a camera system that attaches to robot arms, which the company says allows the model to reach sub-millimeter precision. Videos shown to TechCrunch display multiple arms working together to place circuit boards into casings and secure them with screws.",
+        "Reflection raised a $12 million seed round in July, co-led by Cota Capital and Fusion Fund. The company says it is working with several large manufacturers to deploy the model. Co-founder Arsalan Mousavian argues that using real-world data efficiently is better than relying heavily on simulation, which he says is slow to build accurately for physical tasks like screwing a nut onto a bolt."
+      ],
+      "why": "This is a direct signal about where robot training data demand could go. A robotics startup is saying sparse real-world video, not massive simulation or synthetic data, is enough for precise manipulation tasks. That could encourage buyers to invest in smaller, well-labeled physical demonstration datasets.",
+      "hard": "The company has not publicly explained the technical details of how its model learns from so little data, and its claims about precision have not been independently verified by customers.",
+      "terms": [
+        {
+          "term": "Foundation model",
+          "meaning": "An AI model trained on broad data that can be adapted to many specific tasks."
+        },
+        {
+          "term": "Transformer",
+          "meaning": "A type of AI model architecture that processes sequences of data and is widely used in modern systems."
+        },
+        {
+          "term": "End effector",
+          "meaning": "The tool or gripper attached to the end of a robot arm that does the actual work."
+        },
+        {
+          "term": "Sub-millimeter precision",
+          "meaning": "The ability to position something accurately to less than one millimeter."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Manufacturing"
+        ],
+        "task": [
+          "Robot learning",
+          "Training data"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        },
+        {
+          "name": "TechCrunch Robotics",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+        },
+        {
+          "name": "WebWire",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aTDJyX25MeTYxdUROY3lBeFBMSWNyclpmU09Vcl9MbU04SkhCLVJRT2N3eGpOV2Z6c1loY3JqRzUwRVl0bk1tV182amNjRFpBQlBfQnJMNFBJeUs0UG5ETw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bd143497f8",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "ARLOG adds robot picking arms to AutoStore warehouse ports",
+      "takeaway": "A Danish company has put robot arms at AutoStore ports so items get picked automatically instead of by hand. The robots work continuously and improve on each warehouse's specific products as they pick.",
+      "deck": "The company says the robot learns each customer's item range from every pick and needs no setup training.",
+      "body": [
+        "ARLOG builds a system that fits a robot arm directly at an AutoStore port. That is the small opening where workers usually pick items from storage bins for customer orders. The robot uses cameras and AI vision to see each item, choose a grip, and switch tools when needed. It handles both soft and hard goods in many shapes and sizes.",
+        "The company says there is no item training before the robot starts. It picks new items from day one and learns from every attempt. Each pick is logged with a camera image. Failed picks are fed back into training, so difficult items become easier over time. A remote support team watches each pick live and can step in through a simple click interface, letting one operator supervise many robots.",
+        "ARLOG is based in Odense, Denmark and was founded in 2023. The company says its robots already run daily in Danish warehouses, including one at a Danish retailer. Installation takes one day, requires no safety fence, and needs no changes to the customer's AutoStore system or port computer. Pricing is designed for warehouses running a single shift, not only large multi-shift operations."
+      ],
+      "why": "This shows a concrete step toward automating the final manual step in warehouses that already use storage robots. For training-data suppliers, it signals growing demand for robot learning tied to real picking accuracy, including feedback from failed picks and remote human corrections.",
+      "hard": "Accuracy depends on each customer's item range, so performance must be evaluated site by site rather than from a single general benchmark.",
+      "terms": [
+        {
+          "meaning": "Artificial intelligence that lets a computer make sense of camera images, here used to find and identify items to pick.",
+          "term": "AI vision"
+        },
+        {
+          "meaning": "The opening in an AutoStore storage system where robots deliver bins and workers normally retrieve items.",
+          "term": "Port"
+        },
+        {
+          "meaning": "A robotic arm designed to work safely next to people, often without a physical safety fence.",
+          "term": "Collaborative robot arm"
+        },
+        {
+          "meaning": "An automated storage and retrieval setup where robots move bins in a dense grid to picking stations.",
+          "term": "AutoStore"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Warehouse automation",
+          "Robotics"
+        ],
+        "task": [
+          "Piece picking",
+          "Vision-based grasping"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/"
+        }
+      ]
+    },
+    {
+      "id": "0a521836f9",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Valkai drug data startup valued at $1.5 billion after top VC backing",
+      "takeaway": "A startup that helps pharmaceutical companies organise their internal data is now worth $1.5 billion. Its backers say the software could speed up drug launches by months.",
+      "deck": "Sequoia, Index and Andreessen Horowitz backed the nearly two-year-old life sciences software company.",
+      "body": [
+        "Valkai, a startup led by 29-year-old Vignesh Rajendran, is now valued at $1.5 billion after a Series B funding round. Sequoia Capital, Index Ventures and Andreessen Horowitz invested. Index led the round. Valkai has raised more than $250 million in total.",
+        "The company sells software for life sciences firms. It pulls data from separate internal systems to help plan drug trials, gather evidence, prepare regulatory filings and handle other paperwork that slows pharmaceutical work.",
+        "Valkai says customers include AbbVie and Bausch + Lomb. Index Ventures estimates the tool could help drugmakers launch products months sooner."
+      ],
+      "why": "Pharmaceutical work depends heavily on scattered internal records. A tool that reduces paperwork and regulatory delay could change how quickly new drugs reach patients, and shows continued investor appetite for specialised data-software companies.",
+      "hard": "Valkai did not disclose the exact amount raised in this round, so the size of the new funding is unconfirmed.",
+      "terms": [
+        {
+          "meaning": "A funding stage for startups that have already shown early progress and are scaling up.",
+          "term": "Series B"
+        },
+        {
+          "meaning": "The estimated worth of a company, decided by investors during a funding round.",
+          "term": "Valuation"
+        },
+        {
+          "meaning": "Separate software systems inside a company that do not automatically share data with each other.",
+          "term": "Siloed internal systems"
+        },
+        {
+          "meaning": "Documents that companies must submit to government agencies before a drug can be sold.",
+          "term": "Regulatory filings"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Pharmaceuticals",
+          "Enterprise software"
+        ],
+        "task": [
+          "Regulatory document preparation",
+          "Drug trial planning"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xS2N3aWxTQWZkX1ZrOXpGTzZTcWtxTDNsOXpEQnJaaDNsVTBrWEs4Q0pGd0swVlZnSUtDdEFibnpXRGkwQVczUmJOcUplRE4tX1hseV9ycDRTa1ZWTjlKR3FnYzFyVGtfbmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "a2c35f269a",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "takeaway": "US prosecutors say a Chinese executive helped a Singapore company move Nvidia AI chips to China against export rules. If proven, this affects how tightly advanced chips can be sold and resold.",
+      "deck": "Prosecutors allege the diverted chips reached Chinese customers, including some with ties to the military.",
+      "body": [
+        "The US Department of Justice has added a new name to its case about Nvidia AI chips allegedly reaching China illegally. In a court filing unsealed today, prosecutors claim a Chinese tech executive named Shuwei 'Sam' Shao worked for Megaspeed, a Singapore-based company.",
+        "The claim is that Shao helped get servers loaded with Nvidia graphics processing units, known as GPUs, coordinated their shipping to China, and moved them past US export rules. The updated filing also names Super Micro cofounder Yih-Shyan 'Wally' Liaw, who was charged earlier.",
+        "US export law restricts China's access to certain advanced chips because of national security concerns. This comes as Megaspeed is already under scrutiny after reports that its executives had contact with China's spy agency. Nvidia's board recently said its CEO faced no national security risk."
+      ],
+      "why": "This affects the chip supply chain behind AI training. Tighter enforcement could raise costs, delay hardware deliveries, and push buyers toward chips made outside US reach.",
+      "hard": "The allegations are from a court filing, not a final judgment, and no outcome has been proven in court.",
+      "terms": [
+        {
+          "meaning": "A type of computer chip that handles many calculations at once, often used to train AI systems.",
+          "term": "GPU"
+        },
+        {
+          "meaning": "Government rules that limit which goods and technologies can be sent to certain countries.",
+          "term": "Export controls"
+        },
+        {
+          "meaning": "A formal document from prosecutors that lists criminal charges against people or companies.",
+          "term": "Indictment"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI hardware",
+          "Semiconductors"
+        ],
+        "task": [
+          "Export control",
+          "Chip distribution"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Robots learn new skills by reusing software trained to generate pictures",
+      "what": "Researchers trained a robot control system that borrows its core from an image generator. It predicts both what the robot will see next and what action to take, drawing on over 36,000 hours of robot recordings and human video. In tests it succeeded on 79.7% of 69 real-world tasks, and adapted to five of six tasks it had never seen before.",
+      "why": "This suggests one general model could learn many different skills without being rebuilt for each robot, making capable robots cheaper and faster to train.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.11741",
+      "source": "arXiv cs.RO",
+      "title": "Awomo-0.5 Technical Report"
+    },
+    {
+      "headline": "Robot rehearses a task in a digital copy before touching real objects",
+      "what": "Researchers gave a robot a digital twin of its workspace, where it can play out a plan step by step before acting. If the rehearsal shows the plan would fail, the system tries alternatives in parallel copies of the scene. This raised success on a long sequence of actions from 13.3% to 93.3% in simulation, and every repaired plan worked on a real robot.",
+      "why": "Rehearsing before acting could make robots much safer and more reliable on long jobs where an early mistake ruins later steps, such as packing or assembly.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.12095",
+      "source": "arXiv cs.RO",
+      "title": "Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin"
+    },
+    {
+      "headline": "A learned sand model lets humanoid robots walk on shifting ground",
+      "what": "Researchers replaced costly particle-by-particle simulation of sand with a learned model that predicts how sand pushes back on a foot. Humanoid walking policies trained with this model coped with flat, sloped and uneven sand without falling, and a robot walked on real sand tilted up to 20 degrees. Training time dropped from 120 to 2 GPU-hours.",
+      "why": "This could make it practical to train walking robots for beaches, construction sites and other loose terrain, roughly 60 times faster than before.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.12146",
+      "source": "arXiv cs.RO",
+      "title": "Scalable Simulation of Humanoid Walking on Sand with Learned Contact"
+    },
+    {
+      "headline": "AI agents move a walking skill to a different robot without retraining",
+      "what": "Researchers used four large language model agents to inspect and directly edit the trained walking policy of one humanoid robot so it could run on a much larger, different-shaped robot. No new training on GPUs or the original data was needed. The edited policy was validated on the larger hardware in real-world tests.",
+      "why": "Moving skills between robot bodies without retraining could sharply cut the compute and data needed to bring new machines up to speed.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.12289",
+      "source": "arXiv cs.RO",
+      "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Curium raises $9M to help brands get recommended by AI assistants",
+      "what": "Curium, a startup with most of its team in Bengaluru, raised $9 million in seed funding led by General Catalyst and Nexus Venture Partners. It helps brands shape how tools like ChatGPT and Google AI answer buying questions, and says its customers are 2.3 times more likely to be named first within 90 days.",
+      "why": "As more shopping research happens through AI assistants instead of search engines, Indian and global brands will need ways to appear in those recommendations, making this an early test of how AI changes marketing.",
+      "who": "Curium",
+      "url": "https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/",
+      "source": "Inc42",
+      "title": "Accel Offloads ₹136 Cr Stake In BlackBuck Via Block Deal"
+    },
+    {
+      "headline": "Sumitomo considers building a chip plant in India",
+      "what": "Japanese conglomerate Sumitomo is evaluating setting up a semiconductor plant in India. The consideration follows talks in Tokyo between India’s electronics minister Ashwini Vaishnaw and Japanese firms about equipment, local sourcing and training engineers for Tata Electronics’ upcoming chip factory in Dholera.",
+      "why": "A second major Japanese chip investment would strengthen India’s effort to build domestic semiconductor manufacturing, which is foundational for AI hardware and reduces reliance on imported chips.",
+      "who": "Sumitomo",
+      "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+      "source": "Inc42",
+      "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Crunchbase finds AI lab funding more than tripled—even excluding OpenAI and Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUZlOG9iU29zaVRhY2hMazA1eUhnY3duNTlKVlpLaC00OWQxMTY1WDBCTXNJOXNOZTVUeW5Ha3pMbGtQWU9PQlNRTG10LUZNVzFCeUVjVVUwUURaREZKMGJjTV9BbmJDaWdGZEZGZW9IdlM1VTFNeDBQa0JzSlc5a3F4bGVWNmJkelBTbzNURERxeWxBZnFVa3V1R2UxSUJSMDhEemhYUkllcDZxa0lMNzVnaUtKbnd1MTJj?oc=5",
+      "source": "Superpower Daily"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+      "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+      "source": "Crunchbase News"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+      "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Amazon adjusts drone delivery operations after Meridian hot air balloon pilot raises safety concerns - KIVI-TV",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMHpCS3VZNF9vMVlMTHUtZ3FFUFNLb2ZucHAwNUl4ODlWY2NHX3h2bURKMk9DMF81UVk1TTlGQ01hV1cycUFZNWdkTEx5VkFJb2hUUkdLS1AxRF96OVRSZDNFMHZ0VlBnV1p3MjY5eG4yYmg0LWxoUDFfVHpKekdGQzlDNklhLWtBUmJ0d0RPNDFfbTlhcXlhanVTMmRTVHdVbzl5c1NCUzZCN2h1M3h0S2d3RjRZWFFuNUxfdGhBdUJCMnVoSGV0bFhFSDF6VmdVZzBjTkh5QjRGWnJHVjBkRG1IcDRIRS1UaHBqY0hrX3poVnFCbHVHYTVpenllQQ?oc=5",
+      "source": "Google News: robotics deals"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic to ban users from using its AI to develop ways to break encryption",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0ZEV21GQm5HaHhPWTB1SFRIdmgxOW5mQW0tNURIanJjYkJLZmtFQ0N5STR6WFJ2N056T24wdURBWU5fOTlNRWotU0h0a2dxYnpZNVpqZ2V2d2NiamNCOWtrNXRuM0tDNU43bmRSd1RWVEQ2eW1XR3k2aktrUzR6VmZPaXRNekNoNGplak9PdWZZM0ZmS0xJS1ByaXdxYUdZN2pQVUxsQ0lDMDJxdFYyUkt6R21nZk5QT2dV?oc=5",
+      "source": "Inshorts"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "New Data Center Demos an Energy-Saving Mode",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "source": "IEEE Spectrum AI"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 15,
+        "sector": "deeptech",
+        "company": "Modexus",
+        "what": "Thermal management and cooling technology",
+        "round": "Acquisition",
+        "amount_usd_m": 14500,
+        "amount_text": "$14.5B",
+        "lead": "Samsung",
+        "india": false,
+        "url": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+        "source": "Inc42"
+      },
+      {
+        "i": 12,
+        "sector": "deeptech",
+        "company": "Quantum startups (sector total)",
+        "what": "Quantum computing startups",
+        "round": "Funding",
+        "amount_usd_m": 6500,
+        "amount_text": "$6.5B (sector total)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+        "source": "Crunchbase News"
+      },
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "Exa",
+        "what": "AI search engine",
+        "round": "Funding",
+        "amount_usd_m": 500,
+        "amount_text": "$500M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2hsZkdUcHRwN1NqQXRMLUFaSDFzZGZnSjJiRF82X05mZFZaOW1oVnJUTmFMcGF4VHNYemc4UlV3R2E4N2VqNUtGOG84R254b1huNkpvSDFIOEFQY2RyWU0tcDMzTGxOd0VQWDNnMnRZdWdRMG9BbVZ3ZGQ4aG1DS2JFRjByejFkU3NZX0NBM3dBam9ZNGFZ?oc=5",
+        "source": "Yahoo Finance"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Path Robotics",
+        "what": "Welding robots for manufacturing",
+        "round": "Funding",
+        "amount_usd_m": 300,
+        "amount_text": "$300M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkNHZTk5a2d0cVlGQXFRcWRIQlBTM0NTUWRBbGM2UDExalBKM0RTQzBuMUJmbW5MYTNvZHdHMmpkZncwVWVGa2xFYl9PYTdPbWpMTzR3XzFsZzhWVVl3dzR1MnNIVXU2cFJ1NzRBUWhlZXJpNWNaMTF5aXppc09kTnhuVlc?oc=5",
+        "source": "JournalArta"
+      },
+      {
+        "i": 9,
+        "sector": "deeptech",
+        "company": "Valkai",
+        "what": "AI life sciences platform",
+        "round": "Funding",
+        "amount_usd_m": 250,
+        "amount_text": "$250M",
+        "lead": "Sequoia, Index and a16z",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHRtZS1iMV9pdDRDbU10S3ppMU53eHZheW1HQUE5UkN2Rk9oUkIxMWdGWEJLT1ZuQTV0TER2MjFIU1ROeTZ3RjBsc0ltMmNVQVhueXZUZXNfal81MGpxZE9fZkpYRVZxbVJIQXdSM09IaG0xVE90SEo3dXZ5RlFxR2FPZTVreGFtQW5NVHZ0LVVMRWRwdGlNNDhPSENnVWZq?oc=5",
+        "source": "MLQ.ai"
+      },
+      {
+        "i": 17,
+        "sector": "ai",
+        "company": "Brain Co.",
+        "what": "AI company",
+        "round": "Funding",
+        "amount_usd_m": 150,
+        "amount_text": "$150M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUhmd09hMm45S2I5bEo1YWs1c3RwYjR2YkpNMm5wS0UyUDdxRk13cVBHdUF4QWtEblJpVmxielhGenIwUWRNNy1LM3Q5ZHBRQkplNTdjXzRKUVlPZTR2dHE5VURySnpuZDdaZWhEWElDbkpuTkFxdGlNRHJqSTRXeFF0TFo4WHNYZHhSZk5tQ2ZibjB0UzdPUWVpcDl3ZGZOVWN5UmJtZ0VidVNqN3lWNGZBVkJ2VWFNYkF5VGp0TkdRUkQ2bUNZOU1lZm1PQXM?oc=5",
+        "source": "Forbes"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "Slip Robotics",
+        "what": "Truck-loading robots",
+        "round": "Funding",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHhjYW5JUDIwM1lmUnZMakItLXlBR3ByRHpjTXpJdzBJTGdlZFNER3FFY0FabnMyeGdkNjU1TFJpX2dHbVZxSThkYjd0czlRX3FYZGd2M21nVkI1cUtIT0hseHU1ZUo5U3ltZ3lBY2laVmlHbzdobE1DWkNtVWR5U3JVX3FNWVZZT0dCcnlfbUhfQXE5azNWLVk0QVdfRE9sZXNZdWptdw?oc=5",
+        "source": "Axios"
+      },
+      {
+        "i": 20,
+        "sector": "ai",
+        "company": "Tessera Labs",
+        "what": "Agentic AI for enterprises",
+        "round": "Series A",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnBtMlhKTmthbnZuTFVyZllxS2xOTFBLMGdRN2Z5TnN1bWtyVFF6VFBZZkVFRF8yc1dkcHNyRzF5SllqeDdHYUNWQ3RFdjlkVVA3TkxUUzQ5a0VWWGtXTFBpMVBpdmNpeXd1NENMeU1KMFBPM0c5cVVxQ1RPUTJsa3UxbzZzNHZEQURmT0cxcGlpZTAxc205czU3TDUxWjVUekE1MEZzMkVwaXVsZHNR?oc=5",
+        "source": "The Business Journals"
+      },
+      {
+        "i": 13,
+        "sector": "ai",
+        "company": "Hercules",
+        "what": "AI-generated custom business software",
+        "round": "Funding",
+        "amount_usd_m": 41,
+        "amount_text": "$41M",
+        "lead": "General Catalyst and a16z",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 10,
+        "sector": "robotics",
+        "company": "LatentWorlds",
+        "what": "Physical AI data tools",
+        "round": "Seed",
+        "amount_usd_m": 31,
+        "amount_text": "$31M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeks0TDhEaGFTQXVhTEtKTER6MmVIZEs5dEo3UHpSbnhyWExyajdYMHdsemlnblFCOXBCZnFMa1ZyeXRHaW5wR18xeXQya3JYcEZmVlI1ZE5UT1ZxbnZCVDE4dGI5TUlDWl8xX3lyemlyTHJCVnBlM3NPSnJjdzI2Nm4tNTNINWpsTDhydA?oc=5",
+        "source": "Unite.AI"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "World Mechanics",
+        "what": "AI interpretability for robots",
+        "round": "Funding",
+        "amount_usd_m": 30,
+        "amount_text": "$30M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 19,
+        "sector": "ai",
+        "company": "r.Potential",
+        "what": "AI workforce planning",
+        "round": "Funding",
+        "amount_usd_m": 25,
+        "amount_text": "$25M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVhkeEpaMzgtRkg0Y3ZfbF9RT3VJOTVKTFJBZU1DYlZxWDdTODY4dkJySkZVQlRPeU1nakNsajJrOHBRdGNidzVHYzdhMjh4NlVTQ0txUWFNX3ZIZXJCV0lrOElpdTY3c2hsTlM4bVJ0WEVxb29pdGRwa3l0NXFwcHhfcnJRR1BDdEdNUWVEajdyajZoX2J5ZTk3YnFETW5PbzdtVkxaU0NiYnM1OTFRVzB6bnVoQ0luSXZvVUpxZ2M?oc=5",
+        "source": "Google News: robotics deals"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "Reflection Robotics",
+        "what": "Deep-learning robots for electronics assembly",
+        "round": "Seed",
+        "amount_usd_m": 12,
+        "amount_text": "$12M",
+        "lead": "Cota Capital and Fusion Fund",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "Calyx",
+        "what": "AI operating intelligence for poultry",
+        "round": "Series B",
+        "amount_usd_m": 10,
+        "amount_text": "$10M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa19QMi1RVGpJZk85bjQ4anQwbE13U1I5Z2VLVnFOcExBd0JpY0pWUTJCUUVOLWxDOWJnekFNSnVrUUNKdVJ2UjJqUXB5VE1PanpPUVVaRW1sU3Y4bGJuR2kyeG5QZDN4cENTNlhWaTBSTWVWeHVtMmsxeE5wOVFGN1VBb19oU3plbTh4SnI1blRhWW5s?oc=5",
+        "source": "Unite.AI"
+      },
+      {
+        "i": 22,
+        "sector": "ai",
+        "company": "Bevado",
+        "what": "AI for rental property operations",
+        "round": "Funding",
+        "amount_usd_m": 10,
+        "amount_text": "$10M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN0NxZWpfSzN1Sk1LOVkzS0ZFbDNkNEtPNk1ONU8wekJBZEJZWlpVdUxrYnlLREd5Z2pTSkJIT3UwYkpGSlRuaWpHVnlNZDJYZ2FNVFMwZnhFWTBFeGZwZ2JpbkgwRlVKaDlja0g4U2xqYWdxNU54X2t1ZlpidHFBeUpnWFVncWdpUzRR?oc=5",
+        "source": "FinSMEs"
+      },
+      {
+        "i": 14,
+        "sector": "ai",
+        "company": "Curium",
+        "what": "GEO AI visibility for brands",
+        "round": "Seed",
+        "amount_usd_m": 9,
+        "amount_text": "$9M (₹83.3 Cr)",
+        "lead": "General Catalyst and Nexus Venture Partners",
+        "india": false,
+        "url": "https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/",
+        "source": "Inc42"
+      },
+      {
+        "i": 21,
+        "sector": "ai",
+        "company": "AgentPhone",
+        "what": "Phone numbers for AI agents",
+        "round": "Funding",
+        "amount_usd_m": 4.5,
+        "amount_text": "$4.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 23,
+        "sector": "ai",
+        "company": "Burger Index",
+        "what": "AI unifying online food and grocery data",
+        "round": "Seed",
+        "amount_usd_m": 4,
+        "amount_text": "$4M",
+        "lead": "Sparking Capital",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYVUxMGZrSE81ampHTmRhQnF4M284VGZnZWJYN1h1Y01BNmtQMjFWS2FfeUxoZ05HWnhsQ2ZkMnc3Unp2cG9SdUVseWt2VENrRlJ5NTBfY2I3bzlOUlU4c1dUTFNRVnJzRUVacVBuRnZmOUsyaTJBZC1SXzFTY0kwWW9NemtxeDg5cFN2R2tabDNQY3JSQVVOczRVdVBGLURWYlpITVEtcUlqQmo2bnNBdmxFdjlfay1xd18tQnhldzZ6ZTZMbGc0?oc=5",
+        "source": "citybiz"
+      },
+      {
+        "i": 16,
+        "sector": "robotics",
+        "company": "Gondor",
+        "what": "AI robotics for stone manufacturing",
+        "round": "Pre-seed",
+        "amount_usd_m": 1.8,
+        "amount_text": "£1.4M ($1.8M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://analyticsindiamag.com/ai-news/samsung-to-acquire-modexus-for-145-billion-in-ai-data-centre-cooling-push",
+        "source": "Analytics India Magazine"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "AskWhiz",
+        "what": "AI assistant for equipment maintenance",
+        "round": "Funding",
+        "amount_usd_m": 0.65,
+        "amount_text": "€600,000 ($0.65M)",
+        "lead": "Early Game Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2JNS0JiMmt4ak5NSEd2ODhhNnVJTlVIb1Z1RGVEbnpGeXVyUEJ3UnQxOHRnNUlfXzJVeXJVdE5hMm5laHVBeGlBRlRFdEpQZUxyVmRiSkg4RTZvUVdPa05UTlVsMUNZb19ITTR2MFFYUkdPNDZzekphVjdGRGgxX1E5eE5SSW9kdndiMTRVTTNPaFVkbTU1MnpmamwwNHBvaW1YOFdVbkpfSUhIQ2xnelR5dk9CS2gxaGNj?oc=5",
+        "source": "Konsulteer"
+      },
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "Microagi",
+        "what": "Robotics startup",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5",
+        "source": "Business Insider"
+      },
+      {
+        "i": 8,
+        "sector": "robotics",
+        "company": "Autonomous a2z",
+        "what": "Physical AI firm",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Kanematsu",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4S3l0V2tpZE9fUjRjUWdwTHZ3UEVNNUZHdl85cWhTV2h4VXZkVHp5eUF0U1g5bG1jaTBTOGw3V2FNUEdMdl9QSU5oTnhCSGdHbWJZ?oc=5",
+        "source": "Wowtale"
+      }
+    ],
+    "totalUsdM": 22499
+  },
+  "playground": [
+    {
+      "headline": "Claude Learns to Use a Robot Arm",
+      "body": "A maker hooked a large language model to a robotic arm and let it figure out how to pick up objects. The model reasons through the steps, then sends movement commands to the arm. The project suggests language models can make robot training less tedious.",
+      "why": "It hints that AI reasoning could one day teach robots new skills without hand-coded demos.",
+      "maker": "Unknown",
+      "url": "https://www.hackster.io/news/giving-claude-a-robotic-arm-f7e240fa9de3",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Wearable Extra Limbs Borrow Spare Nerve Signals",
+      "body": "Researchers are building supernumerary robotic limbs—extra arms, legs and fingers worn like a backpack. Most current designs are controlled by foot pedals or ear muscles, leaving hands free. Some teams are exploring control via unused bandwidth in nerve signals.",
+      "why": "It shows we may soon add practical extra limbs rather than just replacing missing ones.",
+      "maker": "University of Cambridge and others",
+      "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
+      "source": "Robohub"
+    },
+    {
+      "headline": "Five People, One Desktop, Four AI Models",
+      "body": "During a two-day hackathon, the Dharma-AI team trained two small language models, quantized two, and served four at once on a single Lenovo ThinkStation PGX. The goal was to keep sensitive company data off public APIs while still letting employees use AI assistants. They also set up continuous learning loops that updated models overnight.",
+      "why": "It suggests a single desktop machine can now host a private, continuously learning AI stack for a business.",
+      "maker": "Dharma-AI",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 3,
+        "label": "ARLOG picking arms learn from every warehouse pick"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 5,
+        "label": "Biomechanical accuracy beats photorealism for humanoid training"
+      },
+      "headline": "Record Indian warehouse pickers with stereo cameras plus wrist and finger motion tracking, sold as grasp-and-failure data for picking robots",
+      "body": "ARLOG's arms improve from real picks, including failed ones, and the brief argues that robots learn more from accurate body motion than from pretty pictures. Indian e-commerce warehouses run millions of hand picks a day across odd items like pouches, bangles and loose produce. A dataset that pairs first-person video with measured hand pose and labels every fumble, regrasp and drop would give picking-robot makers the messy examples their own fleets take months to collect.",
+      "who_pays": "Warehouse picking-robot makers and the operators of storage robot systems who want to handle new item ranges faster without months of on-site learning.",
+      "data_needed": "Stereo egocentric video of picks from bins, synced hand and wrist tracking from lightweight gloves or markers, item identities from warehouse scanning systems, and labels for each failed or corrected grasp.",
+      "why_fail": "Robot makers may find that human hand motion transfers poorly to suction cups and two-finger grippers, so they keep preferring data from their own robots in the field."
+    },
+    "contrarian": {
+      "story_n": 2,
+      "consensus": "Reflection Robotics shows that small amounts of real camera video are enough for precise factory work, so buyers will shift spending toward small, carefully labeled demonstration datasets.",
+      "against": [
+        "Sub-millimeter precision on a few demonstrated tasks says little about generality; the camera hardware and fixed factory setup may be doing much of the work, not the data recipe.",
+        "If each task needs only a little data, buyers will collect it themselves on their own lines in an afternoon, which shrinks the market for outside data vendors rather than growing it.",
+        "Startup launch claims usually come before independent tests; many past precision demos failed when lighting, parts or fixtures changed, which is where large or simulated datasets earn their keep."
+      ],
+      "bets_otherwise": "Nvidia, whose robot tools lean heavily on simulation and synthetic data, and simulation-first robot learning groups are betting that scale and synthetic variety still matter more than small real datasets.",
+      "settle_it": "Published results showing the same model hitting its precision across many customer sites and new parts with only a few hours of fresh real video each, measured by a third party."
+    }
+  },
+  "cost": {
+    "usd": 0.0591,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 5,
+        "inTokens": 34752,
+        "outTokens": 8916,
+        "cost": 0.0079,
+        "models": {
+          "anthropic/claude-haiku-5.5": 5
+        }
+      },
+      "write": {
+        "calls": 5,
+        "inTokens": 8896,
+        "outTokens": 2805,
+        "cost": 0.0058,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 5
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1787,
+        "outTokens": 305,
+        "cost": 0.0004,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5963,
+        "outTokens": 594,
+        "cost": 0.0102,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 4117,
+        "outTokens": 2349,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1535,
+        "outTokens": 378,
+        "cost": 0.0032,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3205,
+        "outTokens": 861,
+        "cost": 0.03,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 290,
+    "unique": 211,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Tech Funding News",
+      "r/LocalLLaMA",
+      "r/robotics",
+      "Hacker News",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-10T00:16:55.189Z"
+}
