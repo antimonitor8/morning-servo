@@ -1,0 +1,873 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Friday",
+  "sunday": false,
+  "number": 44,
+  "paper": "The Morning Servo",
+  "readMinutes": 10,
+  "stories": [
+    {
+      "id": "62a91b4e1d",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Black Forest Labs buys Zurich robotics startup mimic robotics",
+      "takeaway": "Black Forest Labs has acquired mimic robotics and will use its robot hands, wearable data recorders and video-action models to sell complete factory robot systems. Zurich becomes a robotics hub for the German AI company.",
+      "deck": "The Swiss startup's dexterous hands and wearable data recorders will anchor a new robotics division.",
+      "body": [
+        "Black Forest Labs, a German AI company known for FLUX image and video models, has acquired mimic robotics, a Zurich startup founded in 2024 by ETH Zurich researchers. The terms were not disclosed. More than 60 mimic employees will join Black Forest Labs, bringing its total headcount to about 175.",
+        "The new Black Forest Labs Robotics division will sell complete robot systems to manufacturers. These systems use dexterous robotic hands and a software approach called a Video-Action Model, which predicts robot actions directly from video. The companies said their combined system has already been tested and deployed at Audi.",
+        "Black Forest Labs will also offer its FLUX world-action models to other robotics companies through open-weight releases, an application programming interface, and a private paid version. The Zurich office becomes the company's third hub after Freiburg, Germany and San Francisco."
+      ],
+      "why": "A major image and video AI company is now selling factory robots built partly on data from wearable recorders and teleoperation. That is a direct signal of how much large model builders will pay for human demonstration data in physical work.",
+      "hard": "The acquisition was announced with no purchase price, and the Audi deployment details are thin, so it is hard to judge how far the system is from wider commercial use.",
+      "terms": [
+        {
+          "term": "full-stack",
+          "meaning": "Building and controlling all the parts of a system, from software to hardware, rather than supplying only one piece."
+        },
+        {
+          "term": "imitation learning",
+          "meaning": "A way to teach robots by letting them learn from human demonstrations instead of hand-written rules."
+        },
+        {
+          "term": "Video-Action Model",
+          "meaning": "An AI model that predicts both what a robot sees and the actions it should take next."
+        },
+        {
+          "term": "open weights",
+          "meaning": "Publishing the inner settings of an AI model so other companies can inspect, run or adapt it themselves."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "robotics",
+          "industrial automation"
+        ],
+        "task": [
+          "robot manipulation",
+          "robot training data"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjdXVaQTA5dzlaZXozeHFoaU8yQUdLOGtnel9Id3BPVkhVN2JPYjY2ZC1xLVBlRzBtcVZlbTFwN1c2dVNRdkJzb1lma1h1YVVrSTh6M3l4RmNsNUkyREtJQTVFU3U3LXdxX0hsekRkZktLR0dHZXdEdWZ0ZGNjUQ?oc=5"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjhfTHpuZGFTcjRaaXNxNDMzaUcydF93cVJrN0dKbTItcjFkTVhhS3JjcU40WjJwZDRKbEhXVFNhb0FWNkRWUHBHOEdIUmJmeFJiTnhGX0FDVldJYkZ5MzR3SG1vUURkaDB1ck1pNzY1YTl0cXB0SGxiODBXYmlka0k4ekFaaDk2d18yRUswWkM0cm5SalJXQnNlYnh6U3g1d2ZuY0tHNThDamQ1OUd2OTNUb0NBdk1KcEdicEZ3?oc=5"
+        },
+        {
+          "name": "Sifted",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFctZmlNY3daTXBjNnM4SGgta1kzdE1DdFFvMDJmd2xEamlUSTBvbkRLRU4xelIxdWVKYldMZWpHTmJXLUlvREV3V2NUc1dibUw1cXZFZ3Y0UnNHdHctTTA3R3RuNExPNklDbU41V3hDOWNXZTNFS0JUYzFEMmwtaGpFTlhCNGhyTXdiT0lzcERxb0FfczVhS1VKdlhoNXJzY3VVSVhyUUIwMExET3FaUg?oc=5"
+        },
+        {
+          "name": "TMCnet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1d1UUNsdVdLTUxobEZSRmxMOUdoMVpONnhmWUk3WV9hblFNN3ZoSkhXR3RvZVBJTTJSQkkxV2FYU2oyOVhnZ2ZJRTRkYy1tVEFXUldJOHpXb0VBUW1CWFlUaG5aWXdlU1Y3NzQ5TW40MWFUNndYeWhxbWdoSFhpUlhBSkxaaFF4REFSVTZFdWswRklTUGRHUl9BSHZ3Wm5COFRuNGpBRjJrc1RGRUtpdUxkbw?oc=5"
+        },
+        {
+          "name": "The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5"
+        },
+        {
+          "name": "Startupticker.ch",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ202WjB4NkVsVXNDVm5YOUVxYzgtczZkdURVUEJla2UtM3pPZnR3a0stR0N0OUR3U2FINFRXOEM0WUNtdFNiUXdYM2NsMGI0YnBJcG9tMFpRWVpUbmpFSjE1WGh2VllNMjhzQ1VvcFNwQ3l2UnR4Yld4U2V3cEdPZXh5YzY?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UM3llVHU3blY3RS0xRFB2NlJYVk9QUk11MDh3N29FWlNmM1pJVkxLb2ZvQk5vWnI4RnpRdlA3QWpPWHFFeWU0ZmhGd1pNZDVnTGdrVVFCN2hLNzRscTJ2N0NDcE1aak0yOUJ1T2tGeDFkRWlRUEE?oc=5"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VNlpJYk9TQlg2UV9CWU12Q3JfVndLTkNlYTNGUHNQelRqWnNRY0otcndMeWFpRnhHbUtOQ2pBYWYyQQ?oc=5"
+        },
+        {
+          "name": "NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXF0em5oQXFEcHFLWWVtRUFCWXpkaDF1QTFSZE4xRWtoX2JPWUF0Ulk5bHJrdUxlblhFV0tvZHJDTjJCQWd4RV9NVUZBNkJhQjgtS291TE1OV28wTnpWcmdQNzV4MGZZdEpzLW1LU2NUX3ZZampzeVpRUmdMbHlWc3dYWDVvUHI0eHdZZVVFQ1c?oc=5"
+        },
+        {
+          "name": "explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXU1eF9zdF9VbjIyVm10enB4ZFZLZHRZbFRrVkNCOW5TM2IweFREVUlnZ2EzRTBsSlVlamVOcGJmWFM3a1ViZGZGV1MwUmZQSDRJcGJVaHVPU0JUQVpiR2hVNHBUd3hOWmhzUUZ5aFBDRFZRZnIzQ25YZ1B6d1FYa0xZN2U5Uk1LRlIzTUpmWlpFcS1uT1Fhd0lzZzhoYW1LUk9qUUd6bVlnRVQ4OGlTZ1J3?oc=5"
+        },
+        {
+          "name": "The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWVTSWI3NWEyWkxxLVlfUWxtNmo3M0JiSG40d051UTdMVEFPVkVncjc4NVBIbzJrZmJHN1ozd2MyeHpsNXpwdEtzNFljYWtqOEN5X1hsTC03bmprclpZWTZOZzVzcTdhaHNXaVRqcDFoM0RiX190TlZZa3pybkplWWRuaXFGd2c5VDdEM0JPbUhUYmNRam5N?oc=5"
+        },
+        {
+          "name": "Startupticker.ch",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ202WjB4NkVsVXNDVm5YOUVxYzgtczZkdURVUEJla2UtM3pPZnR3a0stR0N0OUR3U2FINFRXOEM0WUNtdFNiUXdYM2NsMGI0YnBJcG9tMFpRWVpUbmpFSjE1WGh2VllNMjhzQ1VvcFNwQ3l2UnR4Yld4U2V3cEdPZXh5YzY?oc=5"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTd2UnlDSmdXVDk1bUhiSlBOZThRZHQwNjg3dzRwMmZTX3J3TS1iZFB1cllZekZkVndnVk5sbExkUE95cUNYN091Tk81ZVhwWlVsdWoyeXJaM2Frb2FybjdhS0dEVzk2ZU02ZTVocWowMnlpLXpya2NaR3E0LUwtZUtNZmc3TEU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "41d73bbfdc",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Humanoid robots shift from staged demos to factory work",
+      "takeaway": "China is leading in making humanoid robots in volume, while US companies are testing them in real factories. Indian firms are now being judged on whether their robots can survive daily industrial use.",
+      "deck": "China set the pace in humanoid production, US firms pushed factory trials, and Indian players faced the harder test of industrial reliability.",
+      "body": [
+        "The race in humanoid robots has moved past showing off impressive one-off demonstrations. The new measure is whether these machines can hold up in real workplaces day after day.",
+        "China is ahead in building humanoid robots at scale. Companies in the United States are putting them into factory trials. Indian robotics firms are now under pressure to prove their machines are reliable enough for industrial buyers.",
+        "This matters because industrial customers care less about a robot doing a perfect dance routine and more about it working safely without breaking down during a shift. The source material is thin, so specific numbers on production volumes or trial results are not available."
+      ],
+      "why": "The shift toward industrial reliability means training data will increasingly need to come from real factory floors and repair situations, not controlled labs or staged tasks.",
+      "hard": "The report is based only on a feed summary and does not provide production figures, trial outcomes, or how close Indian firms are to meeting industrial reliability standards.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Humanoid robots"
+        ],
+        "task": [
+          "Factory deployment",
+          "Industrial automation"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/deep-tech/the-robot-race-is-no-longer-about-who-builds-the-best-demo"
+        }
+      ]
+    },
+    {
+      "id": "1a0feb3547",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia's new filing lists eleven major risks to its business",
+      "takeaway": "Nvidia told US regulators that export limits, weak financial controls, China losses, startup writedowns and neocloud trouble are now real problems, not just possibilities. They add pressure on chip supply and the open-source AI ecosystem.",
+      "deck": "Export rules, excess China inventory and partner guarantees are among the problems now acknowledged rather than described as possible.",
+      "body": [
+        "Nvidia filed its delayed quarterly 10-Q report with the US Securities and Exchange Commission this week. The risk section grew from three warnings to eleven. Several of them now describe problems that have already happened.",
+        "The company said it took a $0.4 billion loss on unsold H200 chips built for China. It can no longer sell those chips there at all. It also said internal financial controls should no longer be relied upon, and that it faces multiple shareholder lawsuits.",
+        "Other warnings cover roughly $118 billion in guarantees tied to neocloud partners, a $1.8 billion loss on startup investments, and possible fines over export compliance. Nvidia also said lobbying against open-source models could hurt its planned $12.93 billion purchase of Hugging Face, a platform for sharing AI models."
+      ],
+      "why": "Nvidia's troubles reach the companies that buy and rent its chips. Weak neocloud demand and open-source policy fights could slow the computing supply that robot training and simulation workloads depend on.",
+      "hard": "The filing does not restate past financial results, so the true scale of the internal control problem is still unknown.",
+      "terms": [
+        {
+          "term": "10-Q",
+          "meaning": "A quarterly report that publicly traded US companies file with the Securities and Exchange Commission to disclose financial results and risks."
+        },
+        {
+          "term": "neocloud",
+          "meaning": "A new type of cloud provider that rents out specialized AI computing power, often built around chips from a single supplier like Nvidia."
+        },
+        {
+          "term": "export control",
+          "meaning": "Government rules that limit which products can be sold to certain countries, often for national security reasons."
+        },
+        {
+          "term": "securities class action",
+          "meaning": "A lawsuit by shareholders who say a company misled investors and caused them to lose money."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "semiconductors",
+          "AI infrastructure"
+        ],
+        "task": [
+          "corporate risk disclosure"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        }
+      ]
+    },
+    {
+      "id": "2428f01339",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia will keep ownership of AI systems sold to regional cloud providers",
+      "takeaway": "Nvidia says it will retain ownership of computer systems it supplies to regional cloud providers, and verify their location and users. The change is meant to stop its chips from being routed to China without permission.",
+      "deck": "The newest Vera Rubin chips will only be offered to regional cloud providers under this system.",
+      "body": [
+        "Nvidia CEO Jensen Huang told the US House Intelligence Committee that the company will keep ownership of complete computer systems it supplies to regional cloud providers. The providers would not be able to resell systems they do not own.",
+        "Under the plan, Nvidia would use inspections and fleet tracking tools to check where each system is and who is using it. Cloud providers would also have to disclose end users and get any required US licenses before providing access.",
+        "Huang said the change responds to evidence that Nvidia chips were diverted to China, including systems linked to Megaspeed. Nvidia says its Vera Rubin chips, already in volume production, will be offered to regional cloud providers only under this new framework."
+      ],
+      "why": "Tighter US oversight of where high-end AI chips go could shape which countries and companies build large robot training pipelines. It also shows export enforcement creeping into actual hardware ownership, not just sales paperwork.",
+      "hard": "The plan depends on cooperation from regional cloud providers and government agencies, and it is not yet clear how many providers will accept terms that leave Nvidia owning the equipment.",
+      "terms": [
+        {
+          "term": "Cloud provider",
+          "meaning": "A company that rents computing power and storage over the internet."
+        },
+        {
+          "term": "GPU",
+          "meaning": "A graphics processing unit, a chip widely used to train and run AI models."
+        },
+        {
+          "term": "Export controls",
+          "meaning": "Government rules limiting what products can be sold or sent to certain countries."
+        },
+        {
+          "term": "Diversion",
+          "meaning": "When a product is rerouted from its intended buyer to an unapproved one."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "Cloud infrastructure"
+        ],
+        "task": [
+          "Export compliance",
+          "Supply chain tracking"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ]
+    },
+    {
+      "id": "7e44d7236d",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "OpenAI Says ChatGPT Used 27% Less Electricity Per Request",
+      "takeaway": "OpenAI said energy use per ChatGPT request fell 27% and on-site water use fell 49% between March and July. The company did not share total consumption numbers, so the claim is hard to verify.",
+      "deck": "The company gave percentage changes but no absolute totals for power and water use.",
+      "body": [
+        "The company said average energy use per request fell 27% between March and July 2025. On-site water use fell 49% over the same period. The figures refer to running ChatGPT, the widely used AI assistant that answers questions and writes text.",
+        "OpenAI did not give absolute numbers for total power or water consumed. A percentage change without a clear baseline is hard to check. The company has previously said it is working to make its data centres more efficient.",
+        "Data centres that run large AI models use electricity to power computer chips and water to cool the equipment. Many AI companies now publish efficiency claims as customers and governments ask questions about resource use."
+      ],
+      "why": "Efficiency claims by large AI companies signal how much computing and cooling infrastructure buyers will need as model use grows. Training data and robotics compute demand follow the same resource constraints.",
+      "hard": "Without total consumption figures or a clear baseline, the reported percentage drops cannot be independently checked.",
+      "terms": [
+        {
+          "meaning": "A large facility full of computer servers used to run online services like ChatGPT.",
+          "term": "Data centre"
+        },
+        {
+          "meaning": "Water used at a physical site, such as for cooling, rather than water used indirectly elsewhere.",
+          "term": "On-site water use"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI Infrastructure"
+        ],
+        "task": [
+          "Energy and resource reporting"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "New AI system rebuilds large molecules from microscope data",
+      "what": "OpenAI built a set of tests, and found that agents based on one of its large models, GPT-6.2 Astra, can reconstruct molecular structures from raw microscope images. In some cases, the model wrote its own code rather than relying on standard lab software. Analyses that usually take scientists weeks were completed by the agent in a few hours.",
+      "why": "This could speed up drug discovery and biological research by letting an agent handle much of the slow, expert-heavy task of figuring out molecular structures.",
+      "who": "OpenAI, Ligo Biosciences",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "title": "Reconstructing molecular structures with AI"
+    },
+    {
+      "headline": "Robot learns to ride a self-balancing wheel from a manual",
+      "what": "Researchers took a set of simple instructions—described as a manual with rules for balance, safety limits and how to turn—and turned them into training for a simulated humanoid riding a self-balancing wheel. The robot learned to turn and complete obstacle courses in simulation. It succeeds on at least 87% to 90% of turns and both weighted challenges in the reported setting.",
+      "why": "This suggests robots could use instruction-based practice to learn new physical skills while retaining earlier ones, rather than needing to be retrained from scratch for each new task.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.14151",
+      "source": "arXiv cs.RO",
+      "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel"
+    },
+    {
+      "headline": "Robot studies",
+      "what": "Researchers segmented 300 hours of human teleoperation data of two multi-fingered tactile hands into short contact snippets—moments when a hand grasps, manipulates or releases an object—and linked them into a graph. Given a new instruction, their approach plans a path through these snippets and fits the motions to the object. In the reported trials, this method succeeded in 80% of cases, against 18% for a coding agent without contact snippets.",
+      "why": "This could make multi-step dexterous manipulation cheaper and easier to extend to new objects or tasks, because the robot would not need fresh demonstrations or further training for each new target.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.14378",
+      "source": "arXiv cs.RO",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition"
+    },
+    {
+      "headline": "Robot lima beza deka",
+      "what": "Researchers describe a scheme where a large language model directly modifies the weights of an already deployed robot movement controller, without retraining. In simulation, the robot produced behaviors it had not learned during training and restored movement after simulated sensor or actuator faults. It recovered from 30 of 32 fault cases, with a median recovery time of 36 seconds.",
+      "why": "This could let robots adapt to damage or changing conditions during a job, reducing downtime and the need for human intervention in real-world operations.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.14417",
+      "source": "arXiv cs.RO",
+      "title": "Large Language Models Can Edit Robot Policies in Weight Space"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Tech Mahindra partners with robotics startup CynLr for manufacturing",
+      "what": "Tech Mahindra is working with robotics startup CynLr to bring robotic automation to product assembly and equipment maintenance in automotive, semiconductor and aerospace manufacturing.",
+      "why": "This broadens the use of physical robots in Indian industry beyond software-driven AI, showing established IT firms moving into industrial robotics.",
+      "who": "Tech Mahindra and CynLr",
+      "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+      "source": "Analytics India Magazine",
+      "title": "Tech Mahindra Partners With Robotics Startup CynLr for Manufacturing"
+    },
+    {
+      "headline": "Foxconn explores making AI servers in India",
+      "what": "Foxconn Chairman Young Liu met government officials in Delhi and Mumbai and said the company is looking at AI server manufacturing in India, beyond its current focus on assembling iPhones and other Apple products.",
+      "why": "Foxconn already makes AI servers for Amazon, Google, Microsoft and Nvidia, and moving some of that work to India would add a major new layer to the country's AI hardware supply chain.",
+      "who": "Foxconn",
+      "url": "https://inc42.com/buzz/foxconn-eyes-entering-indian-ai-server-manufacturing-market/",
+      "source": "Inc42",
+      "title": "Foxconn Eyes Entering Indian AI Server Manufacturing Market"
+    },
+    {
+      "headline": "Oolka raises $45 million for AI-led personal finance services",
+      "what": "Bengaluru-based Oolka raised $45 million, about Rs 415 crore, in a Series B round led by Bessemer Venture Partners with participation from Prosus Ventures, Accel, Lightspeed and Z47.",
+      "why": "The startup plans to expand Dhruva, an AI agent that offers personalised guidance on borrowing, repayments and savings, which points to growing investor interest in consumer AI that can act on a user's behalf.",
+      "who": "Oolka",
+      "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
+      "source": "Inc42",
+      "title": "Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services"
+    },
+    {
+      "headline": "Amazon launches AI tools for sellers and skills training in India",
+      "what": "At its Smbhav summit, Amazon introduced an AI feature called Seller Assistant Workflows to automate tasks like order management and price tracking, and said AWS will work with the National Skill Development Corporation to train 300,000 people in AI and cloud skills over three years.",
+      "why": "The moves push AI into everyday e-commerce operations and expand the pipeline of Indian workers trained in AI and cloud computing.",
+      "who": "Amazon and National Skill Development Corporation",
+      "url": "https://entrackr.com/snippets/amazon-rolls-out-ai-tools-for-sellers-targets-10-of-indias-textile-exports-by-2030-12893659",
+      "source": "Entrackr",
+      "title": "Amazon rolls out AI tools for sellers, targets 10% of India's textile exports by 2030"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Elsewhere",
+      "headline": "Google to Deploy its First Commercial Quantum Computer at MIT",
+      "url": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5LTBKTmdOVnNURjcyM1JYOVdCbnZNV2RuaUV4TEY1dHQzNUVEbUd6bGR5U0JvOUZvcVR5UTZrWVNKRkNZaW9PejJpRlp4TXBYeUt3MVZ4TnFjRVVGSkktOVhiSXVsbTU3cnlXeTZZT1pfa3RKRTBKSTdB?oc=5",
+      "source": "WIRED"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Robotics: Europe’s 10 most-funded companies in H1 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkZPajFFT0FSR1hmOHk2M3dISDJEZTN4UWtfRVpxbW96aTFmZGdUMlRFSVdRMUprNnowTm12QjhBRnlHQjlxVVFud1FQc2ROazBRYXFuc1M0bjlySEhqUnFkUTVpWk1vSEZtVVBoVGZvam1WX2VCNHhIMzVuakppaHZwbzNhcU0?oc=5",
+      "source": "Tech.eu"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "How Hai Robotics doubled its contracted robots in three months",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+      "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+      "source": "Crunchbase News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "SpaceX Gets First Major Nod for $50 Billion Arizona Data Centre",
+      "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "DeepSeek's Massive IPO Plan Raises Fresh Questions for Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlZybnJDNHpRQk00RWR6c3RKYVJ1Tk15ejZmNXJzTVRyVExkX2RCV3FPRUhyRmkxTnRnNGwyQWpNVS1YOFV3elk3d3QxNXMxY2p1aWxGY3lXT1ZHRDBZQ2w3NEZab1c3dlVaa3FkQkVHNWd3X3lCRHlETkZRRHptaG1zQlE3Zl9sMzhmZTNwNF81ckpxQVhyYkZkUkNXdw?oc=5",
+      "source": "Yahoo Finance"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "source": "The Robot Report"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "Rogo",
+        "what": "AI platform for Wall Street banks",
+        "round": "Funding",
+        "amount_usd_m": 400,
+        "amount_text": "$400M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZVTJ5Q0pnMURLS3F5MkJXNEUyWGY1NFNZX2tnTnh5NDNpRU1jXzAwaFNVVU5naDdnQU5KZW43Y1FpeGRkM1dJVFg2ZlNVOXdqVzZra2Y1eUlrMnpJamJ5Nml0Rm05WWdVdWNIanRwa2R3V2xaVHc?oc=5",
+        "source": "BigGo Finance"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Auterion",
+        "what": "Military drone software maker",
+        "round": "Series C",
+        "amount_usd_m": 150,
+        "amount_text": "$150M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tQWFSNXBpWHlpbVJWejZSdU5xUE5lSk1ybE5pNllVTVJMRWxsTW5xRndXWUIxNGNZamM3YmZVcEZfT2RZMVVIVFpPRHp6N3hrcG9xUVVtWFI3cl8wZm9FSnFWaFNhMjA?oc=5",
+        "source": "Axios"
+      },
+      {
+        "i": 23,
+        "sector": "ai",
+        "company": "Runlayer",
+        "what": "AI agent policing platform",
+        "round": "Funding",
+        "amount_usd_m": 90,
+        "amount_text": "$90M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXJtcTZxV21rSm5ieHF3LVRUZzhJRW1sRTc4YnhWQ1ZVWkZxSHdqVXZITU1uMnktbEY0MHVWbEcxN1NhSDNkZ0I1Q3ctUXpjWGtnaHA1Z2ZmbU4wWVF1WFF2bjhuWjNwOXFfamNTTkNfSnF1UF9SWHBqS3FOV0tDaFQ0Z19RcG9hT05RbHpzR1dYQ09jc3lEVW5n?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 36,
+        "sector": "ai",
+        "company": "Tamnoon",
+        "what": "Israeli security startup",
+        "round": "Acquisition",
+        "amount_usd_m": 70,
+        "amount_text": "$70M",
+        "lead": "Palo Alto Networks",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXBNOXN1TEhCakl5ci1VbHVFMEtEbmRpVFczaE5KWUxWOXQ0T3dGQTMxQ090M2FXckNlZjVOMThvNWNueGpXZTBhaG53QXdVbGJQS01RQk9kR2ZoOXVBdzRLQVFzVTJXaXU4LVp6NGYwd1diVThsdkF3TFpqbEZ0SmRxeWZMWmYwcHY1X0lpNUR0UDMyOW1Vb3lqOFhPVG51?oc=5",
+        "source": "MLQ.ai"
+      },
+      {
+        "i": 19,
+        "sector": "robotics",
+        "company": "Autonomous materials handling robotics company",
+        "what": "Autonomous materials handling robots",
+        "round": "Funding",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkFsQUFMbE1sZno2UU5jbC1MMTVBUksxbHJ4WTZnTm13YmVkRWMxZWVaNElnYWtSYmhTU1lZNmlUQXlLd1NwTVhMNm1DT0ppSVlIbGlRRnVqaWZDS0lWMFdITGN0NWgtZDVhVzk0ejFTbTNfMVk1OW5KNVN2VmFCS1BvVzRBUzRkbzFMR2haZHBZREwxcG1mZG9QQUQtOXduY3RBcFdOeXA2ZUE?oc=5",
+        "source": "Modern Materials Handling"
+      },
+      {
+        "i": 10,
+        "sector": "ai",
+        "company": "Tacit Labs",
+        "what": "AI startup, Series A funding",
+        "round": "Series A",
+        "amount_usd_m": 48,
+        "amount_text": "$48M",
+        "lead": "a16z and Sequoia",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2t5Ny0ySTdkU2RBNWl0NmNfYXBlZF8wNUt0SWpUUl9BR2IwU2xpRlh2LWtQRENVcUdSODBwbzBHZ0hrb1NBOVlieUhLVlQtWnZ2VGFCemZUVHp2Z19tZUtGa2ZHdXFZanlyZG92MlFjU0J6RWNYVGNFeVktYjh6LXYtLUxtWVh4MjV6cno4Z1I5MTVvSFozc2x5NlJueGNDcXVnRQ?oc=5",
+        "source": "Fortune"
+      },
+      {
+        "i": 27,
+        "sector": "ai",
+        "company": "Oolka",
+        "what": "AI-led personal finance services",
+        "round": "Series B",
+        "amount_usd_m": 45,
+        "amount_text": "$45M",
+        "lead": "Bessemer Venture Partners",
+        "india": true,
+        "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
+        "source": "Inc42"
+      },
+      {
+        "i": 25,
+        "sector": "ai",
+        "company": "Ex-Tesla team AI compute startup",
+        "what": "London AI compute infrastructure",
+        "round": "Funding",
+        "amount_usd_m": 20,
+        "amount_text": "$20M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbTNRYVJ4VEJiZ3cwVmdrOE02MjRMZVo4Slg2cHdJZFd2NnRsUnJ1WDhHY29YWnlRSGRzS0hEN0J0a3JGMWlTbm5LTGhVdVhaYUJXcTBIQk5keG50NnJSNzFPWnNVR0hITDlqblc2RU9IRV9ZTGtHSkJSYXlCOUNDWG5NLVlscDVfVEJHbA?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 12,
+        "sector": "robotics",
+        "company": "Vound",
+        "what": "Robot-data startup",
+        "round": "Funding",
+        "amount_usd_m": 15,
+        "amount_text": "$15M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdm5CdjJWSGVqaktMSGpfYlFoX3YyNmdsMW5HYXFOclRmaFlzNWwwN051anJkY3RMeEttVmlrS1ZCZmpiaVFxM3l2aUYzS3o1LVRIOVZSODE4VjQ4TkRaVlpPOTR5elh1QUpGSmZXM0g0dFpJQTl6OUtKeGVPYkxhaGRNMjUzdlZSMVliRkx3cEQ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 30,
+        "sector": "ai",
+        "company": "Rive",
+        "what": "Industrial AI startup",
+        "round": "Funding",
+        "amount_usd_m": 12.5,
+        "amount_text": "$12.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEFtckxoWW5TQ0xtcHFMelc5UWdTdjg1S0p1TWdoV3JnTHB2MlBWOVR5N2VTN1BqZ0V4aGNkUE9nV01kN0xlRlVXLThiUTlFamRvVkgxa2hIbG5oeFltQkh4S05mQ2JNRnBhTFZfclBEcXUxbVU4S1hfZnBVUGl2SnRDNzlMajFKRnVxUXl3aVRiODI5c2c3QWNB?oc=5",
+        "source": "Axios"
+      },
+      {
+        "i": 31,
+        "sector": "ai",
+        "company": "MINML",
+        "what": "AI startup, Cambridge graduates",
+        "round": "Seed",
+        "amount_usd_m": 8.6,
+        "amount_text": "£7M ($8.6M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3psNFhHS2g3VzlWa1I4TVFJczR1cGJmb3E1WWVFcEUzUmJfX1prS3p3c3NWX3lxMlZWdzlTeWVUOGgwVl9oaFNmMGNSUGpOOWFaU3NwSzJHUnR3X3dnQlNDZlVXeWE4djhnUUdBNXFrSjlPd2xNX0dDM3hJRWVpMDlfa2paMVBEWnQwNjJQVQ?oc=5",
+        "source": "BusinessCloud"
+      },
+      {
+        "i": 17,
+        "sector": "ai",
+        "company": "Ninjacart",
+        "what": "Agritech B2B supply chain platform",
+        "round": "Funding",
+        "amount_usd_m": 6.2,
+        "amount_text": "₹57.3 Cr ($6.2M)",
+        "lead": "Flipkart",
+        "india": true,
+        "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
+        "source": "Inc42"
+      },
+      {
+        "i": 41,
+        "sector": "ai",
+        "company": "Sunflower",
+        "what": "AI email app",
+        "round": "Seed",
+        "amount_usd_m": 4.2,
+        "amount_text": "$4.2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "JISHIN",
+        "what": "Manufacturing AI operating system",
+        "round": "Pre-Series A",
+        "amount_usd_m": 1.5,
+        "amount_text": "USD 1.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CMWpNQXN1TjJzSE10SDVwckhmMmxIRmpKTlhPTjFleW40NGJqUGpGcjBabTU3SzRMQklqUzNtVGtiNTljX3c4ci1RNmRWTnhYbnNZ?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "EXP",
+        "what": "Robot-training startup",
+        "round": "Funding",
+        "amount_usd_m": 1.2,
+        "amount_text": "$1.2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOE1USjFXTWhpRWpvMk9sV3l4eFYtNlpkX2R5VndoZ2oyMzI4TkR6UzJUX05idGdDc0tlWkp0cXE0OVN2VzRTRXpldUdoN014LXNGRVI5d0gza3ZYRkVKci1sejZ3bklURnB1RUJiOXRKUWdjVWExRTh4N282cWE2TENIR3o5cmRQQnB4bE9ZTl9JNUk?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 39,
+        "sector": "deeptech",
+        "company": "AtomCrest",
+        "what": "Deep-tech sensing and AI startup",
+        "round": "Pre-Seed",
+        "amount_usd_m": 1.2,
+        "amount_text": "₹10 Cr ($1.2M)",
+        "lead": "Speciale Invest",
+        "india": true,
+        "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+        "source": "Entrackr"
+      },
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "DeepSeek",
+        "what": "Chinese AI model developer, planning IPO",
+        "round": "IPO",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmhmZmJmbE1YTzJURXY2Wi1YMDJ6SEs5eDIyUFlWRFRoSmdRNUlWQmRYb2c1cS1mSkhUQ0VHbTNIVU5KTHV1RVR3U01uNjlGR1BiRk5adUo2d2cxdnYtRC1icEpQNEI2QlNNUGZBTF9JWjg5eHktMklNd0xNekFEWmh3MEV2Sllqb1U3MkFTTkdQV3pIVHBnWWhPY01SMDg?oc=5",
+        "source": "China Labour Bulletin"
+      },
+      {
+        "i": 2,
+        "sector": "robotics",
+        "company": "ZaiNar",
+        "what": "Physical AI startup",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5",
+        "source": "Axios"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "mimic robotics",
+        "what": "Robotics company, now Black Forest Labs unit",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Black Forest Labs",
+        "india": false,
+        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 16,
+        "sector": "ai",
+        "company": "Conduct",
+        "what": "AI software modernization for enterprises",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 20,
+        "sector": "robotics",
+        "company": "Pangu Robotics",
+        "what": "Medical simulation robotics",
+        "round": "Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjc4S1pJTmQ1MTFpTWxvd0RNeHg5RENVUWIxSWM2REV5V0NUSmhnR081STBKZWxCRENpNk43Y09LdktXRm1FRHlfOU1icGlzYnM0eTM4MFVUa25yQ3FieXc5RFRWeTNRVFYwdUtSNVlsQmVZNDFpbGo4ZXpwTGtWVXlWRkxtdDgxLWNZY0ZPOVRQbklPUHpwSTI5LUlzMm1iSVdRQ25iOUZMQnpCTTBYMGNhTHZIQQ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 28,
+        "sector": "ai",
+        "company": "Foil",
+        "what": "Trust infrastructure for bots",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 33,
+        "sector": "ai",
+        "company": "Pulse",
+        "what": "Home-care AI startup",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Salesforce Agentforce fund",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ05mOXlYNE01MHphNWRXRk8wY1FRT0l6alA1cllKYnZjczJvY1NhTHBRVXZlMDM1QXctemhSVVhIZkV6aGtHdktKX253a1pqdmhZWVg4M3E5cXFsaEJQczdnWUY2OE1Da1lOMWp3UFg2LUdoc3hlSjFxcWR2aEJZMUloWHMzbU8xTTZScllEcGZINmJDbXk4UjNPa0RBUQ?oc=5",
+        "source": "Dealroom"
+      }
+    ],
+    "totalUsdM": 933
+  },
+  "playground": [
+    {
+      "headline": "Researchers steer cockroaches with backpacks to find trapped people",
+      "body": "A team in Singapore fitted cockroaches with small electronic backpacks that let them guide the insects toward targets. The idea is to send the bugs into rubble where larger machines cannot fit. Their antennae receive steering cues while the roach does the walking.",
+      "why": "It shows living insects can become steerable search tools in places that defeat conventional robots.",
+      "maker": "Nanyang Technological University researchers",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDZDWGJlRnFvS3N5bjlOX1gxU3R2RVhhTFpSbFE4SE5FcG81amVJYlhiMjNPUUdvcnpsNWk2Z3U5d2YzNlFOSEt4ajRuTXVaaF9XTlM5bVNqcUQwR1VOR1hDTUdLbVcxbGNQNTlMQkpFOEtOVGxmVVB6MjVjTXY2NWZvUDREaVNLc3c?oc=5",
+      "source": "Wisevoter"
+    },
+    {
+      "headline": "A humanoid robot paces runners by reading their heartbeat",
+      "body": "Researchers paired a Unitree G1 robot with ECG measurements and a controller that adjusts the robot's speed to keep a runner in a target heart-rate zone. In a 16-person study, following the robot kept runners in the zone 23.1 percentage points longer than using a phone's visual and audio cues alone. The robot gave people an actual moving body to follow, not just a number to interpret.",
+      "why": "A physical helper could make exercise guidance easier to act on than screen-based feedback.",
+      "maker": "Jinghao Huang and colleagues",
+      "url": "https://arxiv.org/abs/2612.14487",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "A hard-shell robot mouth smiles and snarls without fake skin",
+      "body": "This project rebuilt an open-source animatronic mouth so rigid 3D-printed panels move like escalator steps instead of a stretchy face. The all-hard-surface design produced readable speech shapes and expressions including smiling and snarling. Tongue-heavy mouth shapes still need work.",
+      "why": "Robot characters could stay believably rigid while showing real emotion, which suits practical animatronics.",
+      "maker": "Isabel Whelchel",
+      "url": "https://arxiv.org/abs/2612.13795",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "This printer sprays graphite, pours copper, and plates circuits in place",
+      "body": "Johnson Che built a multi-tool Voron printer that sprays conductive graphite paint, dispenses electrolyte, and runs an electroplating head. Spring contacts charge the painted surface while copper wire feeds in like filament to complete the circuit. The results are still messy, but electroplating roughly halved the trace resistance compared with graphite alone.",
+      "why": "It hints at printing functional circuits inside solid parts instead of sticking to flat boards.",
+      "maker": "Johnson Che",
+      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 1,
+        "label": "Black Forest Labs buys mimic for wearable-recorder robot data"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 10,
+        "label": "Teradyne sues Dobot over cobot patents"
+      },
+      "headline": "Sell Indian factory demonstration data with a documented design-around record, so robot makers can show their learned motions don't copy rivals' patents",
+      "body": "Black Forest Labs bought mimic partly for its wearable recorders, which capture how human hands do a task so robots can learn from it. The Teradyne and Dobot fight shows that robot makers now face lawsuits over how their machines move and work. A data vendor could tag each recorded task with the tool, the grip and the method used, then have a patent lawyer check those methods against known cobot patents (cobots are collaborative robots that work beside people). Buyers would get demonstrations they can show came from ordinary human practice rather than from a rival's design.",
+      "who_pays": "Chinese, Indian and European cobot and humanoid makers who sell into the US and want lower patent-dispute risk on their training data.",
+      "data_needed": "Egocentric stereo video of common assembly and machine-tending tasks, with tool, grip and method labels, plus a patent landscape review of cobot motion and safety claims.",
+      "why_fail": "Patent claims usually cover the robot's hardware and control software rather than the human demonstrations it learned from, so buyers may see little legal value in the extra documentation."
+    },
+    "contrarian": {
+      "story_n": 2,
+      "consensus": "Humanoid robots have moved from staged demos to real factory work, and China is clearly winning the race.",
+      "against": [
+        "Production numbers count robots built, not robots doing paid shifts. Many units go to labs, schools and government-backed showcases rather than to lines with output targets.",
+        "Factory trials are often single stations run with engineers standing nearby. The hard part, running for months without frequent human rescue, has few published numbers.",
+        "Wheeled and fixed robots, like the shelf-moving machines Hai Robotics is scaling, may take the factory jobs first. They are cheaper and more reliable, which would leave humanoids a smaller niche than expected."
+      ],
+      "bets_otherwise": "Hai Robotics and Teradyne's cobot unit are building non-humanoid automation for warehouses and factories, and the plaintiff side of the Dobot suit shows incumbents defending that ground.",
+      "settle_it": "Published figures on hours worked per humanoid per month, and how often a human has to step in, from paying factory customers over a full year."
+    }
+  },
+  "cost": {
+    "usd": 0.0766,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 5,
+        "inTokens": 36675,
+        "outTokens": 10041,
+        "cost": 0.0087,
+        "models": {
+          "anthropic/claude-haiku-5.5": 5
+        }
+      },
+      "write": {
+        "calls": 5,
+        "inTokens": 7303,
+        "outTokens": 2328,
+        "cost": 0.0158,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 5
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 3154,
+        "outTokens": 507,
+        "cost": 0.0046,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5751,
+        "outTokens": 617,
+        "cost": 0.01,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 3972,
+        "outTokens": 2463,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 3342,
+        "outTokens": 546,
+        "cost": 0.0066,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3084,
+        "outTokens": 845,
+        "cost": 0.0292,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 329,
+    "unique": 238,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2026-12-11T00:16:45.539Z"
+}

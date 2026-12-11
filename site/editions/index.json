@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-11",
+    "weekday": "Friday",
+    "number": 44,
+    "lead": "Black Forest Labs buys Zurich robotics startup mimic robotics",
+    "stories": 5,
+    "readMinutes": 10,
+    "costUsd": 0.0766
+  },
+  {
     "date": "2026-12-10",
     "weekday": "Thursday",
     "number": 43,
