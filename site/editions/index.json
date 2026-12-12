@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday": "Saturday",
+    "number": 45,
+    "lead": "OpenAI releases GPT-6.3 Astra with native video and audio understanding",
+    "stories": 1,
+    "readMinutes": 5,
+    "costUsd": 0.0342
+  },
+  {
     "date": "2026-12-11",
     "weekday": "Friday",
     "number": 44,
