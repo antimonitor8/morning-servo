@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-13",
+    "weekday": "Sunday",
+    "number": 46,
+    "lead": "OpenAI releases GPT-6.3 Astra, its new flagship model",
+    "stories": 1,
+    "readMinutes": 3,
+    "costUsd": 0.01
+  },
+  {
     "date": "2026-12-12",
     "weekday": "Saturday",
     "number": 45,
