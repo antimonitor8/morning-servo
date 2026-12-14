@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "sunday": false,
+  "number": 47,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [],
+  "india": [],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Pentagon Picks SpaceX for Drone-Fleet AI From 200+ Bids",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY3VMcGdMd1pWRjViZ3QtSkhfMDdRdEVXanhMZWZRNTdzenpYRWJENXNiNlFNWkVnMlJnUmJiNExGZU9wb2JGN0lqZU1nTG1aU280WGxDcHRTbmYtdk04dDlPeTNHMzlDUGN1clJ6MkJUWnNJR29OMloxb3VPRzhZMl9jQnZsNXZJclE?oc=5",
+      "source": "FourWeekMBA"
+    },
+    {
+      "kicker": "India",
+      "headline": "Rajnath Singh launches Rs 500 crore drone hub at IIT Kanpur, says India must brace for drone swarms",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdlhDUGZjR1VDUEdxVGdnOFlldWR3Q0ZwR0RzaGJPY3B4WXhueWxPc3pTVHMyemNYTGNlUFFoSm9xY0pzblRNN0YyUDFNUUVXSkxLVng1dGlDQjJCMnpWWUJvVGZoX244eno5UTlOclN2TWl6OThmS0xnWGVwN0xSNTVoMnRnT3RRVjFXSGQ4OFhlRzU1Yk1XaS01eldwZlNWZTVWazlXaktWZGpHNlo1LTNBWnZDeWlLckFHTk5MOVRVMWJCbGk0UnVoclhGUnNlMWNjQjhid1VPdHUxSjNaRjg2MWsxb0xRZEdVLTQ4U1UwWlVVdDBJVdIB_gFBVV95cUxQankxR1FOLVV4OWFIRTNpbGFldDZuaTRLQnVPeEFBLVpVSzhjQk1OZ1Z0OGFUZjNiV0xmdHpjSkxzcVp0SVBBSHZ1dnBLb2ZIaWw3UFc5Y2lrVG9KTjlfRElnWGNoeHZ2d0hRWGVFZ3lCOW5uTDdKdnlZOHF1WGh5Wkw2c2o3NklwSExLVm5ya2drRHdLZUc0dENaNjBPUmdKTWl2U3lxTVZJcnNMNF9oeFppdHktMjAxTGxMdGV1RW9wQ0VaclNmMGN3aTF5UjVGR0Rhd2t2SkZmdzFBNXRGb0ZvYWUySXl6a0ZnU3hFT0VFRDJXWWdibE92X3hadw?oc=5",
+      "source": "The Economic Times"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Chinese robotics industry faces reality check as nearly 30 companies fail",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2EyMEdGYko1VXZ3WklvN1ROaVEtX0tlU28xN3pwUWhCTlRLald0OEVqNlVTNUpJYlYxYmJMcHJsVFVWQnVXR01FdEVOWWl1QWxfY0ptelQzVmxab3B1TGhWSTBGdDltT1RPUXVWdzlxeklodXRsTFZvMVlLVkhBQ2RhbTNGOG4yNDdFOGVWbzdtX3J1ZjJTTExLMXpaRzRiV0pZX0ZmTGpqa0pDTy1CQVROSHRlRWxLQ3JaNFNIZw?oc=5",
+      "source": "Business Upturn"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ?oc=5",
+      "source": "CTech"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "New Lantern",
+        "what": "Radiology AI software",
+        "round": "Series B",
+        "amount_usd_m": 55,
+        "amount_text": "$55M",
+        "lead": "Bessemer",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Seyonda",
+        "what": "Physical AI partnership and share placement",
+        "round": "Share placement",
+        "amount_usd_m": 38.2,
+        "amount_text": "HK$287M ($38.2M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uNGVhVTFJclZNeWZlODJwdEctNHRVTWE5SENlcmxVRENqTkVBMEZ3Q0stSDk5d0tiUkJMdmFYQ0RacDFSUUg1RVVmRGIxSFp0NTdrTW9fTkZDQ1JYQ0VtNzF3TnRyaXdvODl0ZHFlQVdWS0l1UEE?oc=5",
+        "source": "BigGo Finance"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Red Glass Ventures",
+        "what": "Physical AI investment in Dubai",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Dubai Future District Fund",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBueUJMS1hMTGhfcWVWUjBDLVpWdDlpbmVTOVJJdWNtRDE2djhORGYyQktFWFQ0NWlmVURlZG14OA?oc=5",
+        "source": "jawlah.co"
+      },
+      {
+        "i": 7,
+        "sector": "deeptech",
+        "company": "Thunderbird Innovation",
+        "what": "Hard tech company in China",
+        "round": "Series C",
+        "amount_usd_m": null,
+        "amount_text": "Hundreds of millions of yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zakRZX1JQZzZiMzN0UzdvWktPWTQ3cncxUFNPMi1URGY3LUFvZVEzVTVQUDBoSmdEUlJiTm15Y1Q0ajhwcWxGalpzbXpBT1J6dnhR?oc=5",
+        "source": "36Kr"
+      }
+    ],
+    "totalUsdM": 93
+  },
+  "playground": [
+    {
+      "headline": "AI agent cracks HDMI copy protection using keys from 303 monitors",
+      "body": "An AI agent worked through the HDCP 2.x encryption scheme using private keys recovered from 303 monitor models. It found a way around the copy protection that normally guards HDMI video. The result suggests the barrier to analyzing real-world cryptographic systems is dropping.",
+      "why": "It hints that AI can now chip away at widely deployed hardware security in ways that previously required deep specialist expertise.",
+      "maker": "Unknown",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0038,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 9388,
+        "outTokens": 2234,
+        "cost": 0.0021,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1447,
+        "outTokens": 692,
+        "cost": 0.0005,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 551,
+        "outTokens": 132,
+        "cost": 0.0012,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 78,
+    "unique": 54,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-14T00:15:53.801Z"
+}
