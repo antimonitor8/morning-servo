@@ -1,0 +1,704 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "sunday": false,
+  "number": 48,
+  "paper": "The Morning Servo",
+  "readMinutes": 6,
+  "stories": [
+    {
+      "id": "84ba1eb00f",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Perplexity valued at $35 billion in new round backed by Nvidia",
+      "takeaway": "Perplexity raised new funding at a $35 billion valuation, with Nvidia participating. Enterprise work now makes up nearly half its revenue, showing real demand for AI tools inside large companies.",
+      "deck": "Nvidia took part, but the size of the round was not disclosed.",
+      "body": [
+        "Perplexity has closed a new funding round at a $35 billion valuation. CEO Aravind Srinivas announced the news in a LinkedIn post, saying Nvidia provided substantial backing. He did not say how much money the company raised. Perplexity was previously valued at $20 billion in September 2025, when it raised $200 million.",
+        "The company is shifting toward enterprise work. Srinivas said enterprise customers now make up 48 percent of revenue, including 52 of the Fortune 100. Perplexity processed more than one quadrillion tokens this year, and 74 percent of those were agent tasks in its Computer or Teammates products.",
+        "The news helps counter doubts about the consumer AI browser market, where interest has cooled. Demand for enterprise agents remains strong, and Perplexity has captured a meaningful share. The company did not say which Nvidia division led the investment or what the new capital will fund."
+      ],
+      "why": "It shows that AI assistants are becoming a serious line of business inside large companies, not just a consumer product. For robotics training-data suppliers, it is a signal about where AI spending is concentrating: tools that take actions on a user's behalf, rather than simple chat.",
+      "hard": "Perplexity did not disclose the size of the round, so it is unclear how much new capital actually changed hands.",
+      "terms": [
+        {
+          "term": "Valuation",
+          "meaning": "The estimated total worth of a company, used to set the price of new investment."
+        },
+        {
+          "term": "Enterprise AI",
+          "meaning": "AI tools sold to businesses for internal use, rather than to individual consumers."
+        },
+        {
+          "term": "Tokens",
+          "meaning": "Small chunks of text or data that AI models process, used to measure how much work a system has handled."
+        },
+        {
+          "term": "Agent tasks",
+          "meaning": "Jobs where an AI system takes actions on a user's behalf, like filling forms or moving data between programs."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Enterprise AI",
+          "Venture funding"
+        ],
+        "task": [
+          "AI assistants",
+          "Agentic AI"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ]
+    },
+    {
+      "id": "7b626b85e3",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "AI found a shortcut through classic encryption, researchers see theory not threat",
+      "takeaway": "Researchers found a new way for AI to solve a hard math problem used in some older encryption. Experts say it is a theoretical step, not something that breaks encryption in use today.",
+      "deck": "Researchers broadly agree with Anthropic that the work is a notable theoretical advance, not an immediate threat to deployed encryption.",
+      "body": [
+        "An AI system found a shortcut through a classic encryption method, according to a new study. Researchers at Anthropic and elsewhere looked at how the model solved a hard mathematical problem that some older encryption relies on.",
+        "The finding caught attention because breaking encryption usually means trying an impossibly large number of keys. Instead, the AI appeared to find a quicker route through the underlying math problem.",
+        "Researchers broadly agree this is a notable theoretical advance. They do not see it as an immediate threat to encryption that is deployed today, since modern systems use different and harder mathematics."
+      ],
+      "why": "It shows AI is starting to probe the mathematical assumptions behind security tools, which could eventually shift research attention and demand for specialist training data around reasoning and math.",
+      "hard": "The result is theoretical and has not been shown to crack real encryption in practical use.",
+      "terms": [
+        {
+          "term": "Encryption",
+          "meaning": "A way of scrambling information so only someone with the right key can read it."
+        },
+        {
+          "term": "AI model",
+          "meaning": "A computer system trained on data to find patterns or solve problems."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI research",
+          "Cybersecurity"
+        ],
+        "task": [
+          "Mathematical reasoning",
+          "Cryptanalysis"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-features/what-anthropics-cryptography-breakthrough-really-means-for-the-internet"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "Nvidia to buy 14% stake in L&T's AI infrastructure arm for Rs 219 crore",
+      "what": "Nvidia agreed to invest about Rs 219 crore ($25 million) for up to a 14.04% stake in LTN Compute, the AI infrastructure subsidiary of engineering conglomerate Larsen & Toubro. Parent Vyoma AI will invest a further Rs 1,238.5 crore and keep an 85.96% stake.",
+      "why": "It deepens India's access to the most important input for AI: high-performance computing power rented out to companies and labs.",
+      "who": "Nvidia and Larsen & Toubro",
+      "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+      "source": "Inc42",
+      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr"
+    },
+    {
+      "headline": "Voice AI firm ElevenLabs opens first India office in Bengaluru",
+      "what": "ElevenLabs opened its first India office in Bengaluru. The company said more than one lakh Indian businesses and creators use its platform, and it will give free credits to 1,000 Karnataka-based startups under an agreement with the state government.",
+      "why": "It signals that voice AI, which lets machines speak and understand speech, is moving from experiment to regular business use in India.",
+      "who": "ElevenLabs and Karnataka government",
+      "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/",
+      "source": "Inc42",
+      "title": "ElevenLabs Opens First India Office In Bengaluru"
+    },
+    {
+      "headline": "L&T unit Nabhdrishti raises Rs 77 crore to make jet engines for unmanned aircraft",
+      "what": "Nabhdrishti Aerospace raised Rs 77 crore ($8.3 million) in a pre-Series A round led by 35North Ventures. The company said it will build an 85,000-square-foot manufacturing facility near Bengaluru and target monthly shipments of 1,000 engines by December 2027.",
+      "why": "It adds domestic manufacturing capacity for autonomous systems and one of the harder parts of robotics: engines that power drones and other uncrewed vehicles.",
+      "who": "Nabhdrishti Aerospace",
+      "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+      "source": "Inc42",
+      "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing"
+    },
+    {
+      "headline": "Digital infrastructure firm Constl raises $60 million for AI-ready fibre networks",
+      "what": "Constl raised $60 million (about Rs 553 crore) in equity funding led by 360 ONE Asset. The company will use the money to expand pan-India fibre networks that connect data centres, cloud platforms and telecom operators.",
+      "why": "AI models and services depend on fast, reliable data links between data centres, and Indian operators are investing in that connective tissue.",
+      "who": "Constl and 360 ONE Asset",
+      "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
+      "source": "Inc42",
+      "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "India",
+      "headline": "SS Innovations to Invest ₹1,000 Crore in Medical Robotics Facility at YEIDA Medical Device Park",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWUJPWlYwNG5JN01KbmRRRHc3Y0pZSmF2WVVaZHZreHE5dVFsWjBmM2x0WnZYTTVOdTJ3eEhSY2U2MlZmY25sWGRJdjU5VFJyN2JsZGpRRDczdGM5d2F0cnBoYjU3M202S0ZTZnFwczZ4dXhzVU93OVNPUjNtNXo5T2U2UFlvelRXb3JRNDlJRXQ1MEJkcWF4Q2ZfOTI?oc=5",
+      "source": "The Impressive Times"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "AMD’s Robotec.ai Deal: Why Simulation Matters for the Future of Robotics",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0JpMHc5THg1MkJrMnYwV21IQXBBRXdVMHJMTVhJMzZyay1paVMxdUViNndhR0hLMktYelRPOGxRSUdWTkJoYkM5eW9yOTlwYUZOTjU5QUxDVmoxR3NoWlMzM2FFWXRScXJ6OG9xcGFiOEw4SkRra1JEOVQxb2FNdEJqTEFTOGR2WDdrY1NGcw?oc=5",
+      "source": "TechRepublic"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Torrance Startup Odin Dynamics Nabs $20M in Contracts for Underwater Drone Fleet",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFUxN0tvcnVEejdmS1c2TDN5VFY0OXVmY1pVV0diNDhCYkxZZ1M3c1lKdk00QlZKZnd0MDdlWWZXSDVCYU54VkVhSFN2dmtpbGVmdndTQ0hpYjlEanZNMHFHUVA4OVB6dlhMaGpYOTJick9BaV9qQjJrRF81X3NncnAzY29FNXZQdVlVZ1hMQW5ka3l2NmhaaE9JWlpDamNXRmh0WktMdWpuQjNiUUE?oc=5",
+      "source": "Hoodline"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Meet the robots helping FedEx deliver packages through the holidays",
+      "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "South Korea Rolls Out Nationwide Agentic AI Service for Citizens",
+      "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+      "source": "Analytics India Magazine"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "Cloudflare",
+        "what": "CPU infrastructure for AI",
+        "round": "Funding",
+        "amount_usd_m": 7900,
+        "amount_text": "$7.9B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODFxdHlORUdWdElXSV9RZ3hZdVVseFZTMUY3aVJJdmtSUkxhekF4dzc0RjQ0ZlhzaGF2V1R0OEttSEFZcFd2RzRxbDVHN2x6M185dW9zVnVNM0tMSHFfWFFNcU1lcWlyYURYanJacVU4YU5LWHkxZ0g5WTAwWGFPN3drWTlWSnJDQ2UwZTB0eWxUMUFxQ3loaUhKazNKazRDNVNpM2s4cm1UcWhCTnNKZWh1ZnZQWXdtT1VhRkJrLVZPaUM3NlVRdTVoWm8?oc=5",
+        "source": "TradingView"
+      },
+      {
+        "i": 41,
+        "sector": "deeptech",
+        "company": "Antares",
+        "what": "Nuclear reactor startup",
+        "round": "Funding",
+        "amount_usd_m": 935,
+        "amount_text": "$935M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEhuZVJTMVloaXZ5OHA0bnVUWXktNFM3SUNQNXEwbGp2ZXducHFKZ2R1Vy1GRGpMY2R5VjdTenNIVHYwYndUcDducFhRS0Rrbzh6bzhNZjhDZ3dMODNXVmlTczBnWVJ0bWk0bUJTU1FWei1fRjBxZU9KcDhPY0tPV1J1V291QnVKNlE?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Gravis",
+        "what": "Retrofit autonomy for excavators",
+        "round": "Funding",
+        "amount_usd_m": 200,
+        "amount_text": "$200M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEZzbE1zSzRBd3FsMVB6c3dEZDJoSGtXVjZRdjBORXZoTDF3d1ZrNkpQWjVoUEp3R0FEWVhJUkRNY3lvWGhzRUxFbFVnNjhKYlZ4MFVEaHRDTzlVS1ZxV0NjRnpHMkF2VTdlTnVHT09NSFVaUlVGVVJxZ2lrVkVPMDNGTWRjMG43Ulk3WUF3?oc=5",
+        "source": "quasa.io"
+      },
+      {
+        "i": 32,
+        "sector": "ai",
+        "company": "Yatra Online",
+        "what": "Online travel company",
+        "round": "Acquisition",
+        "amount_usd_m": 129,
+        "amount_text": "₹1,081.49 Cr ($129M)",
+        "lead": "ixigo",
+        "india": true,
+        "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+        "source": "Inc42"
+      },
+      {
+        "i": 35,
+        "sector": "ai",
+        "company": "EloElo",
+        "what": "Consumer AI and entertainment",
+        "round": "Series C",
+        "amount_usd_m": 80,
+        "amount_text": "$80M",
+        "lead": "Hornbill Capital, NBCUniversal",
+        "india": true,
+        "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
+        "source": "Entrackr"
+      },
+      {
+        "i": 40,
+        "sector": "ai",
+        "company": "AI social commerce startup",
+        "what": "AI social commerce",
+        "round": "Funding",
+        "amount_usd_m": 70,
+        "amount_text": "$70M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2tvOS1pbzJGSlE3eXgtWGkyTHFqTFhSQjJVTnJxNGhhSTRjZTRCWDk2ZTBHaE5Oa3h4ZjU3dnd0YXladmJqTG1MY0dGTGxZMGI5dkZDbDhmSVRnN3RobmJUNGxxSWNSUFoyOUFyM1B1VElPMHBQVTBIZjV3c0dHcDFGTEpyR3lCZHdnNkVRSWp0MTZJTGw4Qg?oc=5",
+        "source": "Inc.com"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "Constl",
+        "what": "AI-ready fibre network infrastructure",
+        "round": "Funding",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "360 ONE Asset",
+        "india": true,
+        "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
+        "source": "Entrackr"
+      },
+      {
+        "i": 15,
+        "sector": "ai",
+        "company": "White Circle",
+        "what": "Control layer for AI agents",
+        "round": "Series A",
+        "amount_usd_m": 60,
+        "amount_text": "$60M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JSdVoycWdFQXJGdmtvVG9CTVd3bW41YlJ3ZmZ2YXZwd19EWEYyNkF5OFZidU5laGJfc1Q2UEZINVpTUXZKZnh5ckNodnBlWVR6TUZhdTVxZktXNW5STUFIQmNqMTVmT3YzeEZRQWhrdmREWjRHM2hMNWZINkowYm5FSnZuMk1JMVJFU3lDNHRFRTJGd1N4UlhQdmxhNVdac2pEUkwwZVRtT051cFE?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 2,
+        "sector": "robotics",
+        "company": "Pickle Robot",
+        "what": "Robotic truck unloading systems",
+        "round": "Series B",
+        "amount_usd_m": 50,
+        "amount_text": "$50M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 8,
+        "sector": "robotics",
+        "company": "Daimon Robotics",
+        "what": "Touch sensing technology for robots",
+        "round": "Funding",
+        "amount_usd_m": 44.9,
+        "amount_text": "$44.9M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMEVBWjhVemNYQjJsRndYSTJiZHZfaVY0eU83TnFtSkZlRTlSaTNJUEVyRmNuMUhuWF8zcHU0ZHVkSExvZmhfMWhiblBWSWZPUUVDZFI5Nnk5eWc4VVNLZ3lZaENUdk9hSUVRMF9UMnlQU01wNkpwT3pPcDBJeG5ib1NMQzlMMEtINmZmMjR4bEZzSkxWYlBjZA?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 29,
+        "sector": "ai",
+        "company": "Tapstitch",
+        "what": "AI fashion firm",
+        "round": "Funding",
+        "amount_usd_m": 42,
+        "amount_text": "$42M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQejhaZ3VzV3NvSW0tZ1JEMXhqUmpIWGcxNDFxSU9MTUQ0R01rUlV1NW56MHMwRk1lVkFYRjhVODVfUzFZWUdBNzQxN1Q4c0NQOXFvdFhTWktTYlFNWUd1QU1iM2NYUkd4al9acHpvUm5kOEdONW5xWWExX29pLUJDeExhYWN4Rms?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 30,
+        "sector": "ai",
+        "company": "Perimeter",
+        "what": "GPU deployment in existing buildings",
+        "round": "Funding",
+        "amount_usd_m": 41,
+        "amount_text": "$41M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODNRbVlQY05xUzFSQXJhYURwMzBhOW5LTWx2NmxfRVFRMXI4MmpnMTlWbmdHc2huZ3FiMjBEMGVOS0p4a28yT3dWeEVsOUx1V1JKeTF4bkJkZlZnUGFrTGlDNTAwdGFEeEZfcFVJYWxzdy15Z1lvcGVSSTdST1A5T0k1UFp4djRZNHFsRTFn?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 39,
+        "sector": "ai",
+        "company": "AidenAI",
+        "what": "AI startup",
+        "round": "Series A",
+        "amount_usd_m": 32,
+        "amount_text": "$32M",
+        "lead": "A91 Partners",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEFSRURxRExLZzBDbVJnWEgyeVRpM3dzNXRFVlNFd3NGVFRnSGR4NGdpakhKR0FSOGctRnlWOUhyY0ZLQWFveFpFb0Z6WF9qcXJZN2xqQU9VdjVSZUJ5bm9kREUwM3JJNU1CRHV1WFNqUHpjSkZoXzJOeWl3V0hLT0Z3NFoyWHA5SEdzOVZlbHQ5a0FuaG1WXzJzVmJ1MHIzUndIbk5fRXlZeDVVQy1BWDZRMmVrZkFteEpTckJHQTdjQU9fR2w40gHUAUFVX3lxTFBaODZUTnoyT0Z2Y3FhU29UdWtSaFhXWFVNb2ZfQ3pycVhCbjlwbUFJY2kxa0lMN3g3ZmxJdXJqeXF1ZzV0NmtuNGpEcnVsdkFGcWs3dkowN213WUFPVnhaakk0TDhPWEh3UURVaWxPMEE2akh0c09tMXh1S0NwY3ZWTi1ibFBJRzQxZUtUcHBPXzEyQlh5NTlqaUxnRXpSaFVHMkMtT2I1c1dmNFVGMloyM3d5WWFPT0lrd3M3N3h2dXdBbS1veXRvVWlzQW5rcks3SDZs?oc=5",
+        "source": "Bar and Bench"
+      },
+      {
+        "i": 25,
+        "sector": "ai",
+        "company": "Opmed",
+        "what": "Hospital AI",
+        "round": "Series A",
+        "amount_usd_m": 30,
+        "amount_text": "$30M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDhsVmprQzdoSmd4ZTZHeXRFSXg2X2t4dXpUY21aVXBNZFVVTEtnb0FPVk9fMXgxeFBUQXpWekpWdFZEVG5OVU5CYnlyUjZ0RlhxUE00RXZIZjNyeVA1OTYyMUlKbHo2ZFpGWGhzRVNUelRjbkpKOF9kdms1bVdUQWNUQ3J6UUx6MVE?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "LTN Compute",
+        "what": "AI infrastructure arm of L&T",
+        "round": "Acquisition",
+        "amount_usd_m": 27.7,
+        "amount_text": "₹219 Cr ($27.7M)",
+        "lead": "NVIDIA",
+        "india": true,
+        "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+        "source": "Inc42"
+      },
+      {
+        "i": 31,
+        "sector": "ai",
+        "company": "LiteLLM",
+        "what": "LLM gateway Python package",
+        "round": "Funding",
+        "amount_usd_m": 24.7,
+        "amount_text": "$24.7M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWw1VW91Xy14SEpvX0xJYjc2ZzV2VEx6bjZiYkprWU1YNTVYRlNIVnhnRDlobHlNa1U2QzR3VndxMHlHZkZVRXFKd3RRRWRMM1BBaE9yZkZXMTk5bjFQUDFyeGxQenRxMEVkWFV1RWVNdTlodUtvNU9fZ2FxOTZKdUJrcHJ0TXlSYzZOb2JB?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "Agxeed",
+        "what": "Autonomous farming vehicles",
+        "round": "Funding",
+        "amount_usd_m": 21.6,
+        "amount_text": "€20M ($21.6M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlJqNnZmRFphZHJCdzgwVEFBclFxaUxPenZ5SGs0UjhQOTZYNmQtQVF2MVpzRmR5VjVObkc0eE5DeWFQUzdsSnB1NFJtcHNCNHBmT3ZZQldkMXFZVXRSMDFlX3pQa1J3aDh0RzN2RW5HdEtxTldvLVRYRnEycUFWaldJS20?oc=5",
+        "source": "Bits&Chips"
+      },
+      {
+        "i": 27,
+        "sector": "ai",
+        "company": "Ludwig",
+        "what": "Memory-efficient AI chips",
+        "round": "Funding",
+        "amount_usd_m": 16,
+        "amount_text": "$16M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0tpWXVDNEhBUW82VlMxSUVIOGZia3YxZ2Y1ZXVNZk1ZenNjT081WElVd3dlV0p5c1JZMVpZY3EwQ2N3MHIxeWJoc21iZTRnOUFQOVFEOUFRMkJheFAtd2ZxUUFHSHNFenNBNWVSVTdWTjhEMlZpN05Ld0xKR05kNkh5TUtORjI0YUlZ?oc=5",
+        "source": "FourWeekMBA"
+      },
+      {
+        "i": 17,
+        "sector": "ai",
+        "company": "Tsinghua emotion-sensing AI startup",
+        "what": "Emotion-sensing AI",
+        "round": "Funding",
+        "amount_usd_m": 15,
+        "amount_text": "$15M",
+        "lead": "Ant Group",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUFfQnFHbGxGNERwa3p5c3ZycnFleTNrOXBfQU5Sb0lGcEJNNVg0dTdwUzZPR1JUWWxqTFZWZktyRWhIdktlV0Z6eVVOUWJ2ek9sTjRRVjA3WW80QWVjaWE0czI0U0ZRT1FJUVFEZnBrZFZ3UjRxQU9qR0JUMUZDNEN6ZHJRaktuT1dHS19mZVBIQVJEbjVBeXE0U0lIczktdnNOSXBPbw?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 43,
+        "sector": "deeptech",
+        "company": "PulpoSemi",
+        "what": "Semiconductor startup",
+        "round": "Seed",
+        "amount_usd_m": 10.5,
+        "amount_text": "$10.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXZ5c2MxRFh0dDJ3bDRiLUsxZmN6ZjJjQkE2Rldrei1halgwYm5VV0JJdFdhczRqM3hoUlQ0NmhxQk9hZWNiQTFxTFdnREZlWEJFaVdjVFA1VVRPd3NHYjk2S0psUTY5N1V1UE8wYkJMLTBmRmwxUmt3RU9yS0IxUFV5cjNMQQ?oc=5",
+        "source": "Brief IA"
+      },
+      {
+        "i": 5,
+        "sector": "deeptech",
+        "company": "Nabhdrishti Aerospace",
+        "what": "Jet engine manufacturing startup",
+        "round": "Funding",
+        "amount_usd_m": 8.75,
+        "amount_text": "₹77 Cr ($8.75M)",
+        "lead": "35North Ventures",
+        "india": true,
+        "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
+        "source": "Inc42"
+      },
+      {
+        "i": 12,
+        "sector": "deeptech",
+        "company": "Kara",
+        "what": "Lab-grown diamond chip cooling",
+        "round": "Funding",
+        "amount_usd_m": 8.2,
+        "amount_text": "$8.2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 26,
+        "sector": "ai",
+        "company": "Vaani",
+        "what": "Indian voice AI",
+        "round": "Funding",
+        "amount_usd_m": 1,
+        "amount_text": "$1M",
+        "lead": "Bajaj Finance",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlpfc3NyblVMQUUxa3VwRTVJT1VxSGtINkpGaHFYSWhHSDZyRzgzaWV6dXoyV2k4OXNQU2J2TXdtd2pBNGE0elpNNlg5STNfNzk2WVVnRWdHbVAydVJfVGl0Sy1kS2lyUVhIeldDUmFpRV8yRng1Sl85NkJ6Sm03M0Y2blBUeEZxOUhyczJ1d0VSVWp2YmtBZl93?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "Perplexity",
+        "what": "AI search and enterprise AI",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "source": "TechCrunch AI"
+      },
+      {
+        "i": 14,
+        "sector": "robotics",
+        "company": "AliciaBots",
+        "what": "Autonomous ship hull maintenance robots",
+        "round": "Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUxWRUl4Wnk1ZWQ4VEF5WmVJWlBGczN0RzBQT0ZJVTVUQ2p2RVRKdFlXTlhUdThYdEh3WEtXb3BKVmMxemN5NlFyQXA1bjl5a29XMUFLb09qX1AxNjBjSFpSZDZiVmtjRWMwVXJJMElTYnl3cGlmVTBDcHl3RkpNY1FaX3p3eTdnZVR5QlEyaW9NckVqTUR4MEw2a1hyQjZMWll4bVUtcHZSM2lMN1BXTThPR2FKd1dPZ2VWRFRfN0ZIX1pp?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "OneCap",
+        "what": "AI financial operations automation",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Melento",
+        "india": true,
+        "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729",
+        "source": "Entrackr"
+      },
+      {
+        "i": 22,
+        "sector": "ai",
+        "company": "OliveLabs",
+        "what": "AI freight-forwarding workers",
+        "round": "Seed",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Kakao Ventures, Base Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDRDNEZxbzZjbjdfeWFValNTRTBMVDZVZHVJbE9jSEZxX2NQNGNGODdPY1ExbUZsbmsxeVQ1RlRFVWJ6Vno0N2lTR285UkhxSElDOWZuNk1LalNmVzR5M3lKdVlZZEt2d1dwSXFvb296VGJ0cC1XcDVyX0gzUUVZYlkxUVp6N0xkUUZ3TEQ0eU16empwWlBDaXdtaw?oc=5",
+        "source": "Dealroom"
+      }
+    ],
+    "totalUsdM": 9807
+  },
+  "playground": [
+    {
+      "headline": "GPT-6.3 Astra makes gloriously awful AI slop on demand",
+      "body": "Simon Willison asked GPT-6.3 Astra for the most AI-slop video possible and got a tear-jerking kitten, a flooded Dubai, and a jacked pelican on a bicycle. Astra built it by generating reference images, then animating them through code rather than a dedicated video model. It even worked in a personal Easter egg pulled from ChatGPT's memory without being asked.",
+      "why": "A general model now animates by writing code around still images, which opens up video creation beyond specialized video generators.",
+      "maker": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison"
+    },
+    {
+      "headline": "macOS desktop coaxed onto a Raspberry Pi 5",
+      "body": "Okan Yorulmaz got the macOS 27.2.1 desktop running on a Raspberry Pi 5 with 4GB of RAM using a Linux-based compatibility layer. It's not a supported setup and likely not fast, but the desktop does appear. Apple's move to the same processor architecture as the Pi made the experiment thinkable.",
+      "why": "It shows how shared hardware architectures make once-absurd cross-platform installs surprisingly within reach.",
+      "maker": "Okan Yorulmaz",
+      "url": "https://www.hackster.io/news/wait-macos-runs-on-a-raspberry-pi-now-397cf00b9e78",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "ESP32 boards learn to see people through walls",
+      "body": "The Action Lab used a few dollars' worth of ESP32 development boards and open source software to pick up changes in Wi-Fi signals passing through a home. The setup reveals information about what is happening in a room without cameras or other sensors.",
+      "why": "Cheap, accessible hardware can now turn ambient signals into a basic form of through-wall sensing.",
+      "maker": "The Action Lab",
+      "url": "https://www.hackster.io/news/seeing-through-walls-with-wi-fi-00ca8402cecb",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "A coin-sized helicopter drone gets off the ground",
+      "body": "Researchers at the University of Washington and Central Washington University are working on very small drones that can still lift more than their own propulsion system. Making a helicopter this small means fighting the usual trade-off between weight and payload. The team reports significant progress on the design.",
+      "why": "Shrinking practical rotorcraft to coin scale could make tiny, maneuverable drones useful for tight or cluttered spaces.",
+      "maker": "University of Washington and Central Washington University researchers",
+      "url": "https://www.hackster.io/news/a-helicopter-the-size-of-a-coin-f0c93f5ce65c",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "brief",
+        "n": 1,
+        "label": "SS Innovations builds ₹1,000 crore medical robot facility"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 3,
+        "label": "Meta allegedly planned mass book scanning for AI"
+      },
+      "headline": "License surgical-assistant and operating-room support footage from Indian hospitals, consented and rights-cleared, for medical and hospital-logistics robots",
+      "body": "SS Innovations is a surgical-robot maker. It plans a ₹1,000 crore (about $115 million) factory near Delhi, a sign that India will build medical robots at scale, and those robots need training footage of real hospital work. The Meta book-scanning dispute shows that data gathered without clear permission becomes a legal liability. Buyers will pay more for footage with a clean paper trail. A vendor could record nurses, ward staff and sterilisation technicians with chest-mounted stereo cameras doing non-surgical tasks such as instrument trays, bed changes and supply runs, with every patient blurred and every consent and hospital agreement logged.",
+      "who_pays": "Surgical and hospital-logistics robot makers, starting with SS Innovations and its global rivals, who need demonstration data their regulators and lawyers will accept.",
+      "data_needed": "Egocentric stereo video of hospital support tasks, hand-pose labels and instrument identities, plus signed staff consent, hospital licences and a record of how faces were removed.",
+      "why_fail": "Hospitals may refuse cameras on wards because of patient-privacy risk and slow approvals from ethics committees, which are the review boards hospitals use to approve any recording or research."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "Perplexity's $35 billion valuation shows that AI agents, meaning software that takes actions for a user rather than just answering, are where the money and the future are.",
+      "against": [
+        "The round size was not disclosed, so the valuation may rest on a small amount of new money. Nvidia's part may be partly about selling its own chips back to the company.",
+        "OpenAI's Skydive and similar tools from the big model makers already do the same computer-use work. That makes it hard for a middleman like Perplexity to keep its customers.",
+        "Brief 8 shows agents still make costly mistakes with money. Businesses may hold back on letting them act alone, so revenue could arrive much more slowly than the valuation assumes."
+      ],
+      "bets_otherwise": "OpenAI with Skydive is betting that the model makers themselves will own agents. AMD, through its Robotec.ai deal, is betting on simulation for physical robots rather than software agents.",
+      "settle_it": "Perplexity's paid business customers and how many of them renew over the next 12 months, set against the same figures for OpenAI's agent products."
+    }
+  },
+  "cost": {
+    "usd": 0.0633,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 5,
+        "inTokens": 33997,
+        "outTokens": 9266,
+        "cost": 0.008,
+        "models": {
+          "anthropic/claude-haiku-5.5": 5
+        }
+      },
+      "write": {
+        "calls": 2,
+        "inTokens": 1970,
+        "outTokens": 937,
+        "cost": 0.0059,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 2
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5654,
+        "outTokens": 6,
+        "cost": 0.0075,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 3045,
+        "outTokens": 572,
+        "cost": 0.0063,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 4217,
+        "outTokens": 2719,
+        "cost": 0.0018,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2082,
+        "outTokens": 552,
+        "cost": 0.0049,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 2617,
+        "outTokens": 917,
+        "cost": 0.0288,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 263,
+    "unique": 219,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Tech Funding News",
+      "r/LocalLLaMA",
+      "r/robotics"
+    ]
+  },
+  "generatedAt": "2026-12-15T00:16:42.429Z"
+}
