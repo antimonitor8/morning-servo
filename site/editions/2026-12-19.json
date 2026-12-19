@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-19",
+  "weekday": "Saturday",
+  "sunday": false,
+  "number": 52,
+  "paper": "The Morning Servo",
+  "readMinutes": 5,
+  "stories": [
+    {
+      "id": "75f6a1d90d",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Boston Dynamics to double Atlas speed after Hyundai parts-sequencing pilot",
+      "takeaway": "Boston Dynamics tested its Atlas humanoid robot at a Hyundai plant in Georgia. The robot finished almost all parts-sequencing work, but it was too slow and sometimes needed human help.",
+      "deck": "Atlas completed 98% of the task but ran at half the needed pace and required human assistance.",
+      "body": [
+        "Boston Dynamics ran a pilot of its Atlas humanoid robot at a Hyundai plant in Georgia. The robot did parts sequencing, which means putting components in the exact order needed for assembly. Atlas reached a 98% completion rate for the task.",
+        "The problem was speed. Atlas worked at about half the pace required for the job in a real production setting. It also needed human help at points during the pilot. Boston Dynamics now says it wants to improve Atlas's speed by 2 times.",
+        "Boston Dynamics is owned by Hyundai, so testing Atlas inside a Hyundai plant is a natural first step. The company has not said when Atlas will move from pilot testing into regular plant work."
+      ],
+      "why": "This is an early real-world number for a humanoid robot on a specific industrial task. It shows the gap between finishing a task in a test and being fast and reliable enough to replace or assist a person on a production line.",
+      "hard": "There is no detail yet on which parts of the task needed human help or how Boston Dynamics plans to double the speed without reducing the 98% completion rate.",
+      "terms": [
+        {
+          "term": "Humanoid robot",
+          "meaning": "A robot shaped roughly like a person, with arms, legs and a torso, designed to work in human spaces."
+        },
+        {
+          "term": "Parts sequencing",
+          "meaning": "Putting parts in the exact order needed for assembly on a production line."
+        },
+        {
+          "term": "Pilot",
+          "meaning": "A small, early real-world test of a product before wider rollout."
+        },
+        {
+          "term": "Completion rate",
+          "meaning": "The share of a defined task or set of tasks that was finished successfully."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Automotive manufacturing"
+        ],
+        "task": [
+          "Humanoid robot deployment",
+          "Industrial automation"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Robots pack a 20-step handbag by imagining goal states",
+      "what": "Researchers gave a robot software a picture of the halfway or finished state of a subtask, not just the next few frames. On a hard 20-step handbag-packing task with floppy objects, this approach succeeded 50 percentage points more often than an existing robot model trained on robot data.",
+      "why": "It could make long, multi-step manipulation tasks such as packing or assembly much more reliable without needing large amounts of robot training data.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.28160",
+      "source": "arXiv cs.RO",
+      "title": "GoWAM: World Action Models with Subgoal Imagination"
+    },
+    {
+      "headline": "Robot-human kitchen teams still do worse than people alone",
+      "what": "Researchers put several frontier robot systems into five long kitchen tasks with a human partner. On average, human-robot teams performed worse than a person working alone, because small errors in movement, planning and slow responses piled up and blocked shared space.",
+      "why": "It shows practical human-robot teamwork is still far from ready, and points to latency and fine manipulation as the main things to fix before robots can safely share a kitchen.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.27404",
+      "source": "arXiv cs.RO",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+    },
+    {
+      "headline": "Checking a robot's visual guesses by touch makes waste sorting safer",
+      "what": "A robot sorting containers in a simulated nuclear glovebox treated each visual identification as a claim to verify by weighing, touching and shaking. Checking before acting cut unsafe mistakes from 3.5% to 1.25%, and a shake probe let it sort more than half of containers without human help.",
+      "why": "It shows cheap physical checks can make automated handling of hazardous or unknown materials much safer, at the cost of handing more cases to a person.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.27750",
+      "source": "arXiv cs.RO",
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting"
+    },
+    {
+      "headline": "Drone finds a person overboard without any external help",
+      "what": "A drone combined drift prediction, search planning and onboard visual detection to find a floating mannequin on its own. In six sea trials it found the target in every run and confirmed it in five out of five, with a median location error of 1.5 meters.",
+      "why": "It could speed up man-overboard rescue, where minutes matter, by searching without waiting for an operator or external computer.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.28444",
+      "source": "arXiv cs.RO",
+      "title": "Autonomous Aerial Man-Overboard Search Operations"
+    },
+    {
+      "headline": "New motion dataset captures 65 hours of finger movement",
+      "what": "Researchers released MOTIF, a dataset of 7,620 motion clips with finger data and written descriptions, available in three formats for animation and humanoid robots. They also fixed two common conversion problems, cutting wrist orientation error on robots from 8.6 degrees to 1.7 degrees.",
+      "why": "Finger-level human motion data could help humanoid robots learn much more dexterous, natural hand use, which existing datasets mostly skip.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.28923",
+      "source": "arXiv cs.RO",
+      "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Indian Army launches PRATHAM, its first sovereign military AI model",
+      "what": "The Indian Army has launched PRATHAM, a 10 billion parameter large language model trained on military data such as doctrines, procedures and operational records. Built with startup Neuralix AI under the iDEX initiative, it cost ₹50 crore, with the government and startup each contributing half.",
+      "why": "It gives the Army an AI tool that runs on its own secure infrastructure, keeping sensitive military data out of foreign general-purpose models.",
+      "who": "Indian Army and Neuralix AI",
+      "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+      "source": "Inc42",
+      "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model"
+    },
+    {
+      "headline": "Truecaller to acquire AI calling startup TaskGenie",
+      "what": "Truecaller plans to fully acquire Bengaluru-based TaskGenie, maker of the AI call assistant hiRobin, in early 2027. HiRobin can make and answer calls on a user's behalf for tasks like booking appointments and negotiating with vendors.",
+      "why": "The deal moves Truecaller beyond identifying callers into letting AI handle calls for users, expanding its consumer services in India and abroad.",
+      "who": "Truecaller and TaskGenie",
+      "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+      "source": "Inc42",
+      "title": "Truecaller To Acquire AI Calling Startup TaskGenie"
+    },
+    {
+      "headline": "Government plans talks with Meta over WhatsApp AI assistant restrictions",
+      "what": "IT minister Ashwini Vaishnaw said the government will ask Meta to explain its policy barring rival general-purpose AI assistants from WhatsApp's Business API. The move comes days after Meta launched its personal AI agent, Muse, in India, where WhatsApp has more than 500 million users.",
+      "why": "WhatsApp is a key distribution channel for Indian AI startups, and restrictions on third-party assistants could limit their ability to reach users and compete with Meta's own products.",
+      "who": "Ministry of Electronics and Information Technology and Meta",
+      "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/",
+      "source": "Inc42",
+      "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
+      "url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUGgydUtuSzBLbmpKRFlHbnNJelVfZVF6V0thRmNqX1lnNmpnS1dkN1h4WWtETW9UdUpNTU82YURzQ1NYRW5YU0pBbmZLM0cxaVotcEtTaEMtWnVRc1lqVk0xeTRSRE8xSmZmMWdITzBKV0FNRFVZc05VdHlwTlRiXzhxQUw4b3d1RE53cm1ZZWdYcFdydldfclN5QW4xOC1CdnlTc1Nvd095aWJzVG9RbnBYZXJ6ZkFoak5rNjVrN3p6RXRZbk50N3lGNXFFN3ZvN1BBc2I0cW5SMFpIS3FfRzRRX1RCS04zdlliMzByaDVfWTJpdjJB0gH3AUFVX3lxTE9QaDJ1S25LMEtuakpEWUduc0l6VV9lUXpXS2FGY2pfWWc2amdLV2Q3WHhZa0RNb1R1Sk1NTzZhRHNDU1hFblhTSkFuZkszRzFpWi1wS1NoQy1adVFzWWpWTTF5NFJETzFKZmYxZ0hPMEpXQU1EVVlzTlV0eXBOVGJfOHFBTDhvd3VETndybVllZ1hwV3J2V19yU3lBbjE4LUJ2eVNzU293T3lpYnNUb1FucFhlcnpmQWhqTms2NWs3enpFdFluTnQ3eUY1cUU3dm83UEFzYjRxblIwWkhLcV9HNFFfVEJLTjN2WWIzMHJoNV9ZMml2MkE?oc=5",
+      "source": "The Economic Times"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 32,
+        "sector": "deeptech",
+        "company": "Airfield Bio",
+        "what": "Dual-target COPD antibody biotech",
+        "round": "Series A",
+        "amount_usd_m": 285,
+        "amount_text": "$285M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53TjRTdnRBUU5KemlEcnFaMG5GRzlZLTVWdjFwS3VXbnU3YWpGZDY5cXByWUljbmVjZ0FjV0ZKTmxMX0xXVkxBWjR4QWpGWC1HOTlZ?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "Orchard Robotics",
+        "what": "Crop intelligence startup",
+        "round": "Acquisition",
+        "amount_usd_m": 251,
+        "amount_text": "$251M",
+        "lead": "Deere",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV010U0l1Z1Z6cmVhLUpuLWg1THo1LVNiUTJVQVJDLW1TeS1RRjFtQmpTM2ExS3J5RlNjYjlyVnJqUmNHOF9EMUc3X0FNbnBMQWJuZ3F4OUpleEZBWGxqVWR2YkU5anJJdlgtWFluOGhwcUFrVDBqWlBWQTBNUGwwWGVkQXVmV0hhOFh5MEI1bVNxTU5ia2pfLUZSSGYxc05MUXc?oc=5",
+        "source": "AgFunderNews"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Maven Robotics",
+        "what": "General-purpose logistics robots",
+        "round": "Funding",
+        "amount_usd_m": 100,
+        "amount_text": "$100M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWpmRmlsdklRcTkzcFNGemttNW45Mk9LWTlLbkVkTDRObzZENU9DSWpCUi01c2E4WkVkUC1TMVlRNUp3WGlzVE9oNm1VMHZnSVFzaHh5bGRhNmluX2puVzZaX0ZOQlptNDhpeGNRLWxVSWZKcEx5YS03WEdyTFR3ZzdnSVhQdHh2OHpBcXRpSlY3b29KNEEzLVBVY0RVcjU1aEE?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 3,
+        "sector": "ai",
+        "company": "Savitar Enterprises",
+        "what": "Enterprise AI and manufacturing company",
+        "round": "Funding",
+        "amount_usd_m": 45,
+        "amount_text": "$45M",
+        "lead": "RMB Capitalworks",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdE1TZ213Z2tERnNNWHh6d2E5ZmhYZUFKV0NJSlpMSnJZRzJrNXBWTm1vbkdTQTh2ODBLZi1mSTd1TU92VDlVNjdUS2FwT0paZEI5aWItSTMyLTFDcHBIWTNaMHZrcHRXQ1FkdjZhOXVBcURvempKSGJHQV9VZlRxcS00X1E5MjZCaVA2cDZBZUZySlY1MkdkUGFmbWhBY283ZlkxNUltcHRYbS1nSGg5cWg2Z05vbW9BWklyckJLeXQwa2xpZERtc2JKdkVxNkRSQmZ6RmRNcFRmTHNqYU04ODZn0gHnAUFVX3lxTFBzQWpDS2FHVzBZc2hxZVRHOTY0bGtuTldoaTFMSE02bG9xVGw2NnJxNEdUMXg5WV9rN3JPTWxoekl2SjNPXzNOOWN1VFoxVkdTaWlyZm5DWi1BMl83S3JSODdmcEMxcmZtVjNydkJIVVhqSFFLaUFyVmFmSDRXX1JUdUVNX1RGUGJEVzhHVDNjeUVyRXpiOXNCekk0R244cVdsVVI1SWktTGhHTUZyTVRUWEtiVDdPR0llemdpQ1ZISm12ME1rNzlQNFdiREl0RVg2X3prUHNqeUktSklaWEM4RFVYSnM0WQ?oc=5",
+        "source": "The Economic Times"
+      },
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "Prozo",
+        "what": "Supply chain and fulfilment platform",
+        "round": "Series C",
+        "amount_usd_m": 35.8,
+        "amount_text": "₹330 Cr ($35.8M)",
+        "lead": "L Catterton",
+        "india": true,
+        "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+        "source": "Inc42"
+      },
+      {
+        "i": 13,
+        "sector": "ai",
+        "company": "Zeno",
+        "what": "Dutch legal AI startup",
+        "round": "Acquisition",
+        "amount_usd_m": 32.4,
+        "amount_text": "€30M ($32.4M)",
+        "lead": "Wolters Kluwer",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQmtpbWZMTjFXR294bUZZQm5TVnRXX2tRYy15RktuWkMzNXJsUTJCbmpfSDBpb3NrdmtYS3p2cXhFWDdDV1RWM1FOdFFXR0tZRmhjbXZuWlZzYmt6REEzRndUWWxrR0pNcld1SS1pNFo4U3JNMkc0MDVxQVE3eTNNV0xlc1M4cHpvVVpwTXVVUGE4OUhZbjdLWV9oZ0xXV29UYndRSzdwWkRwMkt5WXFlNEV1SUs1RVU?oc=5",
+        "source": "Investing.com"
+      },
+      {
+        "i": 15,
+        "sector": "ai",
+        "company": "Sugar.fit",
+        "what": "Metabolic healthcare with AI",
+        "round": "Series B",
+        "amount_usd_m": 17,
+        "amount_text": "$17M",
+        "lead": "Bertelsmann India Investments",
+        "india": true,
+        "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+        "source": "Inc42"
+      },
+      {
+        "i": 19,
+        "sector": "robotics",
+        "company": "Fuyihang",
+        "what": "Car and robot sensors",
+        "round": "Series B",
+        "amount_usd_m": 14.9,
+        "amount_text": "$14.9M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT2FTOHFhMGQwbld2dTI1ajg4dVpGR0ExNFRxRUdNTExqNHM3Y2diaXlZVVRyd3o1Ylp1MlFzdUlHNnlKeDJlc09CeEpBNTIwN3p4U0xwQVZ1VWxEbnp1YnJfTGx1TGsxWkZGMllUV2pwYWNuWldXWVFaY1J5RWJsZDdjb3VNaHJQVjZpcmI1VVkwWGlm?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 34,
+        "sector": "ai",
+        "company": "XIOS/3",
+        "what": "AI-generated app maintenance tools",
+        "round": "Funding",
+        "amount_usd_m": 12.96,
+        "amount_text": "€12M ($12.96M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjNWNjlXb211TnV3a2Y0bGlOOW00LTkxQmlUdjJjNndUYy0yX3poY0FyQmRfNWM1WHdpZHFzaU1rbXR5bEQ5eTZrOGpGWVFZOFNaX1dDNG45cUFCdlM5TEZud25FVHBta0RfS1hhNW05SlFNWklBUVdXRTN1Tjlxa05SVHpTV21QUFMwS29aS3BMM245c29nb0I5S2lhbzctWDZ3US1UTUxpQ2R2SHFYWg?oc=5",
+        "source": "Tech.eu"
+      },
+      {
+        "i": 11,
+        "sector": "robotics",
+        "company": "Axis Robotics",
+        "what": "Data engine for physical AI",
+        "round": "Funding",
+        "amount_usd_m": 12,
+        "amount_text": "$12M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54a2MyRjJzLVVheE1uak1Xckc1Z0RQMXRjcEk2M0lYbWdEQkpDMG4tR3Nibmx4d2l0NlJwbTZKejQwTDhHUUVscXlEN1hsb1BzcnhCRlRtMVBxT0Vfb2wxRWQ3QWoxTU92YVViY09YTzhBUHdhVmVweDFKc2JySTQ?oc=5",
+        "source": "Yellow.com"
+      },
+      {
+        "i": 26,
+        "sector": "robotics",
+        "company": "Christine Company",
+        "what": "AI shoe factory",
+        "round": "Funding",
+        "amount_usd_m": 11,
+        "amount_text": "15 billion won (~$11M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGhENndJUlhhbDBnQ0E4UTBRYWR1SzhBOTlTTk9RMmlFYThsSDNXUVo0X2N5TXF2aUZ5bzNNcl9RMnF4TmJONjNEa2drZGFCX1RBUWlhNEM3cTZtazY1Y0pqQldqQm0wRlF5LWlOTkJ4UXhsS2JsaVA4U0VVN09tU2N1alVreGg4YlpKU3F4TkNwYkh2WGFta2pjOVRaLXRHWDR5SGFRdWlHQVNuQVlwUzVuNl9sTXZEUUd6RVdGZw?oc=5",
+        "source": "Superpower Daily"
+      },
+      {
+        "i": 30,
+        "sector": "ai",
+        "company": "Case45",
+        "what": "AI model for precision oncology",
+        "round": "Seed",
+        "amount_usd_m": 8,
+        "amount_text": "$8M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjVKbGtXMGpfNWppSlBSSDJ5YXV5c21oblZsYk9BNk5tQ1ZZSFVQNTZ0eVozdjNHdUZKcURibWNNeWdqQU5CMTFac1ZzeXdJS05MREVtRkVLZlBxaVZSQ0xYM01wclg1R2NfZ3RQMWlKVTV4LUlqWjkyTzVHcjlybElHYmZOSkxoNUlTc0NTR1RRY2dOSHVLT3Jha1BtcjdldFZJbGQ4eWl4S0hrSlhsbmR1OVF1YU1HY2dSZ2tKeVhCMGc?oc=5",
+        "source": "GenomeWeb"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "ScaleDown",
+        "what": "Cost reduction model for AI agents",
+        "round": "Funding",
+        "amount_usd_m": 5,
+        "amount_text": "$5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://www.alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/",
+        "source": "AlleyWatch"
+      },
+      {
+        "i": 36,
+        "sector": "robotics",
+        "company": "Drone reseller (unnamed)",
+        "what": "Drone reseller",
+        "round": "Acquisition",
+        "amount_usd_m": 3.27,
+        "amount_text": "$3.27M (51% stake)",
+        "lead": "IM Cannabis",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjJ4akNfcVdzYzF6VWdLOWVsSmpub0s4NnBpZEljdFBnSVRVQUpIdHFjOVBGYVhlNW1nR3Z3TVVzX3VJeUlBazctcHpFUlhtSnNkU1dwTDdaeG5ZbkkxTW91blZFcklFaEhIM0JhcVFEQkkwTmdPOXZjdXVlb3R1dVEtNFRPM0xQenFISFRLX1F4bGF5UEltTk9qdTBYemdDQ0kxbUs5QlBMNmo2bWk2V3JjbU5RTHBtLS0yZmYyQQ?oc=5",
+        "source": "StreetInsider"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "ARMS Innovations",
+        "what": "Warehouse automation technology",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Symbotic",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3BDN3VWYmlES2R4TnRLQkVvbndvVW5xVUVEbk1jV2kzMzFsS0NaNER6VlZmTFdNc1hpM3dwLTUyeE9FN2NzVkVLcENtUm1MMnM4d2VxRVBTdkc5aU1jcW1KWWN1ZUxfbGpEZlZTUTZMMm9Cb2o4cnJ0TUEtVEhPa3hnQmdQeFVidXdZOXR2VUxSblpvRTFSVklodkFla1BGX0dMeDZVdw?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 5,
+        "sector": "robotics",
+        "company": "Intelic",
+        "what": "Amsterdam drone software maker",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Dutch Cabinet (golden share)",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVB3MWRaNFJnT0lDbGtuY2NCa0pnRGpfWHJGZ3liWmpiZG11T1l3MVlpNEotWWl4U1p4VHBIZW1hTEg3YlFIODl3TDNSckZKVk9GbEFjamF5OGVtM2x1aC10WEhsQUpZVnpIX3BmN1BDX0ZRcUE?oc=5",
+        "source": "BigGo Finance"
+      },
+      {
+        "i": 14,
+        "sector": "ai",
+        "company": "TaskGenie",
+        "what": "Agentic voice AI call assistant",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Truecaller",
+        "india": true,
+        "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/",
+        "source": "Inc42"
+      },
+      {
+        "i": 20,
+        "sector": "robotics",
+        "company": "Takt",
+        "what": "Warehouse data management platform",
+        "round": "Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXBEVi1DNGZ2LVh0U3pxdElpTlE1SWZFNi1MeVFXcTI1LWU2cFh4Tl9kdE1sd2dyaVg1VEtHeXR4Nk51NTk5Q1RJTmxodXhVNTlWSHhkV0VENUdkakgzUXYtLTZ2YmJwOXgwTnExLXM4VnYtUFlCLWhFWVkyTlVieGlObHVfOFpNeFhMek9Ja2JBdWJQNVE?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 21,
+        "sector": "robotics",
+        "company": "Site Bionics",
+        "what": "Retail security digital twins",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "GreyOrange",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEl5dnl3MHhZRDZBaGdwbmNKY3VvU2xYRnR1SXN1dEp5YnNkTmdwbVFWQnN4UnpETjIzbDlJS3dYM3p5WGt2NlNEWFBiM0xzUHBxWU5KeUJNQWxyMVp6Y0VPRjVLczJIX3YzMzNUd29QS3JCTG14Vy1iMjRBSWRkd3NuS0Y0QWVYeVN2bVVvMVlLUjlNV0RsTS1n?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 37,
+        "sector": "ai",
+        "company": "Kristin Company",
+        "what": "AI company",
+        "round": "Series B",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "NAVER D2SF",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVlIbFVTdnppQnU2Vzl0dlF6VXZPaWI2bmF3bmtmckZOR1Q4ZHVjUkdPM2EzelI0OHRhOVU3a25TRzNZZGs0NDhWanloSkI1Vkl1YWliQ3JpMjZsQm1oSUc1YjV5VFBTbjcyTlA2aW5tWTN0LWhWZU5ZaDhlS0JmSDBmMW5BaGtWZF9ncA?oc=5",
+        "source": "Unite.AI"
+      }
+    ],
+    "totalUsdM": 833
+  },
+  "playground": [
+    {
+      "headline": "Badminton robot hits shuttlecocks so you can practice alone",
+      "body": "Michael Manning spent years building a robotic badminton practice partner that hits shuttlecocks across the net so you can drill shots without wearing out a friend. The machine serves repeated shots, letting you focus on your swing instead of chasing down partners.",
+      "why": "Shows how patient repetition from a robot can replace a training partner for solo skill practice.",
+      "maker": "Michael Manning",
+      "url": "https://www.hackster.io/news/this-robot-is-for-the-birdies-5fe29cb38edc",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Simulated robot learns line following through reinforcement learning",
+      "body": "PeithonKing trained a simulated line-following robot using reinforcement learning, giving it sensor data and rewards for staying on course. The algorithm initially struggled with sharp corners but improved after adding memory of past states along with current readings.",
+      "why": "Demonstrates that giving an AI memory can help it handle trickier navigation challenges.",
+      "maker": "PeithonKing",
+      "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "AnchorNav navigates long distances in 3D games with persistent memory",
+      "body": "AnchorNav keeps two anchors to navigate long distances in photorealistic 3D games: a local one that projects a 2D waypoint for each short move, and a global one that re-anchors visual odometry to places seen before. The team reports it completes long-horizon navigation and stays competitive on the RxR benchmark.",
+      "why": "Points toward agents that can keep their bearings across large, open game worlds.",
+      "maker": "Xianghui Ze and colleagues",
+      "url": "https://arxiv.org/abs/2612.27251",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "Real Honda CRV steers a toy Jeep over the air",
+      "body": "RickOOOOOO reverse engineered a PowerWheels Jeep remote and tapped into his Honda CRV's CAN bus, then used an SDR to send wireless commands from the real car's steering wheel and pedals to the toy Jeep. The months-long project involved buying a logic analyzer and adding an amplifier and whip antenna to fix range.",
+      "why": "Shows that playful reverse engineering can turn an everyday car into a remote controller.",
+      "maker": "RickOOOOOO",
+      "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0278,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 4,
+        "inTokens": 30853,
+        "outTokens": 8289,
+        "cost": 0.0072,
+        "models": {
+          "anthropic/claude-haiku-5.5": 4
+        }
+      },
+      "write": {
+        "calls": 1,
+        "inTokens": 751,
+        "outTokens": 509,
+        "cost": 0.0024,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 4219,
+        "outTokens": 422,
+        "cost": 0.0051,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5139,
+        "outTokens": 663,
+        "cost": 0.0068,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 3827,
+        "outTokens": 2360,
+        "cost": 0.0016,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2005,
+        "outTokens": 517,
+        "cost": 0.0047,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 251,
+    "unique": 195,
+    "feeds": 29,
+    "failedFeeds": [
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2026-12-19T00:16:37.295Z"
+}
