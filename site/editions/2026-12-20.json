@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-20",
+  "weekday": "Sunday",
+  "sunday": true,
+  "number": 53,
+  "paper": "The Morning Servo",
+  "readMinutes": 8,
+  "stories": [
+    {
+      "id": "1e81f7a864",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Anthropic to block Claude help with pretraining large language models",
+      "takeaway": "Anthropic will stop its Claude assistant from helping with the early stage of building large language models. The change is meant to slow the spread of cheap training methods that could help dangerous actors or China.",
+      "deck": "Anthropic will block Claude help with pretraining large language models from its next Opus release.",
+      "body": [
+        "Anthropic said on Friday that starting with its next Opus model, Claude will refuse most requests related to pretraining large language models. Pretraining is the first step in building a model, when it learns patterns from huge amounts of text. Blocked work includes help with training data, tokenizers, model architectures, optimizers, and scaling.",
+        "The company is also limiting what publicly released models know about this area. The goal is to slow how quickly someone could use Claude to improve AI algorithms and reduce the number of chips needed to train a powerful model. Anthropic calls these improvements compute multipliers, and says they spread far more easily than chips.",
+        "Users who hit a block can switch to an earlier Claude model. The limits apply to everyone by default, including legitimate researchers. Anthropic says its own internal research models will not have these restrictions, which is likely to draw criticism from AI labs and developers who rely on Claude for training work."
+      ],
+      "why": "It signals that major labs now see model-improvement know-how, not just chips, as the thing they must control. For training-data suppliers, it points to rising demand for data that helps supervised work, teleoperation, and real-world robot skills rather than raw text for pretraining.",
+      "hard": "The blocks are imperfect and may flag unrelated work, especially anything close to large language model training, and legitimate research will sometimes be stopped.",
+      "terms": [
+        {
+          "meaning": "The first stage of building a large language model, when it learns broad patterns from huge amounts of text before any fine-tuning.",
+          "term": "Pretraining"
+        },
+        {
+          "meaning": "A way of improving AI models by finding better algorithms so they need fewer computer chips to reach the same ability.",
+          "term": "Compute multiplier"
+        },
+        {
+          "meaning": "A piece of software that breaks text into small units like words or parts of words so a model can process them.",
+          "term": "Tokenizer"
+        },
+        {
+          "meaning": "A technique where a model learns by trial and error, receiving rewards for good behavior.",
+          "term": "Reinforcement learning"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI research",
+          "AI safety"
+        ],
+        "task": [
+          "AI model development"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "1f38fae9d1",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "California Will Require Platforms to Reveal AI-Made Media Labels",
+      "takeaway": "California is making large platforms show labels that reveal when images, audio, or video were made by AI. Camera and phone makers will also have to offer watermarking by 2028. The goal is to make unlabeled media easier to suspect as fake.",
+      "deck": "The law also pushes camera and phone makers to add watermarking by 2028.",
+      "body": [
+        "Starting in January 2027, large online platforms such as Meta must detect industry-standard generative-AI labels embedded in audio, images, and video, and make them readable to users. Since August 2025, California has required large generative-AI providers such as OpenAI to add these machine-readable labels to AI-generated media.",
+        "From January 2028, California will require camera and smartphone makers to offer watermarking on their devices. Watermarking secretly modifies data inside a media file, making it harder to remove than metadata, which is easy to strip or alter. The European Union introduced similar requirements in 2026.",
+        "The underlying standard comes from the Coalition for Content Provenance and Authenticity, formed in 2021 by Adobe, Microsoft, and others. Early implementations have been uneven: researchers found that some cameras produced inaccurate origin metadata, and converting a RAW photo to JPEG in Adobe Lightroom stripped the credentials."
+      ],
+      "why": "As robot training data increasingly includes real-world video, clear provenance standards could shape how buyers verify that egocentric footage is authentic and unaltered. The same labeling tools may become part of data-quality checks for robotics datasets.",
+      "hard": "Watermarking is not yet standardized across companies, and attackers who reverse-engineer a watermark generator could forge provenance signals.",
+      "terms": [
+        {
+          "meaning": "A fake image, video, or audio clip made with AI to look or sound like a real person.",
+          "term": "Deepfake"
+        },
+        {
+          "meaning": "A hidden change to the data inside a media file that marks its origin and is hard to remove.",
+          "term": "Watermarking"
+        },
+        {
+          "meaning": "Information attached to a file that describes where it came from and how it was changed.",
+          "term": "Metadata"
+        },
+        {
+          "meaning": "A technical standard for signing digital content so its origin and edits can be checked.",
+          "term": "C2PA"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI",
+          "Cybersecurity"
+        ],
+        "task": [
+          "Deepfake detection",
+          "Content provenance"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "IEEE Spectrum AI",
+          "url": "https://spectrum.ieee.org/california-deepfake-law"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "India to call Meta over WhatsApp blocking rival AI assistants",
+      "what": "Meta began deactivating third-party AI assistants on WhatsApp from December 14, two days before launching its own AI assistant Muse in India. IT minister Ashwini Vaishnaw said the government will call Meta over the move.",
+      "why": "This tests whether India will enforce fair access to WhatsApp as it becomes a platform for many companies' AI services.",
+      "who": "Meta, Ministry of Electronics and Information Technology",
+      "url": "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+      "source": "YourStory",
+      "title": "Govt to call Meta over WhatsApp cutting off rival AI agents amid Muse launch: Vaishnaw"
+    },
+    {
+      "headline": "Government issues guidelines for chip design incentives under Semicon 2.0",
+      "what": "The IT ministry released rules for the design pillar of the second India Semiconductor Mission. Eligible chip design startups can get seed funding covering 50% of project costs, capped at Rs 15 crore, plus a 9% sales reimbursement for five years.",
+      "why": "Chip design support could help Indian AI hardware startups create processors for local AI use cases instead of importing them.",
+      "who": "Ministry of Electronics and Information Technology",
+      "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
+      "source": "Inc42",
+      "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives"
+    },
+    {
+      "headline": "Aktoria Robotics raises $6 million led by Accel",
+      "what": "Aktoria Robotics raised $6 million in a seed round led by Accel, with participation from Y Combinator and others. The deal was part of a week in which 28 Indian startups raised $340 million.",
+      "why": "The round is one of the largest recent seed investments in Indian robotics, a sign that investors are betting earlier on physical AI.",
+      "who": "Aktoria Robotics, Accel, Y Combinator",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+      "source": "Entrackr",
+      "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19]"
+    },
+    {
+      "headline": "Savitar raises $45 million for energy and utilities AI platform",
+      "what": "SaaS firm Savitar raised $45 million for its AI platform serving energy and utilities companies. The company builds software that helps these firms manage operations.",
+      "why": "The funding shows growing investor interest in applying AI to India's industrial and infrastructure sectors beyond consumer apps.",
+      "who": "Savitar",
+      "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+      "source": "YourStory",
+      "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic Wants to Stop Claude From Building Better AI Models",
+      "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+      "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjZiOU1sZmZDQWxFNnhOczhOdU92ZlZ6Sk80eGRFSzhUbmdjaUZFTnlnUmtBYXhMM0N6cGpsYUlwTHVOUHAxX2VLQlNGUnhyTnA1SWpjclItdnhIbzFwUDdmY24tYXc4NXhWU2hvWnh6V0laUmpqTkNBbG9YRGl6enpZclhJT3o2cnZPOTF0RVhJT1NYNF8yekhKZmVfVWZ6SHY5dGYxMHJ5YWw5LXdjQS1aUjdrd1FScDhZR19YZ29icW0zTnRPc09lUGlrZEJxU3hTemZXcw?oc=5",
+      "source": "Robotics & Automation News"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZF82cEYya1dzYUVfWnlJNC0tVllsby01aWJVRldIX2oyUVZoazQ1N1B4OUV5QlpEWlhTdG1iUFJuRF81VkZvV2NSVGJpdHRPRkc0X0V4VExzb09ESFk1a293NG5xRUUyakl0M0JUb2t1a0tHZGFUYU50YklOYndTZUxuck5aaVIxZGdFU19YaG9UQTdwbl92ZndDbWZxOVl4ZGRGZlNycVFGYkJhT3pOYkpKQjF1SkxxNzg2U1Q5RFdLWEVpc2RPcVFTR0k?oc=5",
+      "source": "TIKR.com"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Defense dealmaking reaches record $74.4 billion as demand for specialist technology grows",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0NWR1B2bC1kczJ3aU1BWTg0ZXQ3bkpPeE1nWDRfRnhqYUVQZlNnN21LSno1SUpjamgxR0dOUEFtU0ttcFNidGRyUS1veEQwN1VTRERKMjJLZHBfcUwyTldoeVlJdllwMjdkdXlVZHdpVDcycW40aFIxSWlGWDVNcWVGbzE0Mloyd2VaLWkxTm94eEx1aFctM2dUN1RTdng5WTlUa2c1RlFpb0xKTk5GakdDMjFYTzdERndIRnpESWhQdVNENlo0dlhGR0JKY19EcjFqTzVaLTBnTHZCTnc?oc=5",
+      "source": "Robotics & Automation News"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "ROBOTERA",
+        "what": "Chinese humanoid robot developer",
+        "round": "Funding",
+        "amount_usd_m": 200,
+        "amount_text": "Over $200M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "Cobalt Robotics",
+        "what": "Security robot maker",
+        "round": "Series B",
+        "amount_usd_m": 35,
+        "amount_text": "$35M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGgxVERvcVhJcExid3BnbmZTTks0MEV2U0pDd0Rzb1hWb1hKVTBnRDFmTVBpV09wRVV6aDhvcHloT0o3ZTg4Sll0dS1udVNhSHd4eWZLVkhDX3hkbnhLTmowZUpLdXc3Vlg0bTEtT0VlQmdTa2hOQkJROHdxS1dVNm9MeGxlZGNDU0s2djg5cndqQkFU?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 5,
+        "sector": "robotics",
+        "company": "Beam",
+        "what": "Telepresence robot maker",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Blue Ocean Robotics",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1JaS09VQ05za1hXaGdpend4ZFNXaTFSSkNBaktVN3FuMGZ0RTUyRUZFR0R4aHBDTm1vdjhjcnQwUE1lbVZMRGxhTW5aTzZtRmVEWkplOWtrbnRQSHU1bmFZWk5FWnUzMWV4VU9tVlNTQzc1RnV5WHRybGZKelJLOTNlY3d3bzZqZlo3Ng?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "THINK Logistics",
+        "what": "Logistics automation and fulfillment platform",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Arvato",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcElQcTVsa2tCM05ZaEtaY3U0WG5GazlXXzkzdnVVeGtWYk5WRF8zVF9GcjdleGZVVlpmaS1MeTdKUVMtQ1hOWS1zU24tem9sVGdjRW1CS1NtZWlfXzl3dGtKbVl0dWZ1azRqRVZCNGliWFd2MTZuTkZoRm9vN3F6dmlYNDlZcHVtZzgzeDBoMzNGUzdSOHM3NEYyZXRWUlk4dUNrQzFYSHdwTnVYMnVZ?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "College Vidya",
+        "what": "Education edtech company",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Physicswallah",
+        "india": true,
+        "url": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya",
+        "source": "YourStory"
+      }
+    ],
+    "totalUsdM": 235
+  },
+  "playground": [
+    {
+      "headline": "Neural net gives a pen plotter your actual handwriting",
+      "body": "Daniel Yordanov built Dactus, a Cartesian pen plotter run by an ESP32, and paired it with a neural network fine-tuned on samples he scribbled on a drawing tablet. Because the model learns the movements behind the letters rather than their static shapes, the output keeps the natural variation of real handwriting. A second network checks the generated strokes before they hit the page.",
+      "why": "This points toward personalized automation that can mimic the quirks of a specific person rather than settling for a standardized font.",
+      "maker": "Daniel Yordanov",
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Talking robot heads get by on charm and two servos",
+      "body": "Ben Eagan's JeffBot is a deliberately janky animatronic head built with an Arduino, a speaker, and a pair of servos. It uses an Eliza-style conversational model to hold rambling chats between robots, while a rolling cylinder mechanism handles eye blinks and a simple jaw flaps along. The 3D models are available so other people can reuse the eye mechanism in their own low-budget builds.",
+      "why": "This shows that expressive robots don't need precision engineering, just enough movement and a decent language model to feel oddly alive.",
+      "maker": "Ben Eagan",
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Godot game engine gets an unofficial Nintendo Wii port",
+      "body": "WiiDot brings the open source Godot engine to the PowerPC-based Wii, letting developers target the 2006 console. The alpha release manages up to 100,000 triangles at roughly 18 frames per second and supports GDScript, so many existing projects can compile without major changes. A Wii U port is planned next.",
+      "why": "It hints at a future where modern creation tools reach older hardware, turning retired consoles into odd little homebrew playgrounds.",
+      "maker": "wiidev87",
+      "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Three Raspberry Pi CM5s linked by one clever USB-C hack",
+      "body": "Weii Wang's Trilithon Magi cluster packs three Raspberry Pi Compute Module 5s onto a custom board with triple NVMe storage, a management controller, and a CNC-machined case that doubles as a heat sink. Its neatest trick is using a single USB-C cable in an Ethernet alt-mode to link two boards at 2.5 Gbps. Wang has made the PCB, firmware, and enclosure files available on GitHub.",
+      "why": "It suggests compact clusters could get simpler to expand if USB-C cables can carry both power and fast networking between boards.",
+      "maker": "Weii Wang",
+      "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 2,
+        "label": "California law pushes camera makers toward watermarking by 2028"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 1,
+        "label": "FAA AI rollout confuses air traffic controllers"
+      },
+      "headline": "A signed-at-capture egocentric rig for Indian vendors, so every clip carries proof of when, where and by whom it was recorded",
+      "body": "California's law will push camera makers to stamp footage with a hidden mark that proves where it came from. The FAA story shows what happens when a new system goes into the field without its users trusting it or understanding it, and data vendors face the same risk if buyers cannot check where footage came from. A low-cost head-mounted stereo rig that cryptographically signs each clip at capture, meaning it attaches a tamper-evident digital seal, plus a simple vendor app that logs worker consent and site details, would let the company sell footage that buyers can audit, not just trust.",
+      "who_pays": "Robot foundation-model labs and their legal teams, who will need to show regulators and customers that their training video is real, consented and unaltered.",
+      "data_needed": "Device-level signing keys, consent records tied to each session, site and task metadata, and a sample of buyer audit requests to learn which fields they actually check.",
+      "why_fail": "Buyers may keep paying for cheap unsigned footage until a regulator or lawsuit forces the issue, leaving the signed product priced too high for years."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "Anthropic blocking Claude from helping with pretraining shows labs are locking down know-how, which pushes data demand away from raw text and toward robot skills data.",
+      "against": [
+        "The block covers one company's chatbot answers; pretraining methods are widely published, and open models from other labs will still help anyone who asks.",
+        "Brief 2 and Brief 5 suggest the backlash may be loud enough that the rule is narrowed or quietly loosened, so it may not signal a lasting industry shift.",
+        "Robot data demand is being driven by investment and deployments, as in Bessemer's physical AI trends, not by a chatbot policy; linking the two overstates the cause."
+      ],
+      "bets_otherwise": "Open-model groups such as Meta's Llama team, Mistral and the Allen Institute for AI keep publishing training methods openly, betting that openness, not control, wins.",
+      "settle_it": "Whether other major labs adopt similar restrictions within a year, and whether Anthropic's rule survives its next two model releases unchanged."
+    },
+    "outside": {
+      "field": "Medicine",
+      "headline": "Clinical trials register their plan before collecting any results",
+      "body": "Since the mid-2000s, major medical journals have required trials to be registered in a public database before patients enroll. The registration fixes what will be measured, so researchers cannot quietly change goals after seeing the data. This made hidden failed results and cherry-picking much harder.",
+      "pull": "What if robot data vendors pre-registered each collection run, publishing the tasks, sites, worker mix and quality checks before filming began?",
+      "why_helps": "Buyers could see that a dataset was not filtered after the fact to look cleaner or more varied than the real work it came from.",
+      "who_might": "An Indian egocentric-video supplier selling to foundation-model labs that want audit trails for their training data."
+    },
+    "wildcard": {
+      "headline": "It's 2031. Defense buyers have become the largest purchasers of egocentric human-work video, using it to train field-repair and logistics robots for military depots.",
+      "changed": "Record defense dealmaking and fast drone procurement spilled over into ground robots that maintain and load equipment, and these need human demonstration data.",
+      "won": "Data suppliers in allied countries with clean consent records, security vetting and signed provenance won long multi-year contracts.",
+      "broke": "Suppliers whose footage mixed civilian and sensitive sites, or whose vendor chains could not be audited, were shut out of the market overnight.",
+      "your_move": "If a defense buyer asked tomorrow for a full chain of custody on every clip, which of your vendors could you document, and which would you have to drop?"
+    },
+    "week": [
+      {
+        "date": "2026-12-15",
+        "weekday": "Tuesday",
+        "headline": "License surgical-assistant and operating-room support footage from Indian hospitals, consented and rights-cleared, for medical and hospital-logistics robots"
+      },
+      {
+        "date": "2026-12-16",
+        "weekday": "Wednesday",
+        "headline": "Pair Indian welders' egocentric video with logged robot practice attempts on the same weld joints, sold as one matched dataset"
+      },
+      {
+        "date": "2026-12-17",
+        "weekday": "Thursday",
+        "headline": "Record Indian delivery riders' last-50-metres walks with chest-mounted stereo cameras, sold as an outdoor dataset for robots that see only through their own cameras"
+      },
+      {
+        "date": "2026-12-18",
+        "weekday": "Friday",
+        "headline": "Build an egocentric dataset of Indian pipe fitters cutting, threading and joining small pipes, paired with a small open model that labels each step"
+      }
+    ]
+  },
+  "cost": {
+    "usd": 0.0643,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 10781,
+        "outTokens": 2629,
+        "cost": 0.0024,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 2,
+        "inTokens": 4753,
+        "outTokens": 1142,
+        "cost": 0.0108,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 2
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 2388,
+        "outTokens": 482,
+        "cost": 0.0049,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 2060,
+        "outTokens": 517,
+        "cost": 0.0005,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2134,
+        "outTokens": 628,
+        "cost": 0.0053,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3361,
+        "outTokens": 1349,
+        "cost": 0.0404,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 84,
+    "unique": 63,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA"
+    ]
+  },
+  "generatedAt": "2026-12-20T00:16:36.156Z"
+}

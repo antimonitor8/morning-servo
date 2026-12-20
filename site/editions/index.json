@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "Sunday",
+    "number": 53,
+    "lead": "Anthropic to block Claude help with pretraining large language models",
+    "stories": 2,
+    "readMinutes": 8,
+    "costUsd": 0.0643
+  },
+  {
     "date": "2026-12-19",
     "weekday": "Saturday",
     "number": 52,
