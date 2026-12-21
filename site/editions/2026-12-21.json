@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-21",
+  "weekday": "Monday",
+  "sunday": false,
+  "number": 54,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [
+    {
+      "id": "b58f6db9e0",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "US Senate passes new controls on advanced AI chip exports",
+      "takeaway": "The US Senate approved a bill restricting sales of the most powerful AI chips and chipmaking equipment to China, Iran and other adversaries. It also requires companies to track where their advanced chips are located.",
+      "deck": "The House could take up the bill on Monday.",
+      "body": [
+        "The US Senate has unanimously passed additional export controls on advanced AI chips, according to CNBC. The bill combines text from three earlier proposals: the AI Overwatch Act, the Chip Security Act, and the Match Act.",
+        "The measure would block exports of the most powerful AI chips to US adversaries, including China and Iran. It would also stop sales of chipmaking equipment to companies in those countries and require businesses to track the locations of their advanced chips.",
+        "The bill passed the Senate partly amid renewed scrutiny of China's access to advanced AI chips following a scandal involving Nvidia's Jensen Huang. It now moves to the House, which could consider it as soon as Monday."
+      ],
+      "why": "Tighter chip export rules affect which countries and companies can build large AI models, which shapes where demand for robot training data and compute-heavy development grows next.",
+      "hard": "The bill has not yet passed the House, and enforcement of chip location tracking across complex supply chains remains difficult.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "Government & Policy"
+        ],
+        "task": [
+          "Export controls",
+          "Chip tracking"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "Only one Indian foundation model reached real adoption in 2026",
+      "what": "The IndiaAI Mission backed 12 organisations to build foundation models, but a review found only Sarvam AI achieved significant use, with open models, paying enterprise customers and government contracts. Others launched models with thin adoption, and Krutrim shut its assistant and left foundation models entirely.",
+      "why": "This shows that building useful Indian language models is much harder than announcing them, which matters for the country's AI independence.",
+      "who": "IndiaAI Mission, Sarvam AI, Krutrim",
+      "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+      "source": "Analytics India Magazine",
+      "title": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale"
+    },
+    {
+      "headline": "Andhra Pradesh to build India's largest electronics components plant",
+      "what": "Andhra Pradesh is setting up a Rs 1,076 crore printed circuit board facility at Naidupeta, expected to create 1,100 jobs and begin commercial production in April 2027.",
+      "why": "Printed circuit boards are the backbone of AI hardware and robots, so local production could reduce India's dependence on imported electronics.",
+      "who": "Andhra Pradesh government",
+      "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+      "source": "YourStory",
+      "title": "Andhra Pradesh to build India's largest electronics components plant"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "US Unveils Massive $11.7 Billion Drone and Autonomous Systems Plan",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jc05mbHR0dTM5MVpCcFQ0NkoxMmZ3WDZzbEdramNYWHlzUmltRjRwekRacGtoX0VEeEhjeG9DdEQwbXc3cnQyNE9JNkNLRXhHeGlLUWlvMzY?oc=5",
+      "source": "Israel Defense"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Amazon Hired a Rival Drone Company to Deliver Its Packages",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmk0UVVLM25pWWkzSjVvTHJWNUczUXh6SWZtMGw2NzE5NGd6Si1vczJYaXRBUm1EUGJuLUdsNG5vbkZodnpuY2wtdzNNUHpvLW1sYm5WS0tnRmhhTUZ6bWIzQXR4QklKeGkwMlY4cXlWcTBNUEVDTlRYV3U3aFkzV0VGbnVjSHVxN0lfamd5YkpDeVNNZG1FYw?oc=5",
+      "source": "Yahoo Finance"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Waymo raises stakes in Singapore’s AV race",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmtkckxjSVhLcUJMMXRLdlp0bjRtOTRaM1JQNXlaY1hPdTRtSEtlSmdQUG9kTlduYXBFTnduRXlndENIQUJBUThCck5TV1VrV0N6cDZMVFhKMHB0TjRnSG1TNGZvazRYMDlnQzE5bW1JZUhYU0lYaU5SQUZwVldXanNvek5Fd2xkYVZ1NlRybzFYTVc1?oc=5",
+      "source": "Singapore Business Review"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Noetra Japan Launches 110B and 226B Physical AI Models",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2MmFCVnRqODROdUpaSnl3XzBSWFI3OUlBUGc3SkJEaEEyaklFY3lQcy11N0NPd2dfck5WVWZ5blR0VTJPNDJzTnVtTWJLeXRwNWJIUk9fSFdQcXVQZWF6aXVoSGJvMzVlT3E0?oc=5",
+      "source": "TechnoSports Media Group"
+    },
+    {
+      "kicker": "AI",
+      "headline": "UK MoD taps London AI startup Valarian for secure military data",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHNVc2dKeWZqTWdxMmxJd3dueXRfLXpOM3N4RzhjRDAxS3p0RWtvRHNVdTFySUlkNHZhNXdDOVl6SHpxcWtVbHpSOUhyQzVkOVc5VDVMM3JEZWVEb1o3Q243eWFOZkpNMC1QVDdDSjRBeGM3SmFmaThYSFk2OUFFeURYX2hob21FVnFBSURwX1k1eVZ3?oc=5",
+      "source": "AI Weekly"
+    },
+    {
+      "kicker": "AI",
+      "headline": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Sudan war: More civilians die in Darfur drone strikes, UN raises alarm - Dabanga Radio TV Online",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNWNxTWFuRUs2NnZRb21pMHFDME9PM0h2NFZYNk1uLUxiM0xmR2xZMmVrakdGUEk1MWE3QU5WYjVlaDk5RTNGbVNqNm13djQwWUxkOEs3NVdSSUY2WDMwVW9BVEw1alVfYVhES2ZocG5vaVdIbDEtUzR6N1QxdDNZUFJ1Q2NBRDRMdWczNlJRdndiTUVUQUhHMmYxRzhEbUZsdklsbWxrUGFQMzhjZlV5eTJ1REIyVnpB?oc=5",
+      "source": "Dabanga Radio TV Online"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "The $2.9 Billion Construction Robotics Company That Doesn't Sell Robots",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHg0dHdoQlQwaVlWODUwTW92M0pNY3NHaUlBckgwV2piNl9Eelp6NUdLTXhOYWFJdDluOW1PcDRzZFIzaFdQejdXRWNSSlhfczl6X1RKa0NVOVQwck5Id3VMLWI0U3FuWnE1aW5LRlpCamlPWHBJQnk3OFVYMzFMTHZ4S19haW9vbE5RRmpLTWRmUFl2TGZqdWNlM05OY1pxVEJQVkY4Y0hFWDBhRnQ4Q3V3eV83LS1jUjlJalNR?oc=5",
+      "source": "A3 Association for Advancing Automation"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "South Korea's Early-Stage Startup Funding Hits ₩1.27 Trillion, With Over Half Flowing to Just 10 AI and Robotics Companies",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPTjYwMHRIRjhkMmVpSUJaRVRKQmN3QnBXaDJiRW5aSE1Yb1FxU1NxSHlLUlBVUUo5bWNRTjVQUFdLZFVrTGZYUzU1MjVleVpwOVNDbWlTaEhySXFzSE9JSlM5Sk9rRGtHTktMR2JDQy1nTWh1NXc?oc=5",
+      "source": "BigGo Finance"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Serving robot accident raises questions over liability and insurance in Korea",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGY4MHUzZEhpMzVYWnBRRGk5d3UyRVMwRnlBaXAwcFYzenk5czY2S042RHhEQ09GUEE1X05zdXJsNjNMWVJxdjVVYWlkejdiSF9rci04aEV1NmxjQlZZSE9rWWxvN0pCOXlieVVxTEVNQXI3VzBZaFI1MW84cFI3TtIBlAFBVV95cUxPTkdZaVNOU29KQ0V6Y0dtOHV1RlhORUJxcjR1c1hlWE40TEpkZ1NrZWY2ZHZyZW9QT1JxaDJaZ19kWlBrX21jYmdxWHhxMTNmWEFkd2lzaGJKRWI3YmFsa0hUSkRBVnNaV0UwRld3TW5uS2ZNdDlLZmhhbUllUmwxem03OC1qMmdpdFU3Ny1TRlV2eUFS?oc=5",
+      "source": "Chosunbiz"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 9,
+        "sector": "ai",
+        "company": "Teamworks",
+        "what": "Sports operating system software",
+        "round": "Funding",
+        "amount_usd_m": 390,
+        "amount_text": "$390M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ncnMtMTFrNDd2cDZZaGFHNkw4VTI4MzFHdXM4N18tN2VySmpLZnJubEpMWS1rWVRUNGkwWURBSUNyMXV0eTI3TVZwVVltWXQ1Zks4?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 10,
+        "sector": "deeptech",
+        "company": "Crux",
+        "what": "Clean energy infrastructure financing platform",
+        "round": "Series C",
+        "amount_usd_m": 100,
+        "amount_text": "$100M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTkRON2tkcDl4MzN5Wld6bXBzNTJiS3o2MWtxMllyeEYyZ08tLU1HMmxIdEFNQVhIZXBicmlDbDRWLXZhVHpDLXlJaUhDY3B0eXNB?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 3,
+        "sector": "ai",
+        "company": "German Defence AI Group",
+        "what": "Defence AI software company",
+        "round": "Acquisition",
+        "amount_usd_m": 54,
+        "amount_text": "€50M ($54M)",
+        "lead": "Electro Optic Systems Holdings",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObjdkVlVKYVJYUnhNLWprR3EtODdxbDE5UjVFb1JPMVlSUFhIdEppRXprZ0xKUDZfeldPaG15M1gwR3BXbl9aTVY1cmo5X2xNVElZUmpZUnpCNmtQVnhJX0JIWlJ6T29hZ2pNUTN1S3NpR1hsQV9tcEVHTG8wc0RjT3FCWkYwSDBFSmdMX3h1Z1M0MVRBYnQ0eDJBdEoyVk13LTM0ZDZidVhSV3VaNHp2YkpnMTlKajdKaU03LTREeFViZTNKSTN0QWtoa3ZoV1Zqc21vZ3JUTk4zTmpsSkYtUmY2bExXUWtUZzJNYjV30gHzAUFVX3lxTFBTYXgtemNYeDdHRnQwaG05c2hZVDM3amZFY19tNEVOYkxrTkpBZVg2QktCcXhHbk5PSDM3dEdDTnZIeHJsN1hTYjZGTzBVM3JRNnRzNXhiN2E5Zm1vTUw3dWozY3pEZGpjbnZYLUFHVk01VGMycVVsWEM2U3p5eXA4RHh1bjN4ajJZajVXeFpGQkJGZlhIZGFFOGVxODhCS0lpWW1UNmRsbWc0V1pGc0piQzN4ZzN6OWxWNTJHVkpJWV9tc3ZtSGVoa3QweF9BR2pES1FKRzl1SDBaRFVqaFJoR2szZHp2b2d5UUgwTHBqMlllQQ?oc=5",
+        "source": "Simply Wall St"
+      },
+      {
+        "i": 8,
+        "sector": "ai",
+        "company": "DALPHA",
+        "what": "AI company",
+        "round": "Series A",
+        "amount_usd_m": 34.2,
+        "amount_text": "KRW 47B ($34.2M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMU10ZGR4ak1XUW1PLWUtNXFYQWRFRGJRVS0xaVhIeG01czdGOWZhNEVlaERhS3NyRXA1SWtPSldsYUlCLVZCT24tU1ZZZEhFZVZsWTJVbUJiSmJPMzFLMlcxbjdxSWxBRkZrMXB5czJ5UWFlZ3Jvei1GcWdnRU95THRsUWdrZUdXQ0VwZWo1YURuUQ?oc=5",
+        "source": "Unite.AI"
+      },
+      {
+        "i": 4,
+        "sector": "ai",
+        "company": "Olix",
+        "what": "AI startup",
+        "round": "Funding",
+        "amount_usd_m": 34,
+        "amount_text": "$34M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WX1JqR1RKcnR1b05scmI4RVd1MGFhaTRTQ05aTDhhbmZrQlpLQU5yU2pZeFhKYkFseHowSTgwcFltQ3lqd1pRanFtNzE4QzdTczh3?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "ASTI",
+        "what": "Mobile robot vendor",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "ABB",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLLU56WnJfdFd2c2p0N292dGNadE8yVjVZM09pRHBtb01Xb3d6LWkwaUhzRWpLMGowR0IzcWNBTFJVS09MTXBRd282R25xRkNIQnBmY1Q0Y0Zhb3gxSkZLTUdlMkIwQXY3c2lwNGpPSVdxUThHNFBhRw?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 5,
+        "sector": "ai",
+        "company": "Final sequence",
+        "what": "Brain-like flight AI for drones",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Tens of millions of yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMktxWXFGOExIWnJPZkhTN2p1REx1Y3hTcFc1T2hVTjdQRkROTDdxUWZfLU01TmR1MnFoRjcyeEJZNV8xa3VLRkdoTnE0RXB2Yk0tSWdWN3o5Y2N4dkgzb09LeVJyakFnTlVjZUx0LURucmQ1UDlBNFpmREc2dEpXdWRMSUgtR3UzVUFGQXFjWDBrTURXSXZ4V1d4TW81QXAtSGRJTThrWUZ1SEQxclNJ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "UG Labs",
+        "what": "Israeli AI startup",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Spin Master",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalBiOExrWXJ6YnNocXh3LUpGcTFoYThIaGtsVXdRYWhJLUpBN0Q2ODF0N19odEhIbGYxaDJYZWthdTJGQXFYTExGNUNDdHhqVjFaNjZvLXBYckY1R0syY2JpbXFPWC11d1Q5Mm1ELXdNa2MtUHVzaGEta0NNckpXZFkzMkptVjJZczdhNjZteFVLODRxWTNSSWRpTQ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "Queens Capital",
+        "what": "Robot deployment across America",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFNDR1JPVkY4dF82cnVJdGlVdTA5Tk91M3ZobnFESGY1VXl5RlNyVEFMNG04dUNCVnZrLS1UQVp4QTRKUVl3UGE5UFFyMTdyS2ZwcU54bkNzNWd6bktWTDV5V3dqUThaaTVsNG5RNDRFalZEY2RyY3FuaHhTbmxLaVBXMUx5QU1LdXBPanp2cE1EZnQ2Z0NSc3J3VEJHRzJ2Y1Jz?oc=5",
+        "source": "Yahoo Finance"
+      }
+    ],
+    "totalUsdM": 612
+  },
+  "playground": [
+    {
+      "headline": "Silicone lens mimics an eye by changing shape to focus",
+      "body": "A maker built a camera lens from transparent silicone that focuses by physically changing shape, just like a human eye. A 3D-printed iris mechanism pulls on tabs around the edge to flatten or relax the lens. The images come out a bit hazy but clearly recognizable, and the focusing works.",
+      "why": "It shows that organic optical tricks can be recreated with simple materials and a 3D printer, hinting at cheaper adaptive lenses.",
+      "maker": "Snappiness",
+      "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Shakeable e-ink Pokémon card rates rarity like a pack",
+      "body": "An electronic Pokémon card hides an ESP32-C3, e-ink display, micro SD card, and accelerometer inside a graded card case. A quick shake wakes the board and picks a random card, weighted by rarity. The e-ink refresh even resembles the old evolution animation from the games.",
+      "why": "It turns a fleeting shake into a weighted random draw, making digital collectibles feel tactile and a little bit thrilling.",
+      "maker": "Zeroshot",
+      "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Grinch-ified useless box becomes tiny holiday killjoy",
+      "body": "A standard useless box got a holiday makeover with a tree, a present, and a handmade Grinch sticker on the arm. Hitting the switch lights the tree until the Grinch arm pops out and turns it all off again. The mod is mostly tape, paper, and a Walmart decoration.",
+      "why": "It proves the simplest hardware joke can be repurposed into something that entertains a kid for a surprisingly long stretch.",
+      "maker": "Ben Emmett",
+      "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Sega Genesis gets a custom top-loading DVD add-on",
+      "body": "A modder streamed DVD video into a Sega Genesis using a third-party cartridge with USB, then built a cleaner final version. A Teensy 4.1 handles DVD decoding while a PGA2350 pushes the data through the console's expansion port, all inside a Sega CD-style enclosure. The same maker also gave a Dreamcast a DVD drive.",
+      "why": "It revives those long-dormant console expansion ports with modern microcontrollers, proving old hardware can gain entirely new abilities.",
+      "maker": "Throaty Mumbo",
+      "url": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0155,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 9982,
+        "outTokens": 2774,
+        "cost": 0.0024,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 1,
+        "inTokens": 1179,
+        "outTokens": 330,
+        "cost": 0.0028,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 1059,
+        "outTokens": 8,
+        "cost": 0.0014,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1018,
+        "outTokens": 263,
+        "cost": 0.0024,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1616,
+        "outTokens": 933,
+        "cost": 0.0006,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2889,
+        "outTokens": 569,
+        "cost": 0.0059,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 85,
+    "unique": 65,
+    "feeds": 29,
+    "failedFeeds": [
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-21T00:16:10.862Z"
+}

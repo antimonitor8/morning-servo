@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21",
+    "weekday": "Monday",
+    "number": 54,
+    "lead": "US Senate passes new controls on advanced AI chip exports",
+    "stories": 1,
+    "readMinutes": 3,
+    "costUsd": 0.0155
+  },
+  {
     "date": "2026-12-20",
     "weekday": "Sunday",
     "number": 53,
