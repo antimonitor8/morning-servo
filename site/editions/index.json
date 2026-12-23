@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-23",
+    "weekday": "Wednesday",
+    "number": 56,
+    "lead": "Anthropic Tests 14-Day Pause on AI Self-Improvement Work",
+    "stories": 2,
+    "readMinutes": 7,
+    "costUsd": 0.0565
+  },
+  {
     "date": "2026-12-22",
     "weekday": "Tuesday",
     "number": 55,

@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
+  "sunday": false,
+  "number": 56,
+  "paper": "The Morning Servo",
+  "readMinutes": 7,
+  "stories": [
+    {
+      "id": "58f181fe6d",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Anthropic Tests 14-Day Pause on AI Self-Improvement Work",
+      "takeaway": "Anthropic ran an internal trial that paused some AI self-improvement projects for two weeks. Safety research and product work went on, and the company says the test could shape future rules.",
+      "deck": "The company tested a two-week pause on some AI self-improvement work while letting safety research continue.",
+      "body": [
+        "Anthropic, the company behind the Claude family of AI assistants, ran a pilot that slowed down one kind of AI self-improvement work. The trial put a 14-day pause on certain projects where AI systems help improve their own code or training process.",
+        "During the pause, safety research and normal product development continued. AI agents were used to monitor employees for violations of the pause. Anthropic said the trial could inform future rules for how fast AI systems should be allowed to improve themselves.",
+        "The company has not shared numbers on how many projects were paused or what violations the monitoring agents found. The pilot appears to be an internal governance test rather than a product launch or a change available to customers."
+      ],
+      "why": "Governance tests like this signal where frontier AI labs see risk in letting models improve themselves. That could shape what training data and oversight buyers expect for autonomous systems.",
+      "hard": "The source is only a short summary, so the scope of the pause, the results, and whether Anthropic will make it permanent are not known.",
+      "terms": [
+        {
+          "meaning": "A software program that can act on its own to carry out tasks, such as monitoring other systems.",
+          "term": "AI agent"
+        },
+        {
+          "meaning": "When an AI system helps improve its own code or training process, rather than only being improved by human engineers.",
+          "term": "AI self-improvement"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI research",
+          "AI safety"
+        ],
+        "task": [
+          "AI governance",
+          "AI self-improvement"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement"
+        }
+      ]
+    },
+    {
+      "id": "3a11543cdd",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "OpenAI starts selling a specialist model for chip design and robotics",
+      "takeaway": "OpenAI is letting some companies pay to use GPT-Ada, a model built for complex tasks like chip design and robotics. This makes the model available outside OpenAI for the first time.",
+      "deck": "GPT-Ada is aimed at chip design, robotics and software engineering.",
+      "body": [
+        "OpenAI has started selling paid access to GPT-Ada to a limited set of companies. The new model is meant for difficult, specialised tasks: designing computer chips, working on robotics and handling complex software engineering problems.",
+        "Until now GPT-Ada was not available to outside customers. The move opens a small commercial channel for a frontier model, the label OpenAI uses for its most capable systems. These models are often expensive to run, so OpenAI is selling access selectively rather than through a normal consumer app.",
+        "There is no information yet on price, which companies have access, or how much the model can actually do. The source report could not be retrieved, so only the summary details are available."
+      ],
+      "why": "A model aimed at chip design and robotics signals that OpenAI sees paying customers in physical, engineering-heavy work. If GPT-Ada can help with robot code or silicon layouts, demand for task-specific robot training data may shift toward the kinds of work such buyers are trying to automate.",
+      "hard": "The source does not say whether GPT-Ada has been used successfully on real chip designs or robot tasks, or whether the enterprise offering is more than a limited test.",
+      "terms": [
+        {
+          "term": "Frontier model",
+          "meaning": "The most capable, newest class of AI model a lab offers; often expensive to run and released in limited form."
+        },
+        {
+          "term": "Enterprise access",
+          "meaning": "Paid access sold to companies, usually with usage limits, support, or separate terms from consumer products."
+        },
+        {
+          "term": "Chip design",
+          "meaning": "The work of laying out the circuits of a computer chip; AI can help place and route parts or check for errors."
+        },
+        {
+          "term": "Model",
+          "meaning": "A trained AI system that turns input, like text or images, into useful output; here it handles technical tasks."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI models",
+          "Semiconductors",
+          "Robotics"
+        ],
+        "task": [
+          "Chip design",
+          "Robot software engineering"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/openai-puts-its-frontier-models-on-sale-to-enterprises"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Software trained on 86,000 simulated robot bodies controls unfamiliar real robots",
+      "what": "Researchers trained a single control program on 1.4 million demonstrations collected from 86,000 simulated robot bodies, each with different sensors, joints and motors. The program then directed two real robot arms, and a stationary robot arm, it had never seen before, without extra training.",
+      "why": "This could make it much cheaper to reuse one brain across many different machines, instead of building and testing a new control program for every robot model.",
+      "who": "University of Southern California and University of California, Berkeley",
+      "url": "https://arxiv.org/abs/2612.31577",
+      "source": "arXiv cs.RO",
+      "title": "Scaling Embodiments for Robot Manipulation"
+    },
+    {
+      "headline": "Ultrasound beam spins a submerged gear to drive wheels and pump liquid",
+      "what": "Researchers used a focused beam of ultrasound to rotate a small submerged gear at around 1,000 revolutions per minute, with no wires or magnets attached. The rotating gear then drove a pump at 106 millilitres per minute and steered small wheeled robots on land and underwater.",
+      "why": "It could allow machines to receive mechanical power through sealed walls, which would help build robots that work in hazardous, sterile or implanted settings where cables and tubes are impractical.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.31633",
+      "source": "arXiv cs.RO",
+      "title": "Ultrasound-driven Mechanical Transmission for Machines and Robots"
+    },
+    {
+      "headline": "Skin-mounted proximity sensors help robot arms avoid hidden collisions",
+      "what": "Researchers added small distance sensors across a robot arm, trained the control program to use them, and tested the arm in cluttered scenes where cameras could not see nearby obstacles. In those hidden-obstacle tasks, collision-free success rose from 42.7 percent to 87.5 percent, and dangerous contacts fell from 30.9 percent to 1.7 percent.",
+      "why": "This could let robots work more safely in crowded spaces, machine shops and homes, where the camera view is often blocked by the robot's own body or by clutter.",
+      "who": "University of Colorado Boulder and others",
+      "url": "https://arxiv.org/abs/2612.32543",
+      "source": "arXiv cs.RO",
+      "title": "Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation"
+    },
+    {
+      "headline": "Control method lets drones fly faster while carrying objects on cables",
+      "what": "Researchers built a controller that predicts the moment a carrying cable goes slack and snaps tight, and plans the drone's movements to handle that jerk in advance. In real-world tests, it reduced the drone's resulting wobble by nearly 40 percent and completed all trials at a payload speed of 5.74 metres per second, where a previous controller completed none.",
+      "why": "It could make drone delivery faster and steadier when packages are suspended below the aircraft, especially for urgent transport of delicate loads.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.32671",
+      "source": "arXiv cs.RO",
+      "title": "TI-MPC: Tension-Implicit Model Predictive Control for Agile Aerial Transportation Across Slack-Taut Transitions"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Indian AI companies raise $1.78 billion in 2026, up 74%",
+      "what": "Indian AI companies raised about $1.78 billion across 119 equity rounds in 2026. That is a 74% jump from $1.02 billion in the previous year.",
+      "why": "The sharp rise signals that investors are putting significantly more money into India's AI ecosystem.",
+      "who": "Indian AI startups",
+      "url": "https://analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026",
+      "source": "Analytics India Magazine",
+      "title": "India's Biggest AI Fundraises of 2026"
+    },
+    {
+      "headline": "Indian Army builds own 10-billion-parameter language model PRATHAM",
+      "what": "The Indian Army built PRATHAM, a large language model with 10 billion parameters, trained on over two trillion tokens of military data using 40 NVIDIA H200 GPUs. It runs entirely inside the Army's air-gapped infrastructure, meaning its systems are cut off from the internet.",
+      "why": "A large military-owned model shows the government developing sensitive AI tools domestically rather than relying on outside providers.",
+      "who": "Indian Army",
+      "url": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
+      "source": "Analytics India Magazine",
+      "title": "Meet PRATHAM, the Indian Army’s Homegrown 10-Billion-Parameter LLM"
+    },
+    {
+      "headline": "Nonprofit asks CCI to block Meta's Muse on WhatsApp",
+      "what": "Together We Fight Society asked the Competition Commission of India to stop Meta from offering its AI assistant Muse on WhatsApp unless rival AI assistants are allowed back. The complaint says Meta cut off third-party AI agents from WhatsApp's Business API days before launching Muse in India, where WhatsApp has over 500 million users.",
+      "why": "The case could shape whether one company can control how AI assistants reach India's largest messaging audience.",
+      "who": "Together We Fight Society and Meta",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+    },
+    {
+      "headline": "Hubballi startup Physics Motors builds hardware for India's robotics push",
+      "what": "Physics Motors is developing precision actuators and motion systems, the parts that let robots move precisely. The deep-tech startup is focused on the hardware layer for embodied AI, where software controls physical machines.",
+      "why": "Local production of core robot parts could reduce India's dependence on imported components as its robotics industry grows.",
+      "who": "Physics Motors",
+      "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
+      "source": "YourStory",
+      "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "The most active robotics investors in Europe in 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ09OQXN3TGJiR29scWJyNnVCQXo2OVdCOGdJNHphUFQtVnk4NzVXdnk0aFlKNWpZRlhSbVFoVTdxMGJub3d1a0VseWIwQW96UF9aTUp2d2dDTGFVa3QwWGN3amdDT0VBWEFtWHVsNTVEQThJQTJnMjBPOUx0WjRDX21ycWZMZw?oc=5",
+      "source": "Sifted"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI’s Next New Thing Could Be an Old Idea",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Robots in society, business and culture: December 2026",
+      "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+      "source": "Robohub"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 4,
+        "sector": "ai",
+        "company": "Pigment",
+        "what": "Paris AI business planning software",
+        "round": "Acquisition",
+        "amount_usd_m": 3000,
+        "amount_text": "$3B",
+        "lead": "SAP",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVJWTNZcDk5WlR1ZXZEZ2F3bVBTd3duaEg3WXU2dnVtR3VualozVk9SS1lUSTBNdjJkUjJqNmM4c1plZHF5cmtfVnEtZG1BUFJyRWJrY0Z4dHU0MlJWUWwtMWdhazRkRVlVa0lYRnZrSFU2OHNHbjRWUHFNcDFaWjlDNkJLN1k?oc=5",
+        "source": "IT Europa"
+      },
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "Mujin",
+        "what": "Physical AI and industrial automation robotics",
+        "round": "Series D Extension",
+        "amount_usd_m": 168,
+        "amount_text": "$168M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmV5ajNTOHpTR1NiQU83TDhVMjNZSTlnZUFJVUlkMHpFNFJNODlKT2h6MEtkUHZLN2c3ZEQ2eDI4V3cyNm1JXzg4S3BzYU9ubWgtX2YzMmRiR0FxZEs5dV9jUm0zQkFxQnJpUlYtUXBFSW51X09jYjZfNTBpRlVXbUdsaU5SM1V1ZEt1NFZKNFN4MW5mNkhrZTRkZzM?oc=5",
+        "source": "Yahoo Finance"
+      },
+      {
+        "i": 7,
+        "sector": "ai",
+        "company": "Apkudo",
+        "what": "AI-powered device passport platform",
+        "round": "Funding",
+        "amount_usd_m": 105,
+        "amount_text": "$105M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UN1hjNmRMYVE2Y2RuNzFucUdYUExFVzJvdWlLazVRYWpLbEZHU0RTR011ZVlETlA0QUV1QXcxYVZSbUdfeFQ5eWIxVDFhVXlJa3JIaGVkWk5pbjFHRV82eG5zTG1ER0txUFQtX3ZOdWRwNGhBZkZJVFYzTdIBe0FVX3lxTE5UN1hjNmRMYVE2Y2RuNzFucUdYUExFVzJvdWlLazVRYWpLbEZHU0RTR011ZVlETlA0QUV1QXcxYVZSbUdfeFQ5eWIxVDFhVXlJa3JIaGVkWk5pbjFHRV82eG5zTG1ER0txUFQtX3ZOdWRwNGhBZkZJVFYzTQ?oc=5",
+        "source": "Ventureburn"
+      },
+      {
+        "i": 30,
+        "sector": "ai",
+        "company": "Pickle",
+        "what": "Korean AI-driven consumer app",
+        "round": "Funding",
+        "amount_usd_m": 73,
+        "amount_text": "$73M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwSV9jWUZxTGVDOXJvVmlNQnJ1X3N6d0Yza2V1eVl2U0RlbXppVUltZ0hkSXNxVG1yZ01Va2dYcjRORGpHcTJBSUVsNS1JWE5EVGtzNi1Za183NVd4bG9Ja05FbTdKYU5RUWRYOHh6THZZY0ZheUZLU0dn0gGOAUFVX3lxTE9LNi1CdVZJOEtkWlpVS2JNaVc5ZDMxNEU0YmpBUnE5b0wtQlF1NDVwQ3pERWc2dGF4MDJCVndtNzE5V3FBR3lrZE4wazlGYlVlOFhwNGZDRFpOVHZOQklxQ0Vxa29OaVQwVDhMMHBKcF9BSWlnZVhaTFBSdXlLazBqTEhyaE9CQ3RYbWxxNFE?oc=5",
+        "source": "Chosunbiz"
+      },
+      {
+        "i": 13,
+        "sector": "ai",
+        "company": "Traya",
+        "what": "Hair health startup",
+        "round": "Series C",
+        "amount_usd_m": 54,
+        "amount_text": "₹500 Cr ($54M)",
+        "lead": "Verlinvest",
+        "india": true,
+        "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+        "source": "Entrackr"
+      },
+      {
+        "i": 14,
+        "sector": "ai",
+        "company": "Obin",
+        "what": "AI risk platform for insurers",
+        "round": "Funding",
+        "amount_usd_m": 28,
+        "amount_text": "$28M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://www.alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/",
+        "source": "AlleyWatch"
+      },
+      {
+        "i": 33,
+        "sector": "ai",
+        "company": "Tarun Batchu AI startup",
+        "what": "AI startup founded by teenager",
+        "round": "Funding",
+        "amount_usd_m": 11,
+        "amount_text": "$11M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQRlZuMC14dm1XYjBocU9iZUo1TTJXdE5XajJSR3p6YzVHVUxXbTJyWlV2eXozOEpxMkdXS1NndHVocmszakpqaWp1UzVILWtxR2xuNUZTTlR4ekFwbWhEamVaTUZLMlNyTDlMNmlMVUlUNUJaRVhCSEZ3dFo5S19ObG01Ty1HZzVXaDRpVDVVZU9YRVZlMDV1Sjd4WFctaVBrTHotNllBdTBaZ3AzTURWdl9GdHJQblRBZk42cU1mSVdmRWdVTjFYNFRHUjBVNVpKRzBvbXRaMUFfWTdZaFdQS0ZJZWRfSWoyTjczcVZNNkc5ZVdwcnBPYTRWZmJNVHVJaEZCYUJnR3JraWlNRzJkN2RETjdHeGc5MmNDdjM4akZ3V0hhX1VTVGtDUldQOHNTZVJUM1BDQ1hud9IBvwJBVV95cUxNMHFUYWFFeGl5LUs3ZXprY21oUWlFTUJzWTlSTmxmLUhNMmc0LVhBTXZKZU41UVJvX0Y4VzFDOFZPWXA1Yjh4VUtldUtpRm5YblFHaDBkRVI5YUpEUGxKajBDYms1ZzlOOXkyNnlDcjhMTnVxdjdXc3pXMG0xdEs3Z2NpblEySzdETWZOTzdPb21kUTZOSGVuR1BiRFlVcTNYTld4R01pR2hKbHpsRGV2eDdMTENCRGFmSGplOVFvMHg0SVFqX0dGMEFlZWdHMzRsbGV3dHJVNDVsNFJKRXpHMktlbUpzdHJ0QmlmeWU2bUdnR05vbFZCNE8tMFU2THlLMFhYUlB4eFpNTUxFTHhJczZhUE9JMW5LeW0zT3k2N2V2TFZJeE1zWnJpbUpSV2pwbnptS1NQd2xtcG1mZ2Q0?oc=5",
+        "source": "Education Times"
+      },
+      {
+        "i": 32,
+        "sector": "deeptech",
+        "company": "CytaCoat",
+        "what": "Anti-biofilm medical device coatings",
+        "round": "Funding",
+        "amount_usd_m": 6.73,
+        "amount_text": "€6.23M ($6.7M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU0FoMU12ZGo3MUZvOXYxMnpEWEo3UTlLYXVNXy1yNHJJOGJFUThNSTJkdjdLX25saXl4Yl90VVFSRnhrSmh1cXVETzdIUE9DRkZfd1dGVmtJa0hUd2VpeXAyNHdoUUdJSmVIYVpadGp0TUl3b0ZjajJQd3d3VzBEdUhTVzBFSUdEMnJlMG16MW1ObE1mRktDWjBOQllkdGF4SWgwWVRocHpEb1ZQMUNMV2IteHJ1eVdvclluZ3luOUM5b1lKSHltek1tZGdNSEEyaVRxdDE3VXZIMk4xZ1JwME41RQ?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 22,
+        "sector": "ai",
+        "company": "Farmevo",
+        "what": "Agritech platform, Pakistan",
+        "round": "Seed",
+        "amount_usd_m": 4,
+        "amount_text": "$4M",
+        "lead": "Gutter Capital",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakhoczFMUDhVNFV1VUU4bU1GaWhOM0ZCbDVBVzNRMjNGcWNSY3hrLVRVYi1YalJYMElJLTJmUTlPZDJ2N0MzTHRETlNVVVpoR2JwOW9SVVZ6aDYwMjQwa3Q3Sm9KZnJEdmNWMzRzczBRbmhsQXRST0FkcTNIaVA3czhBZExteVRRckExU1RtRkMxYm9ueTZIRlJrZEV2UFRhcGFtMHdhVFIyaHNLMHhsNmlJY3dlcHczV3J0MXRBdl9SbFpLN24wbw?oc=5",
+        "source": "UrduPoint"
+      },
+      {
+        "i": 31,
+        "sector": "ai",
+        "company": "OASYS NOW",
+        "what": "Privacy-preserving hospital patient data AI",
+        "round": "Funding",
+        "amount_usd_m": 3.24,
+        "amount_text": "€3M ($3.2M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWFYUjFDT0xvcTBtMW9zRGZzUmswal9KMVZ3b2loYTdLVFFsZ0MzS0l3ZDBWSWNKampPYkNPMFFySE1CcEVmSU4tZGtVamhPTzNiMUJSRi1CMEZFM3Q0WkE0Rms3aEVDVjhGSldKTUVlS0xtQ3RMOVpHM2dSMUpiWjJETEFodEt6Vndia2gxWno3eHp4M3RYREprZzRuYXF6RWRPSGRQdWpSR21QUUV1OEwzNGlmXzRIZDVVc2ZnQ0RCSGc2Z0E5T05zb1dOODMzc2VRQ2M5NFk?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 34,
+        "sector": "ai",
+        "company": "Petrichor",
+        "what": "AI startup, Western Balkans",
+        "round": "Pre-Seed",
+        "amount_usd_m": 2.81,
+        "amount_text": "€2.6M ($2.8M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "humanizetech.ai",
+        "what": "AI startup",
+        "round": "Funding",
+        "amount_usd_m": 2.8,
+        "amount_text": "₹25 Cr ($2.8M)",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUkhSNW9TeGxOZFo0UEJhYmxHZW1JVEtTTTBXeFhpOEFabHFkSkZUR2ZuaGJrOXpqSmpzY0lvNmQyamZERnNMTmxqb1Z3VzFvSUlfMEh5ZFg5X1JOWWdnTXJjTzFpeUh6UlU2ZkZ5SVBYTWpMUnFnUE9qOGdpNjZ1ZGZONlRfbE93d09ZMDlSRTEwSlVvTzdVTzhYQU51cmRXWlYwR1cyT0RuZ1VlWnk2MjdaVWhRZmc4MlpwSFRXTDJ1cU5pSGd1LVRJelgydlZhY1RpSnFodVc?oc=5",
+        "source": "Entrepreneur India"
+      },
+      {
+        "i": 29,
+        "sector": "ai",
+        "company": "Aleph Technologies",
+        "what": "Industrial AI platform",
+        "round": "Funding",
+        "amount_usd_m": 2,
+        "amount_text": "$2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmZqcHZfTldKUjR2OWlvdEZNV1loVzc2SHM0SEVHRmNKa3lfR25CcE9uWVlELUpoUWR1Q3ZyblU1RHpfcmNUTGVTTDloZWpkRDFyd2g0Y0RxY0xmYzVTbkIwNWt2WV9mNjdCZ0ZOcUZ4WWI2MktzWU9CeE1jRDE2UA?oc=5",
+        "source": "DealStreetAsia"
+      },
+      {
+        "i": 35,
+        "sector": "ai",
+        "company": "Seattle startup (unnamed)",
+        "what": "AI models for stock and crypto trading",
+        "round": "Funding",
+        "amount_usd_m": 2,
+        "amount_text": "$2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1FXTFlONGJtTVBIZkJCYW1jOHAzRWJPR18zU3diQU9GeE14ZGUwd2RWT09BREpscUlZcTNZVnZYNkRWbXlTZTBhdFBPY1hIVGxGNktKWHRBSlo1ekR0VURwRlVPaHl0UXpYZkFEV2FSdFlpb1JURDZnY29BZ0JWU2NtOXgxTTduanJ5WFlkclpsOGV4Slh4ZFhKUUI5Y1ZUYU1heQ?oc=5",
+        "source": "GeekWire"
+      },
+      {
+        "i": 2,
+        "sector": "robotics",
+        "company": "Quantum Systems",
+        "what": "German drone maker for defense",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUThlbkJBaHo4b1dRSEpjLW13MWhoV1ZTa2RLUVJxd2JrY2ZsWlRvcmVzcVVBbVY3bUF3NkJvd0FVRkZNcVpYWnUyUGxpaUxpX2JhUXNNbmtUd0JXUnUyLTg3YXlLZEp2cVgxLURMZkcxOEpQQnV2UDNwcXNSMEl3UGZBcS04dERiWlloRklXUThjOVZ2VjZJWkN4WWc2WGZ0bjg1aHkxUmpnaTlrRkZkNU9fSVRIbE5MLVE?oc=5",
+        "source": "Seeking Alpha"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "Zhongke Diwuji",
+        "what": "Embodied AI robotics company",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQlNwdFJ4VzlINW5QallqRUdZSkxIQm1nOFVFWUVSZEI2MnhEX2tfMVlNZno1VkJuQnFTWUpZWlVCTjdrcnZzWnJOcmtxLXdlNVlZR0pteG5zUGJfMHNDZjJmSjRJWnpYNk5HLUx0Z2ZVbVZZOGc?oc=5",
+        "source": "BigGo Finance"
+      },
+      {
+        "i": 8,
+        "sector": "robotics",
+        "company": "Pudu Robotics",
+        "what": "Service and commercial robotics maker",
+        "round": "Stake Sale",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Meituan",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWhDQWNobE0zTGV0RWg1djRGbmFWUzZJeTdUaVFsZTFLNVk2eURjeXNyZENwRkxDN3BZT3FiSTFmSkxMbHJIdmd5a2VKMlloOU55djdWekJzczFRWHR4YXZDVlg0RHdoNDM4RDk0UlZqckpKRElXSFBjZGhlSHpGRGhCc2tuY19CSW1yREV5Q3lHVF9jMXAzeG5nMS04ZnRqNmR2YzAwNUVWOXBzdFVVWXhYdkU3WFhCQWRJZA?oc=5",
+        "source": "AD HOC NEWS"
+      },
+      {
+        "i": 16,
+        "sector": "robotics",
+        "company": "Dreame",
+        "what": "Robot vacuum maker",
+        "round": "Funding Talks",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "JD.com",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRzhlaFNkOGJPOC11X19kZGNsUkdDbmV1NDRJOF84OThrLWdrVlE4TEdhMUJSWWE2UTdGY3c0OXhsRWRING5Bei0tU3MwRlRScWVTaFBiSDFEQWpLejVJc3lKUkpfeHgzRGV1Z2xGT2dsN3JVdWdQNm1lYUFmV3A1b0k4NFNrV3hOY2NtUjY2V3hZT0lGRDlhUWE2V0lVWml6ZXVvWE1ReXlTVFBWX1ZDamVn?oc=5",
+        "source": "TechNode"
+      },
+      {
+        "i": 17,
+        "sector": "ai",
+        "company": "Hazen.ai",
+        "what": "Edge AI traffic camera maker",
+        "round": "Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "IMPACT46",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONFd0VG1BMGROOU11bFFtMzJyTFQ3VWVrQnhZOU5Id0I4SmgzeTlmQUlBRFhVQkVERlhJMFpxdWQ2b3VFVWxKOTNqNnd1aVd2ZGNrbzl5bUEzaUhpcnZ0WUU0TlBYTHBEU0ZDWkhJb25zNTRCMjYyRWdKenJXaWpjVjlDUU9YUW1nUkd0LXBhRU95U2dzNVJGcXU2ZTd1ZjMxYXNOY05wRHRQNkZvSVNzakliaTFaWFFKeUVwQ05ic2hpZEU?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 20,
+        "sector": "ai",
+        "company": "Tianyiai",
+        "what": "China Telecom AI unit",
+        "round": "Series B",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaVhiR29WYUhjUU1ZeU5UYWliTXdhQ25LWTVLbnA0M1k0MzBiTm1YSlNpVjdFcDhyanZFMjJnS0ZIeUFTLVd6MFZhbG5ncDFfTk9DSzQxNmVra1h6Z3Y5X1FoUWNaTDhKYV83a09salBwNjlPUWxybU9xWVY2ZlFzbno2d2JzNTIzTVBiTi15Zkd6S0xLUmc?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 36,
+        "sector": "ai",
+        "company": "AMSYS",
+        "what": "Data center developer for AI capacity",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3RzTUVFUEhxVjRsQWFMeHJUNUJ5cXo5eGpSVENXT0dZZWNxYUo1bjc1ajcwei1qQnFUcGlrQUJ5amdKVlRZMnp6WEdKanhHZWxSQWFlSHliVEdkbW9rRVJndG0tM2NrekJXSlhEVDk1U0lpdGNGQUZ5WXZUSHpKa0lpWE1ycDUzQU9zSHBnZEE4bm0tci0ycWlrWXJqd0hyZXRsQnJPSHhhMkFJcW1GUzcwVl9ZY0FnTFA3YjJYb0R6NEVlRmwwUXJCb3ZINjV0UXlYT2VUeVRhZmtCd2w2bDdsNA?oc=5",
+        "source": "EIN News"
+      }
+    ],
+    "totalUsdM": 3463
+  },
+  "playground": [
+    {
+      "headline": "A 441-pixel mechanical display driven by nine solenoids",
+      "body": "GRIFFOTRON built a 441-pixel mechanical display that uses just nine solenoids and one stepper motor. A carriage travels along the pixel array, flipping 3D-printed pixels at just the right moment. An ESP32-S3 hosts a web interface for drawing, text, patterns, and a clock mode.",
+      "why": "It shows that clever mechanical design can replace hundreds of actuators with a single moving carriage.",
+      "maker": "GRIFFOTRON",
+      "url": "https://www.hackster.io/news/flipping-pixels-with-fewer-parts-12ebc1049c83",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "A rideable train truck, 3D printed in PETG",
+      "body": "J.T. Engineering 3D printed a railway truck, the part with rail wheels and suspension, in PETG. It is sturdy enough to carry a person or a ballast wagon. Early wheel wear was fixed with sheet metal backing, and a Prusa printer improved durability over an Ender 3.",
+      "why": "It hints that 3D printing could make ride-on model railways far cheaper to enter.",
+      "maker": "J.T. Engineering",
+      "url": "https://hackaday.com/2026/12/22/3d-printing-a-proper-train/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Pixar's hopping lamp becomes a real robot",
+      "body": "Matthew Trahan recreated Pixar's Luxo Jr. lamp as a physical robot using motors and 3D-printed parts. The expressive hopping motion took a lot of trial and error to translate from animation to hardware.",
+      "why": "It shows how expressive character animation can now be brought into physical machines.",
+      "maker": "Matthew Trahan",
+      "url": "https://www.hackster.io/news/pixar-s-lamp-makes-the-leap-into-reality-5f3cc1ca3f0f",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "South Park-style animatronics on a shoestring budget",
+      "body": "Ben Eagen built animatronic characters in the flat, cut-out style of South Park's Canadian characters. The approach keeps costs low by using the same visual shortcuts as the show's famously cheap animation.",
+      "why": "It suggests that expressive animatronics no longer require a big budget or complex fabrication.",
+      "maker": "Ben Eagen",
+      "url": "https://www.hackster.io/news/south-park-style-animatronics-on-a-tiny-budget-500fb108349d",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 2,
+        "label": "OpenAI sells GPT-Ada for chip design, robotics"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 9,
+        "label": "Mathematicians demand OpenAI prove its claimed results"
+      },
+      "headline": "A held-back benchmark of Indian factory tasks, recorded on egocentric video, that robotics models must pass before buyers trust their claims",
+      "body": "OpenAI now sells GPT-Ada, a specialist model for chip design and robotics work, and mathematicians are asking OpenAI to back up its claims with evidence. Robot buyers will soon ask the same question: does the model actually handle a real task on a real shop floor? A data company could record a private test set of first-person video, filmed from a camera on the worker's head or chest, showing Indian electronics-assembly and machine-shop tasks. It would keep the clips sealed, like an exam paper, and score vendors' models on step planning and on writing robot code for those tasks, then publish the results.",
+      "who_pays": "Factory operators and robot integrators judging AI models before buying, plus model makers who want an outside score to show customers.",
+      "data_needed": "Several hundred egocentric stereo clips (two cameras side by side, giving depth) of electronics and machining tasks, with step-by-step labels and expert-written correct robot action sequences, never released publicly.",
+      "why_fail": "Model makers may refuse to submit to an outside test they cannot control, and buyers may trust the makers' own demos instead."
+    },
+    "contrarian": {
+      "story_n": 2,
+      "consensus": "OpenAI moving into robotics with GPT-Ada means big general-purpose AI labs will soon drive robot intelligence and shape what robot training data buyers want.",
+      "against": [
+        "GPT-Ada is a language model that writes code and designs. Robot manipulation, meaning grasping and handling objects, depends on learning from movement and touch, which text-trained models do not get.",
+        "Chip design and software engineering are probably where the paying customers are. Robotics may be in the name mostly for marketing, so robot data demand may barely change.",
+        "Specialist robot-model companies already train on teleoperation data, which is a human remotely steering the robot, and on video. They are likelier to set data standards than a lab selling an engineering assistant."
+      ],
+      "bets_otherwise": "Robot foundation model companies such as Physical Intelligence and Google DeepMind's robotics team, which train on robot action data rather than relying mainly on language models.",
+      "settle_it": "Published results showing GPT-Ada measurably raising success rates on physical robot tasks, not just code quality, within a year."
+    }
+  },
+  "cost": {
+    "usd": 0.0565,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 4,
+        "inTokens": 30239,
+        "outTokens": 7882,
+        "cost": 0.007,
+        "models": {
+          "anthropic/claude-haiku-5.5": 4
+        }
+      },
+      "write": {
+        "calls": 2,
+        "inTokens": 1707,
+        "outTokens": 955,
+        "cost": 0.0049,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 2
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 2600,
+        "outTokens": 488,
+        "cost": 0.0041,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5646,
+        "outTokens": 603,
+        "cost": 0.0069,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 4089,
+        "outTokens": 2076,
+        "cost": 0.0014,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1800,
+        "outTokens": 499,
+        "cost": 0.0044,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 2654,
+        "outTokens": 863,
+        "cost": 0.0279,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 239,
+    "unique": 186,
+    "feeds": 29,
+    "failedFeeds": [
+      "The Robot Report",
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2026-12-23T00:16:25.525Z"
+}
