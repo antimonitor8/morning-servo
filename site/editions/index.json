@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-24",
+    "weekday": "Thursday",
+    "number": 57,
+    "lead": "IEEE Spectrum names its top five robotics stories of 2026",
+    "stories": 5,
+    "readMinutes": 10,
+    "costUsd": 0.0802
+  },
+  {
     "date": "2026-12-23",
     "weekday": "Wednesday",
     "number": 56,
