@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-25",
+    "weekday": "Friday",
+    "number": 58,
+    "lead": "Wheeled humanoid robots gain ground over legged designs for factory work",
+    "stories": 4,
+    "readMinutes": 10,
+    "costUsd": 0.0706
+  },
+  {
     "date": "2026-12-24",
     "weekday": "Thursday",
     "number": 57,
