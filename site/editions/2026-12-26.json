@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-26",
+  "weekday": "Saturday",
+  "sunday": false,
+  "number": 59,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [
+    {
+      "headline": "A single AI can now control robot arms it has never seen before",
+      "what": "Researchers trained one AI system, called ETA0, to control both simulated and real robot arms. After training mostly in simulation, it completed 29 of 30 tasks on a real arm and could coordinate two arms on a robot it had never encountered during training. It also copied a handwritten digit after seeing it once, then wrote a short word on a whiteboard.",
+      "why": "This points toward a general robot controller that can switch between different bodies and pick up new skills from a single demonstration, reducing the cost of teaching robots.",
+      "who": "OpenETA Team",
+      "url": "https://arxiv.org/abs/2612.40976",
+      "source": "arXiv cs.RO",
+      "title": "$\\eta_0$: On the Emergence of Robot Use Capabilities in Agentic Models"
+    },
+    {
+      "headline": "Frontier AI models still struggle to control two realistic robot hands",
+      "what": "Researchers tested seven leading AI models on 33 tasks using a robot with two five-fingered hands, running 4,305 trials. The best model succeeded in 45.2% of trials; the weakest in 4.8%. Success was fragile: the best model solved 22 tasks at least once but only 5 tasks in all ten attempts, and over 40% of trials failed to complete even the first step.",
+      "why": "It shows that even the most advanced AI is not yet reliable enough for real-world two-handed manipulation, which matters for assembly, care work and other dexterous jobs.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.40532",
+      "source": "arXiv cs.RO",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?"
+    },
+    {
+      "headline": "Human feedback lets a robot complete a seven-stage assembly task",
+      "what": "Researchers built a system where a person watches a robot attempt a task and describes what went wrong in plain language. The AI then adjusts the robot's movements without retraining from scratch. On a task requiring a robot to grasp, insert and screw in a table leg, seven rounds of feedback and 40 real runs took it from grasping only to the full 52-second sequence.",
+      "why": "It offers a much faster way to fix real-world robot failures by letting people correct mistakes in words, rather than rewriting control software.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.41132",
+      "source": "arXiv cs.RO",
+      "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Big Tech pledges $81 billion for India AI infrastructure",
+      "what": "Amazon, Microsoft and Alphabet have together pledged about $81 billion in India investments for 2026-2030, much of it for AI and cloud data centres. Amazon has earmarked over $21 billion for AI and cloud infrastructure, Microsoft $17.5 billion, and Google $15 billion for a Visakhapatnam AI hub.",
+      "why": "More data centre capacity in India could make it easier for AI startups to get the computing power they need to train and run models, though experts say prices may not fall quickly because demand and long-term contracts will shape costs.",
+      "who": "Amazon, Microsoft, Alphabet",
+      "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+      "source": "Inc42",
+      "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "Japan plans ¥1.98T for AI, chips and robots",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwT2lYUndPMlk0Z216eFFyWnF0dm00QXRCTlo3VjRZNVpueE9iM1lDc2dLNnd0QS1oemRkbEZOMGlxMGFkOGdTU2h4aHdjLWdkWWJNaDRoWk1hZUVtX3BpRXpyWkFnUlh1MEQtMm13?oc=5",
+      "source": "عرب هاردوير"
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI Security Incident Raises Questions Over Control of Autonomous AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZXg1cENKZGJickFjbFRmbFRjWHhseUtLalZqLXBVMzJKZUNWVUtNQmxHZFUzZjlWc3hjb29XWXg3OEpYdUxlZ0ZfcWdTNGM1bXJTakxtNDZTVzNKZ0RObEVRX3JQeDBMNXR3?oc=5",
+      "source": "The 420.in"
+    },
+    {
+      "kicker": "AI",
+      "headline": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Ardent Hovers an eVTOL Built in 82 Days, but Its FAA Rule Isn't Out",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBra1MzTk9vWWJwdnlWRHFFckFBdEhLZWlUTVhFeFViakxkWWNOWW9lUUotTzRxdDBKaUUtRWNTWjRlaG56UFFMZmZqMFRxNHVHQm5kWmJnSUFRRTVRY3Bsc1pvNUxBOHQyTWVNbkZpdXYzaV85b0dzcWRTaw?oc=5",
+      "source": "DroneXL"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "Sakana AI",
+        "what": "Japanese AI research lab for physical AI",
+        "round": "Funding",
+        "amount_usd_m": 136,
+        "amount_text": "Up to $136M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDJQSWZUSmJKWkw4NDhVY0NrRC1nM2dUTjNKSzlGRkE5ZnpLb1dSam14NnBPZ2R2RkQ1SHlGM2FnUDYwbExrUmFFV3EyZHdBMVhDN2psN2xsRHF6ekltVjVmeGFjbHBmZkN2N1JibEJnY0ZBMGp4ZVdHM3k0YVc0V0o0UEhMTjduNXMxSVk1UjRXMnQ4ZVprRjFBVGs?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "CX2",
+        "what": "Radio-hunting drone defense startup",
+        "round": "Contract",
+        "amount_usd_m": 100,
+        "amount_text": "$100M",
+        "lead": "US Army",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQmhFbDdZME1JMDhxTFBpbG5tYmNZMHo2ZVQzNjUtaHA4TXppVVF3MHoyajU4cEY5Tk1UTUNjeThnQVhscGFORzc3ZHozNm90WUVxY20zQVB4eTBPOHViY0dQcU9qdC1nT19ZMnZpNllNLV9PX2JmMDhNQzNNY1Ywdi1LOW5JQnpyd1dZcnlCVkxfOFpqT2RibG1ZWGhIVmVxRm94dGdPX0w?oc=5",
+        "source": "The Defense Post"
+      },
+      {
+        "i": 5,
+        "sector": "ai",
+        "company": "Plaud",
+        "what": "AI recorder maker",
+        "round": "Series A",
+        "amount_usd_m": 73,
+        "amount_text": "$73M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 19,
+        "sector": "robotics",
+        "company": "Urban Harvest",
+        "what": "Urban farming technology company",
+        "round": "Funding",
+        "amount_usd_m": 23.9,
+        "amount_text": "₹210 Cr ($23.9M)",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG8wS294WjlkaEg1Zng5VDR5LURRUldseGN2X2JmU1lBMWJOTVFMMnEwRUw0UlNGX0tVYno2T3p6aTJnQUJZenRLMHVieDRhVHVabXNSMWhhaHlwbkxKbkRtdUgyTGdRNXpNbjJNZmVrLXo0bmxjdS1pRk15bl9JQ2tlRWRPZExSbnVGS0RINlA5SGVFYXBTOWpvOEl2MVg0a1ZQYzBaYVdOeE9qalJaeHZ1NllKWEJDWmVCZFZBc3AzMi1JNlhoUw?oc=5",
+        "source": "BW Disrupt"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "AliciaBots",
+        "what": "Ship-cleaning robotics company",
+        "round": "Funding",
+        "amount_usd_m": 10,
+        "amount_text": "$10M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa21vZVIyTWotTi1oZThFQUFOdVhOR19DR3NFRjJOcnNqeDlib1lwWThoYzJ6eWRyaG4yVlN1R2g2QnN1RTl2MHNpRVg1MGhObGZMajh1YW03dGF5VlVtai1obGd6SS1TMWlqV2l4NGV4c3BSZXZvMnJpY3NLOU41YnlxNXgtRWVNdHhVblBIeFJMbUhMU2Rxc3FsYw?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 8,
+        "sector": "robotics",
+        "company": "Clearpath Robotics",
+        "what": "Autonomous robotics company",
+        "round": "Series C",
+        "amount_usd_m": 5,
+        "amount_text": "$5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JsSFFRS0FUSTJ5VndCX3h1Y3ZQNndNREV2c19DcWZXRkQ5THpvMXczMTJ3NTktSXRWUWdjeTM3QUZ0cndJZDBRVEpuNGNwMUdOLUlVa2Rna1pFdU1USHlSR3o0Y2Y4a2pvRmRZX0tWUWs2TWpnMVg2ODFjRzVGUjFselk?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "Moke Robotics",
+        "what": "Embodied AI robotics company",
+        "round": "Angel-Plus",
+        "amount_usd_m": null,
+        "amount_text": "Hundreds of millions of yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbGlUZjZabHJaUF9jakhhbXMxUW1SdGFxWFZUQ0xQMWpJRXF6MjlQN0kzSms1aFNQYkNZRko2RmhTWmlJN24xY2RsQ3VScFRhQ0xPdEZVc3NqN3JaYUFWaw?oc=5",
+        "source": "AI Funding Tracker"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Akerf Robotics",
+        "what": "Wall-climbing robot developer",
+        "round": "Seed",
+        "amount_usd_m": null,
+        "amount_text": "Tens of millions of yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WcV8zNjhkM2wtSVhFRUZmWXRmRGJ6Q2Z2dHVkbDVSMjlOdkVseGplVkdZby1icmstcUdhVUd2eTJGOTZjdFpqWHBSMUJiRzA3MEJ6bVVveGktYzVWRDJ0TmZn?oc=5",
+        "source": "AI Funding Tracker"
+      },
+      {
+        "i": 14,
+        "sector": "ai",
+        "company": "RainGuard AI",
+        "what": "AI security against autonomous threats",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Transmit Security",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlV0cXpYUEhPU2NrOHhTSnllRUlmNmE0aDhnQnMyVDNzcm5ueDN6NXFsZERUUFBIMm9XYjRGVlVfdTRvTW5GV0tGOC1pWm5wUmQ0OVpkSnpWR0h5Rk1UN19fMnN0OEs4UFQzTE8yRmFibjA2SV9NQXpHbllNZmt6Y3h0eUFfREVBTW45T25JeTF6VW03Z2tYSW5yOTdhMk0?oc=5",
+        "source": "varindia"
+      },
+      {
+        "i": 16,
+        "sector": "ai",
+        "company": "PettiChat",
+        "what": "AI pet companion startup",
+        "round": "Angel",
+        "amount_usd_m": null,
+        "amount_text": "Multi-million yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IeWVUMUxoUTlQZDF2WS1Ubktna05HZzd1QVBxb2VYdDVQLXlNa09wR1JVYXJSWE1fT0F3MHVkNWRLMnE0WlVKanl5Wl9ZQ2lPXzBr?oc=5",
+        "source": "36Kr"
+      }
+    ],
+    "totalUsdM": 348
+  },
+  "playground": [
+    {
+      "headline": "Ukrainian military raises Christmas star via rescue drone",
+      "body": "Ukraine's Unmanned Systems Forces used a rescue drone to hoist a Christmas star above Kyiv. The star was raised on a cable, replacing the usual crane or cherry picker. It became a small, hopeful holiday symbol delivered by a machine usually associated with saving lives.",
+      "why": "Drones are becoming everyday tools even for civic and symbolic tasks, not just combat or logistics.",
+      "maker": "Ukraine's Unmanned Systems Forces",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0VWejNNTTZ2Sjl0STdsLXp2SXpjRHBHd1V3ZW52VS1kMnJDUndodFprX1ZoOTdSbDd6REZ5VUxtSVpWR01sV3VMUHNfZ3ZTeFl6NWs3QXlrV1NHRFVZeHp5WjJnOF9vMFp2MUhaMk92ZEEtNXg0cEdIdjBzRFB1d09sSlAzRDNFd1hIREFkdXFTMTVSSEd2WTE5SVRHYTZSR19sU2x5OWJSOEZL0gGyAUFVX3lxTE1wMERVdnotUS1jbTJkRGZVS1FxWG1ZbnZzT0M1S1IyMlVTYktVN2NGRnJ1QzZMdkI1SWI2NHIyaVVpUDY0U0NsVzBpanFDSmRwRVd6cW9meWZwWDh3bG9nUUhuWlNTSVhxLV83b3dhR1NfUXpDa1Q3WWVKVEhEV2RsRFg4T0Z5OUFKeWhvbElLLVpQN2pzemY0Q2M1b3hoMVdmUnRhMjFvWEpQU0doRXlRMUE?oc=5",
+      "source": "Hromadske"
+    },
+    {
+      "headline": "A Christmas e-ink bauble that barely made it under the tree",
+      "body": "Carl Bugeja built a Christmas bauble with a round six-color e-ink display that cycles through photos every 30 minutes. A custom board with an ESP32-C6-Mini sips just 97 microamps in sleep. The enclosure shattered two displays before a last-minute 3D-printed spacer made it work with hours to spare.",
+      "why": "Low-power e-ink and tiny microcontrollers are now cheap enough for one-off sentimental hardware gifts.",
+      "maker": "Carl Bugeja",
+      "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Claude dreams up a pelican brass band Christmas",
+      "body": "Simon Willison asked Claude Opus 5.6 to generate an animated scene of a pelican brass band playing Christmas carols to lollipopping harbor seals. A diva pelican hides in a gift box at the back. The result is a short, whimsical AI-made holiday clip.",
+      "why": "Text-to-video models can now turn a single playful prompt into a coherent, character-filled animated scene.",
+      "maker": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison"
+    },
+    {
+      "headline": "Robot labs celebrate with gift-bearing wheel loaders and spelling arms",
+      "body": "For their holiday video, Fraunhofer IOSB had a robot dog Spot look disappointed at a tiny present. A humanoid robot offered comfort, then an autonomous wheel loader delivered a huge pile of gifts. Other labs contributed clips of robots spelling 'Merry Christmas' or skating on an ice rink.",
+      "why": "Labs are using everyday manipulation and navigation skills for playful storytelling, not just demos.",
+      "maker": "Fraunhofer IOSB and other robotics labs",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "source": "IEEE Spectrum Robotics"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0187,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 3,
+        "inTokens": 22005,
+        "outTokens": 5390,
+        "cost": 0.0049,
+        "models": {
+          "anthropic/claude-haiku-5.5": 3
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1625,
+        "outTokens": 171,
+        "cost": 0.0028,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 3887,
+        "outTokens": 480,
+        "cost": 0.0051,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 2206,
+        "outTokens": 973,
+        "cost": 0.0007,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2036,
+        "outTokens": 640,
+        "cost": 0.0052,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 136,
+    "unique": 127,
+    "feeds": 29,
+    "failedFeeds": [
+      "The Robot Report",
+      "Import AI",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2026-12-26T00:16:06.907Z"
+}
