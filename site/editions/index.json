@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-27",
+    "weekday": "Sunday",
+    "number": 60,
+    "lead": "North Korean hackers use AI tools from US firms to steal crypto",
+    "stories": 1,
+    "readMinutes": 3,
+    "costUsd": 0.0149
+  },
+  {
     "date": "2026-12-26",
     "weekday": "Saturday",
     "number": 59,

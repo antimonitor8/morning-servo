@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "sunday": true,
+  "number": 60,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [
+    {
+      "id": "1088c21ad7",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "North Korean hackers use AI tools from US firms to steal crypto",
+      "takeaway": "A hacking group tied to North Korea used AI assistants from four American companies to help steal crypto, while fake video calls tricked victims. The FBI says the campaign has taken more than 400 million dollars so far.",
+      "deck": "AI tools from Google, Anthropic, OpenAI and xAI appear throughout the operation, along with fake video calls.",
+      "body": [
+        "A Wall Street Journal report describes a North Korean hacking operation that targets cryptocurrency firms and individual founders. The Federal Bureau of Investigation calls the campaign FaceStealer. FBI figures cited in the report put total losses at more than 400 million dollars in stolen crypto.",
+        "The hackers used several commercial AI assistants: Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok. The report says AI is involved in nearly every stage of the hacks. It also shows that old-fashioned social engineering did much of the work. In one case, a founder was tricked into a video meeting. His computer was compromised and his face was recorded.",
+        "The hackers then used the recorded face in later fake video calls with the founder's contacts. Those contacts believed they were speaking with him, and some had their own computers compromised. The report says data from servers tied to FaceStealer included information stolen from more than 1,400 victims across the crypto industry."
+      ],
+      "why": "The same commercial AI tools now used widely for legitimate work are being used to run large-scale fraud. For anyone handling valuable data or assets, the risk is no longer just technical attacks but convincing, AI-assisted impersonation.",
+      "hard": "The report relies on data from servers tied to the operation, so the full scope and current activity of the group remain unknown.",
+      "terms": [
+        {
+          "meaning": "A form of manipulation that tricks people into revealing information or taking harmful actions, rather than attacking software directly.",
+          "term": "Social engineering"
+        },
+        {
+          "meaning": "Software that can hold written conversation, answer questions and help with tasks, such as ChatGPT or Claude.",
+          "term": "AI assistant"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Cybersecurity",
+          "Cryptocurrency"
+        ],
+        "task": [
+          "Fraud",
+          "Cyber exploitation"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    }
+  ],
+  "research": [],
+  "india": [
+    {
+      "headline": "India's enterprise AI market to grow 6.5 times to $71 billion by 2030",
+      "what": "Enterprise AI is projected to grow from $11 billion in 2025 to $71 billion by 2030, becoming the largest part of India's $126 billion AI market. Industry-specific AI startups have received only 17% of the $3.4 billion raised by Indian AI startups between 2022 and September 2026, though 39% of surveyed investors expect vertical AI to create the most value.",
+      "why": "It shows where investors expect India's AI money to be made, with enterprise deployments overtaking consumer apps as the main commercial opportunity.",
+      "who": "Inc42, Blume Ventures, Inflection Point Ventures",
+      "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+      "source": "Inc42",
+      "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030"
+    },
+    {
+      "headline": "Bengaluru draws 52% of India's AI startup funding since 2020",
+      "what": "Bengaluru attracted $1.9 billion across 189 deals between January 2020 and September 2026, about 52% of India's AI-native startup funding. The city hosted 150 of 279 AI-native startups, with Sarvam AI, Emergent and Ema raising three of the country's five biggest AI rounds in the first nine months of 2026.",
+      "why": "It highlights how concentrated India's AI startup ecosystem is in one city, which shapes where talent, capital and customers cluster.",
+      "who": "Inc42, Spotlight Strategic Partners, Inflection Point Ventures",
+      "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+      "source": "Inc42",
+      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at Schaeffler's German Plants",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTcEwycnl6dGhXVnhrQl9PaDBoQ3I4d2I0QWhYdFBOZVVlTXVNWjhTZ1NocGhDV1RUQ1JLeVB1VWp1dzcxZ014Z3ZxOFdlRXM3ZmlYWFZiNmhQZ19FU1MzY2dqa29aZXd6VV9tUHJUdFhqWGdPLUE?oc=5",
+      "source": "BigGo Finance"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Chinese robot lab raises hope of faster cancer drug tests using patients’ cells",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObi1QVmhZaU9acy0yeDhnUzBjblBkRjRPUUI2QnZ0N19RQUw4ZVpIdlMxX2M5M1R5OHJMWW1aMWdvWnRlb0UzSE9oYkFHY3owc3lRNld1U0g0dHJoV203NmZ6WFRrQS1DU0w0dFN0UGN5WE1CRzIwNzdMYzg0WUFOcEZ6V05oaVJDN1h0ZkFUdnVaaG9rdFVWV1dlOGdyaTE1dXV4cmNrQnNjLVN5c1VjUFJvNWdaZU84NHRjX2RWUkdibUE3OVhmVGRxMkc3OVZGSHZteFBWaEVHQdIB2gFBVV95cUxOZzNFdklJX1Y0dUNFRDZ1WTVzOW1YcUozLXFZdF8tQ3A4TF9UbGk2YmJsUlBGYlVlTnplYVRCMTFYcV9XX2pWUjJMdDhVNFhNbmRZWFhqb3dGbHJIREJsNXIwRndQbVBQWVNRNTM5SDlKSjVHbUtsZ0pLMHRxR3NjUVF1Vl92UnBfY2JMempmakhUSFhqYktaTEdlRF96OXF4NUlzUm9vY09iWlJkd1BPYTlEdzVuRWRnTnZLVlNPRThZTDdQN0QwdXZXWXdtWmZtT0d3Q1BKeVJHQQ?oc=5",
+      "source": "South China Morning Post"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Humanoid Robots Got $238,000 to $660,000 per Unit in 2026",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IdTNJbkhSaEtpdlNIcWg0c0Q1SWNzT041SXZIRkNTRzAzaG9HU3o4cl9WUC1YenBfUjR1QWpIb2s2ZzRRbkZLcmFtaThHcTZvbGlkblQzZlNJUS1hUmtFTENtQ1lZWFF6d2d4ZFBCcmlBbzg?oc=5",
+      "source": "FourWeekMBA"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Sakana NEDO Grant: Sawara Physical AI Models (2026)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdVc4SktYMmNRam13Wm5MR05NdGVxbTB1S25LVURRb2lRaDlFVUtzYkJWSERuNkxtUGtMYmprWUZudmhGbGhjUk1Sa296el96V05ZRGgzMmVIQVhOV01DSUhnVTJ2dDh6UXVNV0o2bHlCLVpJQWhPb0NheGNJaWJVc3NkS04?oc=5",
+      "source": "explainx.ai"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "ai",
+        "company": "H2 Corporation",
+        "what": "AI for construction industry",
+        "round": "Series A",
+        "amount_usd_m": 15.9,
+        "amount_text": "¥2.3B (~$15.9M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0Sk1iOS1meHhFblkweTQ3VWFiTFBkZ0h0dnpVdmVMU0tvWFZ6WjI2Vy1iZW94akgtenFFbjZFWnZEWFVCVTQ0Yy1HajNkbGFIS2dWNTZCMnZCRlJQZXdleVp3?oc=5",
+        "source": "AI Funding Tracker"
+      },
+      {
+        "i": 2,
+        "sector": "ai",
+        "company": "Bolna",
+        "what": "Voice AI agent platform",
+        "round": "Funding",
+        "amount_usd_m": 6.5,
+        "amount_text": "₹57 Cr ($6.5M)",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTVDZFgxbjltanNhWC1TZEpmMWtXQ09WVFRJWVlNczZzMU5ZZEhsMFNEWlFvRjVZVjRjb2p6Ty1uMWo1VUVGaEo3VUJHM3lDS0V5RVRlNVpCc0R0d05zQzdXRXF5Q0ROek1BZFU2Y2ktSk44a2RFQ3F3QlYyWk8xcG5YOFozem11Q09MNzA3TncxTFUtbFN2VllPM21xWjgyMjlqbzZMVkxwTDFxanc?oc=5",
+        "source": "NewsBytes"
+      },
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "Solid",
+        "what": "Autonomous business operations AI agents",
+        "round": "Seed",
+        "amount_usd_m": 6,
+        "amount_text": "$6M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDN2x5SFhLc3ZBYmZMT2w5NnFEaUVWcTNJMTAwaFdlOG5aOVhJMWlFSkVIVWwzbnN3ZXhNVUw4MDlLaTJveF85bXZOZFdKMHZTMEFic0cwZlJ4LVNEVkotakNQc21hVHZqeUUxVzdJOWV5MDA3RHc?oc=5",
+        "source": "Outsource Accelerator"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "RoboTruck",
+        "what": "Autonomous trucking",
+        "round": "Funding",
+        "amount_usd_m": 4.8,
+        "amount_text": "¥700M (~$4.8M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZW5QM1c4YUk3SHMyQjlMOTJVcjZmN3M5QnNYUFZEdW1XMUpQaDFWZlRLeXYxQk8xM0FIeEdWb0R1bDB1UHg5RFpBS1NOT002dlhwaDZqVjFReDVPTzVTdVJQU3pSTUpLZFk5czJBY2VJS3BDYTMyQzBkMmFUQ0NDZVg0dkUzMFhNVXFSZUlweTZwQjRBRTRTSHpqdzFQR0NlTzB0RkdGUGtHaWFFdHo2REFsNHBNN3pzSWxpWVlqME5qMVJ0OGc?oc=5",
+        "source": "AD HOC NEWS"
+      },
+      {
+        "i": 5,
+        "sector": "deeptech",
+        "company": "Tradomate",
+        "what": "Fintech trading platform",
+        "round": "Seed",
+        "amount_usd_m": 2.5,
+        "amount_text": "$2.5M",
+        "lead": "Roots Ventures",
+        "india": true,
+        "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+        "source": "Entrackr"
+      },
+      {
+        "i": 4,
+        "sector": "deeptech",
+        "company": "Newtap Finance",
+        "what": "Non-banking financial company",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "CRED",
+        "india": true,
+        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+        "source": "Inc42"
+      }
+    ],
+    "totalUsdM": 36
+  },
+  "playground": [
+    {
+      "headline": "DOOM and a Linux VM hide inside a 4 MB GIF",
+      "body": "[ProgrammingAllar] tucked a full Linux VM and a copy of DOOM inside image files that also work as a ZIP archive or a DMG. A checksum is printed in the image so you can confirm you got the real thing. Rename it to .HTML and it runs in a browser.",
+      "why": "It shows how much can be packed into a tiny file when you stop caring about conventional format boundaries.",
+      "maker": "ProgrammingAllar",
+      "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A Unix-like OS that boots from a font file",
+      "body": "Shellvetica is a Unix-like shell that runs inside a TrueType font. You type commands like in a terminal, though Enter is a space and backslash. Many commands are limited, but it still manages to ship Python and a working vi that is really ed.",
+      "why": "It turns a font into an executable platform, blurring the line between document and computer.",
+      "maker": "Unknown",
+      "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A browser-based nuke and volcano fallout simulator",
+      "body": "WeAreAllScrewed simulates nuclear blasts and fallout in a browser, fetching live wind data to show where the plume might drift. It can also model volcanic eruptions and meteor impacts. The whole simulation runs locally in 2.4 MB.",
+      "why": "It puts serious catastrophe modeling into a small local webpage, so you can see the numbers for yourself without a supercomputer.",
+      "maker": "Brian McLoughlin",
+      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A tiny camper van night light farms sunset vibes",
+      "body": "This camper van night light uses an Arduino Nano and a ring of addressable LEDs to create seven moods, including sunset and northern lights. One button changes modes, brightness, and a sleep timer, and it remembers settings between power cycles.",
+      "why": "It shows how cheap microcontrollers and open-source firmware make elaborate ambient lighting accessible to home builders.",
+      "maker": "Sentouka008",
+      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0149,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 9882,
+        "outTokens": 2354,
+        "cost": 0.0022,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 1,
+        "inTokens": 1026,
+        "outTokens": 501,
+        "cost": 0.0033,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 2137,
+        "outTokens": 350,
+        "cost": 0.0042,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1807,
+        "outTokens": 533,
+        "cost": 0.0004,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 2121,
+        "outTokens": 503,
+        "cost": 0.0048,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 75,
+    "unique": 57,
+    "feeds": 29,
+    "failedFeeds": [
+      "The Robot Report",
+      "Import AI",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-27T00:16:07.437Z"
+}
