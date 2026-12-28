@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-28",
+  "weekday": "Monday",
+  "sunday": false,
+  "number": 61,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [],
+  "india": [
+    {
+      "headline": "Indian startups make CCTV footage searchable with natural language",
+      "what": "Companies like Gurugram-based Staqu are adding AI layers to existing CCTV systems so users can search video by asking questions in plain language. Staqu's JARVIS GPT combines large language models, computer vision and audio analysis to retrieve relevant clips without manual review.",
+      "why": "This shifts CCTV from passive recording to a searchable knowledge base, which could make video data far more useful for Indian businesses and public agencies.",
+      "who": "Staqu",
+      "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+      "source": "Inc42",
+      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "Kawasaki CEO calls humanoid robots almost meaningless for mass production",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JzaWx4aFRNekRfb050Z05QTFBtWkdMN01abVg4eDdDMkpyckQ2ZXNrNnpUeThNdGthWVJ4d1FjbFVRYzUtWnJ6NUNWcDRnaTFrMWpvTm1WOG5VQjM1NUJaYTZraGd2dVhRVXpPUnJyMTRtM2VpenFDZzQxVU9Fa3FmUm9xaU53dkU1OHlhQnFZdlplVUJScXlFNnllQ1BnWFhv?oc=5",
+      "source": "Startup Fortune"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "[WOWTALE Global Weekly #10] OpenAI's Voyager, an $11B Defense Drone Valuation and Robots That Learn by Washing Dishes",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FdjRQSjBUeUlPR3BZVW9JZGdhenZiUi15UHFHUy1VNUhUN3Y5YnNYY1RSV2ZnaTVmVDV1VHhVbzJfYkpMMmZReXZFRzBBdFpwYnR3?oc=5",
+      "source": "Wowtale"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Vingroup's robotics company signs its first commercial contract.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbUIweVZhT2hlaFh2aWlJb3FXTkItMndVOXJaeXVkaEp0Snh4cGJTVnpRQ2V2NkhmWmZXMmpjQzA1YUg4R3R1aU5UMnhkTFo2cTVlWV95azhRX1E4OWRpTXZ3eDVoU2VDcU0yVmVlTmFUZGpxRVQzNm5lRFdpMlpkTVVVd19uNnJ1MkY5Zg?oc=5",
+      "source": "Vietnam.vn"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "India",
+      "headline": "Indian Startup IPO Tracker 2026",
+      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+      "source": "Inc42"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 2,
+        "sector": "deeptech",
+        "company": "Elephantech",
+        "what": "AI server circuit board technology",
+        "round": "Series F",
+        "amount_usd_m": 75.6,
+        "amount_text": "¥11.1B (~$76M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WE55Y2hYUHlkZVVjSjFSWGFkdlRqcF95NlhFM1NXUzdZelpfQWlYcDB6cXVCWHJjdTc2VkpNZ2dTUUNsNUhPekJTS3ZoZjlZNjYw?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "Dalpha",
+        "what": "Not described in item",
+        "round": "Funding",
+        "amount_usd_m": 34.1,
+        "amount_text": "47B Won (~$34M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VS2pibUNMWkpRVXhuZ0FSMnFlemhCdEtDdHBJbjBEazdtbjdJcnZmbGd3MDRuMEpoRHUycmExWHZ6dkpoSDY4WnhST2dxZWxqQUU4?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 3,
+        "sector": "ai",
+        "company": "Desert Ant Labs",
+        "what": "On-device AI software",
+        "round": "Seed",
+        "amount_usd_m": 21,
+        "amount_text": "€21M (~$23M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92WHNPczI4Z1cyVGxONzA2U3BGZFhuLWx3R01md3pzTng5b2Y4YXpaSGtTMHdIaC16QlIxNVJIUUVRVVhzSzN4NHhoLVlUM2JEZTVB?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 5,
+        "sector": "deeptech",
+        "company": "Green Aero",
+        "what": "Jet engines and high-speed drones",
+        "round": "Funding",
+        "amount_usd_m": 14,
+        "amount_text": "$14M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5",
+        "source": "Education Times"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Not identified",
+        "what": "Tactile-data startup signing big tech firms",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "NAVER",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcGIxLUtRU29JaWc3REpGZlRFSUJSX1Z2MjdXVF9yaER1ZF93Qm9PZDh2aGJzaVJ3RV9ESXBIdy1wWVR5MlJ3d2tfeWdjaVo3djhiam1zcTFmd0dCeUlRYzlSWGRod1hsc2Y5VndkNTh2UUNtVk5wb3hSeXdaUnYwbXBlWjhzWDROMzFmTFRROVp2Nm92cUJWTE1pM01mUEVVWTRxc0ZRdXUxZW9BUnc?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 4,
+        "sector": "ai",
+        "company": "OpenHands",
+        "what": "Open-source AI coding agent",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "micro1",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53YmFjQVBOQm5HeFgzRDJ4MHZiVndzS0lyMWxHWmJ6ak56SWFGYm4zNi1laURVYUNZd2p5S3dydERlbjhlbnoyNmtSWms5YjJ5TTJr?oc=5",
+        "source": "Wowtale"
+      }
+    ],
+    "totalUsdM": 145
+  },
+  "playground": [
+    {
+      "headline": "Air hockey robot reads your shots and wins anyway",
+      "body": "Xander Naumenko built an air hockey robot that tracks the puck and thinks fast enough to block almost anything you send its way. Once you get past worrying about your knuckles, you can focus on losing to a machine. It is the kind of opponent that makes playing friends feel like a warm-up.",
+      "why": "It shows a vision system and motion control can now handle a fast, physical, real-time game against humans.",
+      "maker": "Xander Naumenko",
+      "url": "https://www.hackster.io/news/you-cannot-beat-this-air-hockey-robot-94b6f0490ea1",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Father and son send a rover into a 100-year-old tunnel",
+      "body": "A maker and his son customized a 3D printed tracked robot to explore a partially collapsed tunnel near Kraków Fortress in Poland. They steered it over an Ethernet cable and later recovered it with help from that same tether. They also turned the footage into a photogrammetry reconstruction of the tunnel.",
+      "why": "This hints that cheap tracked rovers and photogrammetry are now simple enough for a family weekend curiosity project.",
+      "maker": "CptYaszczur and son",
+      "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A glowing bauble built in three weeks of December chaos",
+      "body": "Carl Bugeja spent the first weeks of December building a custom digital Christmas ornament for his wife. The project came together against the usual last-minute engineering surprises. He documented the whole rushed build.",
+      "why": "It shows how quickly custom microcontroller-driven gifts can go from idea to finished object now.",
+      "maker": "Carl Bugeja",
+      "url": "https://www.hackster.io/news/building-the-ultimate-digital-christmas-ornament-in-just-three-weeks-eab3a07aa428",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Portable Commodore 64 returns, this time with real vintage chips",
+      "body": "Kevin Noki is rebuilding his Raspberry Pi-powered Portable 64 around an actual restored Commodore 64 mainboard and keyboard. He had to wrangle its multiple voltage needs to run from a portable power bank, and there was some smoke along the way. This time the goal is a design others can build themselves.",
+      "why": "It shows vintage computing fans can now shoehorn original hardware into modern portable form factors.",
+      "maker": "Kevin Noki",
+      "url": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0077,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 9809,
+        "outTokens": 2582,
+        "cost": 0.0023,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 944,
+        "outTokens": 137,
+        "cost": 0.0018,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1465,
+        "outTokens": 524,
+        "cost": 0.0004,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1329,
+        "outTokens": 525,
+        "cost": 0.0033,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 72,
+    "unique": 62,
+    "feeds": 29,
+    "failedFeeds": [
+      "The Robot Report",
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-28T00:16:05.483Z"
+}
