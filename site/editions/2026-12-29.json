@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "sunday": false,
+  "number": 62,
+  "paper": "The Morning Servo",
+  "readMinutes": 8,
+  "stories": [
+    {
+      "id": "15b7a4e9af",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Trump declines to sign AI chip export bill but lets it take effect",
+      "takeaway": "A US law restricting advanced AI chip exports to China will take effect without President Trump's signature. Trump says he dislikes it but will not veto it, so the rules stand.",
+      "deck": "The law bans Nvidia's most advanced Blackwell chips from going to China.",
+      "body": [
+        "President Trump will not sign the Export Controls Modernization Act of 2026, but he is letting it become law. In a Sunday post on Truth Social, he called the bill \"misguided\" and said it would do \"serious damage to our relationship with China.\" Congress passed the bill unanimously last week.",
+        "The law bans sales of Nvidia's most advanced Blackwell chips to China. It also requires the administration to inform Congress before allowing certain chip sales to China, and it makes companies verify chip locations before exporting. Nvidia said last month it will require many non-US cloud customers to use its location-tracking technology.",
+        "The bill also pushes allies to adopt similar export controls and raises penalties for violations. Bills that reach the president and are not signed within ten days while Congress is in session automatically become law."
+      ],
+      "why": "Tighter export limits on advanced chips may constrain Chinese AI labs and robotics firms, potentially shifting demand for training data and compute toward other regions or smaller, permitted hardware. This could affect which global buyers are able to scale robot foundation model training.",
+      "hard": "The exact enforcement is unclear, and Trump argues the law could speed up China's own chipmaking instead of slowing it.",
+      "terms": [
+        {
+          "term": "Export controls",
+          "meaning": "Government rules that limit what goods and technology a country's companies can sell to other countries."
+        },
+        {
+          "term": "AI chips",
+          "meaning": "Specialized computer processors designed to train and run artificial intelligence models quickly."
+        },
+        {
+          "term": "Neocloud",
+          "meaning": "A newer type of cloud computing company that rents out access to AI chips, often in smaller data centers."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI policy"
+        ],
+        "task": [
+          "Policy analysis",
+          "Chip export controls"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        }
+      ]
+    },
+    {
+      "id": "dcf150b398",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Startup funding hit records in 2026, led by OpenAI, SpaceX and Anthropic",
+      "takeaway": "Global startups raised over $800 billion in private funding in 2026, the highest on record. AI companies alone took in more than $600 billion, double the previous high set in 2025.",
+      "deck": "AI startups took in more than $600 billion for the first time, more than double the prior record.",
+      "body": [
+        "Global startups raised well over $800 billion in private seed through growth stage funding this year, the highest total on record, according to Crunchbase. AI companies alone closed more than $600 billion in equity funding, more than double the previous high set in 2025.",
+        "Three of the biggest events involved OpenAI, SpaceX and Anthropic. OpenAI raised a $122 billion round in March, the largest single startup investment ever. SpaceX went public in June at a $1.77 trillion valuation, then bought coding automation startup Cursor for $60 billion. Anthropic raised $91.6 billion in its November IPO, the largest IPO fundraise on record.",
+        "Early stage rounds also grew sharply. At least 30 companies closed Series A, B or C rounds of $1 billion or more, pulling in over $93 billion. Seed and early stage rounds of at least $100 million reached 429, nearly double the 221 recorded in 2025. Defense tech funding passed $39 billion, more than triple the prior record."
+      ],
+      "why": "Heavy funding for AI and defense tech signals more capital flowing into physical systems and autonomy. That expansion tends to pull demand for robot training data, especially for manipulation tasks in commercial and industrial settings.",
+      "hard": "Record private funding does not on its own show whether these companies can build reliable products or reach sustainable revenue.",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "Initial public offering, when a private company first sells shares on a public stock exchange."
+        },
+        {
+          "term": "Valuation",
+          "meaning": "The estimated total worth of a company, based on what investors agree to pay for a stake."
+        },
+        {
+          "term": "Seed through growth stage",
+          "meaning": "Early to late private funding rounds before a company goes public or is bought."
+        },
+        {
+          "term": "Series A, B, C, D",
+          "meaning": "Consecutive rounds of private investment a startup raises as it grows larger."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI",
+          "Robotics"
+        ],
+        "task": []
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Crunchbase News",
+          "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
+        }
+      ]
+    },
+    {
+      "id": "b481446da1",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "SK hynix mass-produces faster 8-layer HBM4E memory chips",
+      "takeaway": "SK hynix has started making its most advanced AI memory chip in high volume. It is faster and uses less power than the previous version, which helps AI systems run bigger models more efficiently.",
+      "deck": "The new chip moves data at over 16 gigabits per second through each connection point.",
+      "body": [
+        "SK hynix, the South Korean memory-chip maker, has begun mass-producing an 8-layer version of HBM4E, its newest high-bandwidth memory for AI processors. The company said the chip delivers more than 16 gigabits per second through each pin, the contact point that carries data in and out.",
+        "SK hynix also said the new memory uses over 20 percent less power than the previous generation. That matters because large AI models are often limited by how much electricity and heat their hardware can handle. Lower power draw lets data centers run more chips in the same space.",
+        "The move is framed as a step ahead of rival Samsung in the race to supply memory for AI accelerators. High-bandwidth memory sits right next to the main AI processor, so its speed directly affects how fast models can be trained and served."
+      ],
+      "why": "Faster, lower-power memory chips shape what kinds of AI models can run at scale, including the robot foundation models that depend on data centers for training. When memory improves, there is more headroom to train larger models on heavier data such as egocentric video.",
+      "hard": "The feed summary does not say which customers will receive the chips first, how much it costs, or whether real systems will see the full claimed efficiency gain.",
+      "terms": [
+        {
+          "term": "HBM",
+          "meaning": "High Bandwidth Memory, a type of computer memory that stacks chips vertically to move data very quickly for AI and graphics processors."
+        },
+        {
+          "term": "HBM4E",
+          "meaning": "A newer generation of stacked memory chips with faster data transfer and lower energy use than earlier HBM versions."
+        },
+        {
+          "term": "Mass production",
+          "meaning": "Making a product at large scale in a factory, as opposed to building a few test samples."
+        },
+        {
+          "term": "Per pin",
+          "meaning": "A measure of how much data moves through one electrical connection point on a chip in one second."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "AI infrastructure"
+        ],
+        "task": [
+          "Hardware enablement",
+          "AI model training"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Brain-like chips will reach everyday gadgets in 2027",
+      "what": "Several companies are putting chips that mimic how the brain works into consumer devices. A baby monitor will learn to tell why a baby is crying, a smoke detector will find people in a fire using radar, and smart glasses will watch brain signals to warn of seizures. The chips use very little power, so one smoke detector can run for five years on a single battery.",
+      "why": "It could make always-on AI devices much cheaper to run and let them work for years without charging or replacing batteries.",
+      "who": "Innatera, BrainChip, Joya Design, Aaroh Labs, Onsor Technologies",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "source": "IEEE Spectrum AI",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027"
+    }
+  ],
+  "india": [
+    {
+      "headline": "NVIDIA backs L&T plan for gigawatt-scale AI factory in India",
+      "what": "NVIDIA invested Rs 218.6 crore in L&T Semiconductor Technologies, taking a 14.04 percent stake. The companies plan to build a large AI computing facility in India.",
+      "why": "A gigawatt-scale facility would add significant computing capacity, reducing India's dependence on foreign data centres for training large AI models.",
+      "who": "NVIDIA and L&T Semiconductor Technologies",
+      "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
+      "source": "Analytics India Magazine",
+      "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India"
+    },
+    {
+      "headline": "AI app developers are service providers, not intermediaries, says Vaishnaw",
+      "what": "IT minister Ashwini Vaishnaw said companies building generative AI applications will be treated as service providers rather than intermediaries. This means they may not get the legal protection that platforms hosting other people's content currently enjoy.",
+      "why": "It signals a stricter liability regime for Indian AI developers, shaping how safely they must build and run their products.",
+      "who": "Ministry of Electronics and Information Technology",
+      "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+      "source": "Inc42",
+      "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw"
+    },
+    {
+      "headline": "Defence drone startup UNMANND raises $5 million in seed funding",
+      "what": "Bengaluru-based UNMANND raised $5 million in a round led by Accel, with Speciale Invest participating. The company builds a counter-drone interceptor called FURY and a heavy-lift logistics drone called TITAN.",
+      "why": "The funding supports development of autonomous aerial defence systems in India, an area where local manufacturing is still limited.",
+      "who": "UNMANND",
+      "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+      "source": "Inc42",
+      "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem"
+    },
+    {
+      "headline": "Two-thirds of Meesho engineering pods now use AI agents for code review",
+      "what": "Meesho said code approval times fell by 41 percent even as the number of changes needing review tripled. The company has introduced AI agents across about two-thirds of its engineering teams.",
+      "why": "It is a concrete measure of how Indian e-commerce firms are using AI to speed up software development at scale.",
+      "who": "Meesho",
+      "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+      "source": "Analytics India Magazine",
+      "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "India",
+      "headline": "India’s Deeptech Funding In 2026 Hits $3.1 Bn, Physical AI To Drive 2027 Growth: Report",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3k1SnZSU1FnMGNsYU1JUGFLVkg5YkhpbVlsRUNKbXo3ZmpydmNOQ1dyUjlRSE9vWjFQQnJxbzJyUkdYbVZoV1M3aDNYNE9fZmdGUmhKSXVlRkRyRGlRS3FfdGpJMnJqd3BTX2dLSDkxZjJESDVNeWNwQThXN1ZDbGhrSEIybzlHRFNMMzU2QmYyb293Ty1nNjFqWi0wUlh1Z0JZMmdvV3VQRk5KVDVtSTRWbjhQLXJwX2FJLVZn?oc=5",
+      "source": "Ommcom News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Singapore Draws First Blood in NVIDIA Chip-Smuggling Probe, Charging Megaspeed",
+      "url": "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days",
+      "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Robotics roadmaps from around the world spotlight of the month: European Union",
+      "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+      "source": "Robohub"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
+      "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "How can we teach a humanoid robot new tasks using a VR headset?",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83bld3dVE3NmJSRzFUZUsxWUsxNV9BVUlCd2JkMm5HMUZpcThnS2NvejM0VUR4bzMwb3BXemd4cGExWlR5dzg2cGQxVXFfQdIBWEFVX3lxTE9FYWZ5TTRvZk5xdXo4Z1lrS2wyQlV6b0FJNXplcjExNDZpVFhqVzR6UmY4d1VUS1BDbkdoVGtzS2FyWVJnMUNjV3IzbXBSMGhRb2U0dVplb0s?oc=5",
+      "source": "Хабр"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "China's robot bubble raises concerns.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abGZaWHU1MnBQNklxQ2ptY0dXNEU0bFNtODlDMnk1MlNQRHZrVFVYQ29lX2JLMEQtSnlhREdaMlpGQ2JCNmNCRlNjUzFBdmdSQ3Job2I4MXFpb3pIeGVMVUhoSE5rNUl4djJmRDRfLUU1dw?oc=5",
+      "source": "Vietnam.vn"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "A video of a humanoid robot repeatedly swinging its legs and bumping into objects in a house raises questions about control.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWEgtYk9tbnR0V05LM19Ja3JheHhqZllJMGNROVc1bDNLcnZzaHJlSUpvU3laaHh3OUt4OGZON2tlaTdvXzQ5WjJ6VzV5eWEtNDdJS2J2MWZaVWRKRmYzVU1BdWdpSHQzMlJDcXlYbVhKdjJ6RW5sZ0E2Mng1ZHZfWUVvQU1hSGVMblhkVTFyT2IySHVZN3NQeElqM1YxTUM3TUZjN3piVk1ncmNHb3JxX2wxSmhMSlgwVGww?oc=5",
+      "source": "Vietnam.vn"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Boston Dynamics",
+        "what": "Humanoid and quadruped robot maker",
+        "round": "Acquisition",
+        "amount_usd_m": 326.8,
+        "amount_text": "$326.8M",
+        "lead": "Hyundai Motor Group",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFOUpkeEVNMGh3X21wOXZiUlVoRFhPbU0zWEFGWEcwWV9VM3REZmhleTRGQ1ZoN281R191cnB2U3RrXzg0VHdrN0VrNHUyOWM0N2VrSTBMQWtVZHU0Y2ZybThrUmlnNXFrVG0xWk02YjBXR0tXVmc?oc=5",
+        "source": "finance.biggo.com"
+      },
+      {
+        "i": 2,
+        "sector": "ai",
+        "company": "Irregular",
+        "what": "AI security and human control research",
+        "round": "Funding",
+        "amount_usd_m": 200,
+        "amount_text": "$200M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb21aalI2aWFGR2FZakxHM3BEc3k3c1owUVhJS2VjSF9zUWN5MzNLX0QySUpTRU5jUXlVa2VXcmRoZW5lNVl6b2tZcjBUU2pKcEN0UEhUVUtZZEV5QXFvcnZ5SW5OSjJHYkR0WHZLYm9lMk02aFo3OFpYdkZ1S0o1S0lTOHZBaUlVQzNwa1F4OURMT0VMWUd4d0ZIbWpXSXI0Z25HMmgtZ3ExcFp0VWNyYnl3c0tLb2xUcTdNcmd2aFV1b3B4MDVxR2Z1WQ?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "AI Clearing",
+        "what": "AI-native platform for infrastructure buildout",
+        "round": "Series B",
+        "amount_usd_m": 32,
+        "amount_text": "$32M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVVhoLUp5TWtFalNOa3p2VVVWOFpGQ0x2NVN3c0RGU3Nmak1CYUxzYWFyZWRSMVhELVhtQjVnRFFaTWkzQlpmbERtQ3lvS3BLdHc4dnd6NXQ2ZUJMcVVfTFFfTHdTeDJVYnJLRzNFZy1OOGlfNk1abDJzaVdSQ2d3QWlvT1R1S1BhSzl0SGZ0UF9YWWFndEp5aWlNNldfTEZkZUFXWURBazJOOWlGcHIzUElhT1E4ZlJidEhHNWdQRVRScFoyelRJZWJJT1BQRWpVWWlFdTlBRVM?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 5,
+        "sector": "robotics",
+        "company": "Aniai",
+        "what": "Robot grills for foodservice kitchens",
+        "round": "Series A",
+        "amount_usd_m": 15,
+        "amount_text": "$15M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYUZfX2hFdkdfTGUzbFN4MndiYkF0X2hSMUVySVpKNGpQVzZsZF9Cc01DNnQ4LTd4UUVoU3ItYmp3bEVIeEw2ZmxlRWNYdGxWVGlCT0QycWtULVIteW5CajhUaGJUQzZvYzMwQjlybElheDl5cWVMQlpCSWVQbnVFNERDMFk?oc=5",
+        "source": "Yahoo Finance UK"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "Lingtong",
+        "what": "Desktop humanoid robots",
+        "round": "Pre-A",
+        "amount_usd_m": 15,
+        "amount_text": "~$15M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYXlHcFc1VFVtWFhHbk9LOVV4MzV3aWc3VzU4cGdPeUE4Y295QkpNal9XOGY3bkxvbHpRRmg0RjZzUl9COEtvS1pLVlBIand2UjJadlpETjdJMlYyWFNOamdDalFmeHJTMlZ5c0lhN0NOMDdHWVNscVMtOVJQT2g2ZGxKREl5QUFpRDhnTGRyTWY?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 13,
+        "sector": "ai",
+        "company": "Ajax",
+        "what": "AI company with 14 customer investors",
+        "round": "Funding",
+        "amount_usd_m": 13,
+        "amount_text": "$13M",
+        "lead": "Fika Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlphSUdFc05LRjA3dGVXODU5N09GUmRjN093dFNlallXYlg4SUdtUk80U2hIalBLVmpDc3k3R0ZrSjBxZlk3aVpXXzk4Z3dweEdEWUpnX2FiZGF2d2ltbHRURzIwenF2bnpldk9NN0E5RUcxSXVPV1VTeGhBMlZ5alJMQ1FRd2pRRWVJU09vdHVrX05HcWpZeVhOQlFNMkF1NTBya3paeHQ1WVdPRElDOEhn?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 15,
+        "sector": "robotics",
+        "company": "Orlando startup founded by former Tesla workers",
+        "what": "Startup founded by former Tesla employees",
+        "round": "Funding",
+        "amount_usd_m": 10.2,
+        "amount_text": "$10.2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkw4Q1k0REZ3MzExTFZ0Vy1SNGZDN3kwLVNKcHhDcEVkeUk3Y2FTMEFyNGxmNG8xaXE5djF3WC1lS1BmRkl0STFjNVlac0JkUXU1VW56MGVzZkVsdTJKeDdObk1wNTQ5UEYtSWF3ak9RaEdyY1Y3X2tpdE5lX0UyQkZFVi1KNWV3Q1lmX0VJaHZOUWdsNWJ1RzlVZFU4djVOX2t0UFBsbHh6eVk?oc=5",
+        "source": "The Business Journals"
+      },
+      {
+        "i": 3,
+        "sector": "deeptech",
+        "company": "UNMANND",
+        "what": "Defence tech aerial interceptor systems",
+        "round": "Seed",
+        "amount_usd_m": 5,
+        "amount_text": "$5M",
+        "lead": "Accel and Speciale Invest",
+        "india": true,
+        "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+        "source": "Inc42"
+      },
+      {
+        "i": 10,
+        "sector": "ai",
+        "company": "Freebuff",
+        "what": "Ad-supported AI assistant and coding agent",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd09HcVd2QUNkQmN5OHlhdE82YnJlQVVxYjFTSklFYlhoSGlLcWI2MEdxT29CLUFvMGVrZEtpd3RIaWNPOVJ5QTlvY0U3em5DSGxBZGswOVhxRjJreGNoNWlFTnNvMVhVdXZqZFQzV3NaUmh6QmtMVmpPdVAwU2N2RlRScVdGM0dSVEU1MmRLVGVxWGNDYzB0NU1KajdhVVFYXzJOT0wyaWFsOXNYWl9VaGc3WVZ5ZV82aUIyTkhn?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "Altibbi",
+        "what": "Jordanian healthtech platform",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Partex.AI",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0o0UmJaU1RyNGZMaWFFMzhTYUQ2Q2hvY1ptZGVUS3M3VkdIN3pGV1I4TDRHLXFwYmZ5ZV9HaThLSlJGelFxZ3RyaExtN0hVTGlFUHM4R2pyVWNSZHZzYUZpeVIwUEFGeTFaSFdUOGpfaVVfYjlXZkFPZVNPdUc5RlNFTXFwbVBQYWFkRXg4SHhWNllGLXlLeWR1d2dYZw?oc=5",
+        "source": "CairoScene"
+      },
+      {
+        "i": 19,
+        "sector": "ai",
+        "company": "LEXA",
+        "what": "Legal AI startup",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "OUVC",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMlp2Z3pDOFVYb3NZYjJ3bENoYTlld01UcDdWbEVRcmpFR3Q5Ry0wd0dMTC1mOFpZZzRQdkJVMGh0WjdHdmZKanpFZWg3UVMzVWRUYzNRYzVWNEd6MWxBaDlYZWpkSm9tak8wN2dESnNYbndNRk42ZERVYlpXeTZ4VWc2cHJPazhjbkhOSUdDclRGVXNMQ3FwYjBia1ZHQQ?oc=5",
+        "source": "Dealroom"
+      }
+    ],
+    "totalUsdM": 617
+  },
+  "playground": [
+    {
+      "headline": "A tiny computer gets a whole ecosystem of plug-in modules",
+      "body": "Prokuon built TermZero, a modular hardware ecosystem for the M5Stack CardputerZero. Instead of one-off accessories, it turns the tiny computer into a miniature platform with swappable add-ons via its expansion port.",
+      "why": "It shows how small, cheap computers can become the center of a personal hardware universe rather than a single-purpose gadget.",
+      "maker": "Prokuon",
+      "url": "https://www.hackster.io/news/thinking-outside-the-cardputerzero-3a294aa4738b",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "An open-source metal 3D printer you can actually build",
+      "body": "The OISK Metal 3D Printer is a fully open-source laser powder bed fusion machine. It prints 316L stainless steel using either a 60 W diode or 200 W fiber laser, and the team has already produced a 463-layer Benchy in about six hours.",
+      "why": "It hints that metal 3D printing could follow the same open-source affordability curve that plastic printing did.",
+      "maker": "OISK team",
+      "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A Pico 2 turns old floppy drives into USB devices",
+      "body": "The Floptini project by Andrew Lynch connects 34-pin Shugart floppy drives to a PC over USB using a Pico 2. It also exposes raw magnetic flux data, not just files, so you can read disks at the signal level.",
+      "why": "It makes deep floppy disk archaeology accessible with a cheap microcontroller and a custom PCB.",
+      "maker": "Andrew Lynch",
+      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "A glowing cube that listens and runs your smart home",
+      "body": "FlorianRossmark's Voice Cube is a 3D-printed smart speaker packed with an ESP32-S3, mmWave radar, IR LEDs, a 433MHz transceiver, and a speaker. It runs wake word detection locally and hands audio to Home Assistant's Assist pipeline, with a physical mute switch for privacy.",
+      "why": "It shows how much sensing and voice control can be crammed into a single open-source home assistant peripheral.",
+      "maker": "FlorianRossmark",
+      "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "brief",
+        "n": 6,
+        "label": "Telegram open-sources tiny speech models"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 7,
+        "label": "Teaching humanoids new tasks with VR headsets"
+      },
+      "headline": "Add spoken worker narration in Indian languages to egocentric video, transcribed on-device by tiny open speech models, as task labels",
+      "body": "Teaching robots by demonstration works better when each clip carries a plain account of what the person is doing and why, much like a cooking video with the chef talking through each step. Telegram's small open speech models (programs that turn speech into text and are light enough to run on a phone or headset) could transcribe workers' running commentary in Hindi, Tamil or Kannada at the capture site, with no cloud upload. That turns raw first-person footage into video paired with step-by-step instructions, the format that vision-language-action models (robot brains that link what they see and read to how they move) increasingly want.",
+      "who_pays": "Robot foundation model labs and humanoid makers that train on instruction-following data and currently pay annotators to write step labels by hand.",
+      "data_needed": "Egocentric stereo video with synced audio of workers narrating tasks in local languages, plus a small hand-checked set to measure transcription accuracy on factory jargon and background noise.",
+      "why_fail": "Workers may find talking while working distracting or unnatural, and loud shop floors could make transcripts too noisy to trust without expensive human correction."
+    },
+    "contrarian": {
+      "story_n": 2,
+      "consensus": "Record AI startup funding of more than $600 billion means a flood of money is heading toward robots and physical AI, so demand for robot training data will rise with it.",
+      "against": [
+        "Most of the total sits in a few giant rounds for OpenAI, SpaceX and Anthropic, and that money mainly buys chips and data centers for language models, not robot data.",
+        "Brief 8 flags a possible robot bubble in China, and record funding years are often followed by sharp pullbacks that hit smaller hardware startups first.",
+        "Big labs with fresh cash may generate their own data through simulation (virtual practice worlds) or in-house teleoperation (people remotely steering robots), cutting out outside data vendors."
+      ],
+      "bets_otherwise": "Simulation-focused players such as Nvidia, with its robot simulation tools, are betting that synthetic data will replace much real-world footage, and cautious investors warning about China's robot bubble are betting on a correction.",
+      "settle_it": "A count of 2026 to 2027 funding that went specifically to robotics companies, alongside disclosed spending by those firms on purchased real-world training data, would show whether the capital actually reaches data buyers."
+    }
+  },
+  "cost": {
+    "usd": 0.0544,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 2,
+        "inTokens": 13020,
+        "outTokens": 4056,
+        "cost": 0.0033,
+        "models": {
+          "anthropic/claude-haiku-5.5": 2
+        }
+      },
+      "write": {
+        "calls": 3,
+        "inTokens": 4310,
+        "outTokens": 1620,
+        "cost": 0.0101,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 3
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 1127,
+        "outTokens": 171,
+        "cost": 0.0022,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 1762,
+        "outTokens": 482,
+        "cost": 0.0031,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 2549,
+        "outTokens": 1210,
+        "cost": 0.0009,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 3084,
+        "outTokens": 519,
+        "cost": 0.0061,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 2745,
+        "outTokens": 884,
+        "cost": 0.0287,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 119,
+    "unique": 96,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News",
+      "Show HN"
+    ]
+  },
+  "generatedAt": "2026-12-29T00:16:17.207Z"
+}
