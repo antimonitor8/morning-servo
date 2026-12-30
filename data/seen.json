@@ -1,275 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "title": "The Top 5 Robotics Stories of 2026",
-    "link": "https://spectrum.ieee.org/top-robots-stories-2026"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-    "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
-    "link": "https://arxiv.org/abs/2612.35592"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
-    "link": "https://arxiv.org/abs/2612.36163"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution",
-    "link": "https://arxiv.org/abs/2612.36192"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
-    "link": "https://arxiv.org/abs/2612.36489"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
-    "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
-    "link": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
-    "link": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Europe bets on factory know-how in AI robot race against US, China",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Claude is refusing to do a ton of math now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
-    "link": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "OpenAI’s GPT-Ada Raises the Stakes for China's Embodied AI Industry",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTVPeFFSNVFLb0VBV0Q1dnZxeEFGX21WZUVkY1Zhb2lOU0VSM0FRRE5rNmdyUXlIelFJcENzSWY1RW1oaUNmVXRhQmFYTmJ4bVhaQzdGMnRQb055R3dHLVhqX1MzbzJjN19FZXpNRnZFUm1mTVVpYVR5RktnRzN1dmxVWlV3OEhJM0VGN09QR0E3T3pwOGZhcXliRGZHeW4zWE5z?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "AI’s Biggest 2026 Problem Was the Cost of Using It",
-    "link": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-    "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXNleHprc0RicTFGTjJacTRiemFZcjM1RUZsWFpyWmdYVlhxVl9sQmZ2SG5idDFlengxMW1KWnVrUUR6bXFyVFJFQ0dCcXlBOFVWdUZ5YUZFYVZuU2dxWGMxMXhQQ3J6TWFHSC1vb21xbk5oR2JxYllOMVBfcVREcG80TUZrNEFrXzdQVkNVb041RHZIZi16MW95TTB0RjZlV09EVTdqXy1kWEtFY2xZ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Mujin Raises $168M to Scale Its Robot Operating System",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzNRWGREd01fTGY2UUJTcUdWcG1CN3plcUMxb2VoQWRGTHk2WkhyQVhLalNyMUhaUVI0UjZiR19Nc3V4V3JnUENtay1xQmVQREtZ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
-    "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Foundry Robotics Secures $40 Million from Erebor Bank for its Autonomous Factory",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVkNpR3gwNWRVaHZEWXV1ajZoX1A3WW9lTFdCUWRpRU5TNVd0SDNGdHVMcmFNbVVGNzZkQ1lQUFJHRTNDaHpoZ01vWUY5QkUyNG5oU2p1MnRGUWpYME5pLXRQSEU1cWZ6Tk1WY2Jnc1RCUnBuX3hIMFdQa0VDempGdnNaN1lpM1dudVpjNUtEWDBpYm1PVWVVYzVmX2prWGQzejRkVERTNExDY0xCQ0QzZGpWaTZMY1pUZjdiVlU5WFZGLXBGLV9kSTFXNHkwM0NNS3NvZFln?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
-    "link": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Unbox Robotics raises $28M to scale modular warehouse robots",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVlJVmVSVGNaNk8wWm5LN01YcEROMURhUjlpa0t3emRRVGNiQjBCQVpwaFlfN0pKcVhSYzFiV1RfdjZBU1FfeVlnN3BaemNYWUNENHE4Y3hCZXAwWlZuMVZkTktodWxyVVgwdGJYd0F3MmdVeExoWmtmNHR3NGVwSC1NUVlpQ3paM195ckVaa1hIMmtwcmc?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Mujin Raises $168M in Series D Extension and Debt",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRaVZkLUtUdG9GNEN5a05xTVl2WWlFOER3U0JuRHJvMVVVMDg1RDY3T0NTNjRFQzlvU3lfUlJ2M3ZoeFVHVzlUaXVrbmVpNVowbDVqcS1CUjNjTElDY0Z6NExXdEFDd294SGpkSXlTRFdwLUFVMUNNbjRwQzNTTlZibnVxYlNlOHRRdDl3?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots - EU-Startups",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Crux Raises $100M to Help Get More Power Projects Funded and Built",
-    "link": "https://www.alleywatch.com/2026/12/crux-clean-energy-capital-platform-energy-project-financing-transferable-tax-credits-debt-alfred-johnson/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "BionIT Labs Raises €6.7M Series A SAFE to Develop Robotic Hands",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFE4cld5SWdSM0YyV2F1MEM5ZDJ2T1pNTWVVb2ZqRm9tbHNlb0ExazNUdVp6UEl2Q1B0M3A4emVYZVJNQ1pjbGZDeV90ZktrQl93TXhlS2JpcE8tNTFLZnpTTm91S29rZmVXRXpKR0Jra2NfOGc2a1hjQzF2NHRyQTVCMDFtNndtRFh0VQ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "KT Raises 80 Billion Won Fund to Expand AI Chip, Physical AI Bets",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV0V3RkFIRzA1TE1qWEppRExvSFhQQUZqajlFQTdicUNzeGlUT2Y5VWNhdklxa085eFlkMHNKd05XRGN6RGtEd1ozamJUUEJFQ0pLY1VSbXRTa082U1N4c2FfdGV3RE5zRExaVzlNSDhCa01qYmkwamk2VUUzWDQ1MkxQWmtiREltZklUTG5ENGxPSmZ0NHFkM3hRNTZHYVIzUVA1RQ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Kintai bags €250M, Armenia's physical AI future, and listen to Europe's biggest stories in 2026",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDJLbDZIdzV3bWo3MFRHQTluZF8xSUlxcVRaNS1tWGZiQWU5b1k4NkFmSDJYWWstdkpaLXg3V0RhcklLQnFGVHpqWXBoa3laaW53aTU1eHFzdTBnU2dmeTJ2QWFHenNPX3ZvX21odmtHcUNfdW1Kc0c0ajZlbjlhV080UmVORkZuSnU3dW5jVW9Fa3VoLWpVVVJWMTJTaVE0ZS1MRUxDTUU1c2J2T051VXdiV3lsMU96Y2Y0Z3Zn?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kU2cwU2JGWDYwZnBqaUFJbHpUQ01MalM3Q2Z0cWFCdUFCd0hHdmxSZVRRX04tNndKSEx1MlR0NWdIa1FYd2JqZXZvd3ZIOWk4LUhiSHZJcjR6YkxHVVJsN1BBa2d0Q0k?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "This Farm Startup Raises $4M Seed Round for Physical AI From Karachi",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsYV85bXZ4TjFQSGZHSlVISjdkZHhCeE9wa2ZKdS0xRU9JWDJISTM4NjM4X0lYVEhaeFUtX0RnOUxJa2hqZ1dTZ1R4R19saUZScGZmUTFjeTBQZmVERy12QjdnRmZ4WkJUWElwNDJqTk1zWi1RUFBZ?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Farmevo Seed Funding Boosts Physical AI Startup Growth",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yTkc5eVdXZGt1MktZcTNvZklEZFZEYkVhdV8xRERwc1BDS2s3elk0djNfTFdiMGh2SWlsZVpiRU9OV3hXbEU2MzJPem9QemlkRWNBMG5iMGdocHJNLXdNcWlrTUVEWkdLbmd5Z1RmQVZna1RRcEkyNkR3ek1Ydw?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
-    "link": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "News: Robotics Raises: Artly, Grip Robotics, Minoic Intelligence, Tera AI, Westmag",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjNqbmlaMGVPUU5zMjEwcG9XUEtldUZYNUJjYkJNcllTbkFNREwwd0NlcHI1V284Vnk1UnpqZGFOcjdqTXJxUHl2aHZvUzZ3ZEFPTUVQMm5RS2VscFR4R29SMElRV0gwbjIyMXExVjByMmZGTVRxZFJaZGZMZnBSdE1wLWJBaGkzcW1ZakpwaTRSN2NROUt5WGNhYlZOYVFKU1psdldUVUx4YjdKOEcw?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "EOS Acquires German AI Drone Defense Specialist Autonomous Teaming",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZVJwaDJFWDdnUlY1Nk9QQWh4Zi1yQmRJaGJudjI1Ujhwai0tTlkwVk9ZaURzVzlzdTNHbDlxc2l4MGdMSm9CMFNGM0tWLTRsWWpGVktEcDc5ZHlscGpTUi1DQnNJRXdyT2RycG5wUElpRDAxdzh2RTVtOHZkNVNYTXZoc0tZa0pDdFVpNHFmeXlocEdkdkY2Skl2aHVLdw?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Arctic Wolf extends protection against AI threats with acquisition",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmVwVzFodkxMREFRSnN4N1doMzZXQWU0clY5LTFhd1V5NzVlaHB2bHZ2ZUt1VEg5V3FNenJXZ2loVkdGZkRhU1ZuaEVXYlRBWVVwZlZDWFlyYlAyYko0NDRQS3RCVU5idzZRbzR5WHJ5NmZIWEU0YjZtY244OXV4cWJxbzZ1ZkJCVnZUSXV3ODJiX1ZqblE?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "UK's Defence Fund backs AI startup CulturePulse in third portfolio deal",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclN2NEFkeTVVZi1rLTE5eW9zWGc5T1U2VExVVnZNdlFLUG1KSndkbExzNDc0THJEMmF6NUlVR3dFR0VpdFRBdzN0LW16SjlPMUswR2ZGeV90VjcwelVHLW1VV192VHRKcXpRbFo4d1M0Z0pYVnRHbGZ5aGZzQ190S21aQzlWelpfcjZrdGVQcXlEOC12TGF2LUxXU1NPS0hheWRPVUtMLXc?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
-    "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
-    "link": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Exclusive: Zouk raises Rs 75 Cr from Tata Capital at Rs 805 Cr valuation",
-    "link": "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare - EU-Startups",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVRzRW5ZaXVRZFFld1B5TnRlYUNwaUlUam9paXRqdVNQY3hIbDRfVjFPWXBSS2xyYndROWtxUEhDN1BnYmxSdHpFMTBRUm5xLTZ2LVI1SUVrbnhZS2VXcnc3dVhuZzdRNy1YanZHRm94WHFsbEZmMzVTdzcwbnBiTkpyQlE3VHo3dEpiOWN5MlZqUk5ua0FNN2k0VWZnalBZZHVBaWJpX0dieHJmOHB1MDhXUmVXU3BRVE85dy1STmU?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Glorang Raises $6.7 Million to Expand Its AI Assistant for Parents",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wOV92U1NOOEtaOTZwOUJtWTN6bFZrVFQ0eGluRHp6SGlqcnhuZ2doTnZ2OW1ORDFnNlpaV3FQenBqNm5ZUWdTSmpRdkw0VFBlcGRF?oc=5"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "O Arduino Tree, O Arduino Tree",
-    "link": "https://www.hackster.io/news/o-arduino-tree-o-arduino-tree-f79824963d6a"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Eight Bits of Christmas Cheer",
-    "link": "https://www.hackster.io/news/eight-bits-of-christmas-cheer-6f984ece3843"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Beating Minecraft via LLM",
-    "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "This $99 phone has a vibe-codable OS",
-    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Animating worlds",
-    "link": "https://openai.com/index/animating-worlds"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Make Sweet Music with the Arduinoboy Host Edition",
-    "link": "https://www.hackster.io/news/make-sweet-music-with-the-arduinoboy-host-edition-deaa276e94b4"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
-    "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "A Flying Whale, Some Strings Attached",
-    "link": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Crashing the Bird Feeder Party",
-    "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/"
-  },
-  {
-    "date": "2026-12-24",
-    "title": "Overengineering a Router to Show off to Friends",
-    "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/"
-  },
-  {
     "date": "2026-12-25",
     "title": "Humanoid Robots Take a Step Back From Legs",
     "link": "https://spectrum.ieee.org/wheeled-humanoid-robot"
@@ -1158,5 +888,345 @@
     "date": "2026-12-29",
     "title": "Floptini: USB Floppy Controller on a Pico 2",
     "link": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+    "link": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "10 robotics funding deals worth more than $1B in 2026",
+    "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+    "link": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids",
+    "link": "https://arxiv.org/abs/2612.41686"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+    "link": "https://arxiv.org/abs/2612.42508"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+    "link": "https://arxiv.org/abs/2612.42510"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes",
+    "link": "https://arxiv.org/abs/2612.42533"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "India’s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
+    "link": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+    "link": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+    "link": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+    "link": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "The Top 5 AI Stories of 2026",
+    "link": "https://spectrum.ieee.org/top-ai-news-2026"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO",
+    "link": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
+    "link": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Autonomous Driving Funding Year In Review 2026",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVWNVdmEzUmc3ZjBuZC1LMnctVUFkTlROV0c0UlZQcHZWY1dkaG1CX1pscFhpa3FhRW9kRWdfTzdFb0dwUlB4Zm9lQmZiS3Q2Z3RsQUdQWUZxNmlvVFdTblZrdkFSZXh0T3hlNXNVT0p2WUJnSHc4QVpsSTQzdmpSUjFmMVJ5T1R2RnpTNQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Key facts: Serve Robotics raises forecast to $12 million; Q3 revenue rises 313%",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGMwbWpYREpYZEFTX2JuLUk5blo1UGF1UVN5YkdscWgyRHZlbkkyTG81Z2RJekJZa2dteWcxb0VVb0FweU56dGVmaE52b29XSjA4YzE0T3R1WE1oMWhQNXh4d2ptVTV4OFQ4dV83VklNNUhIWmNmRVd6bi1lZG5CVEJtN1FxaVl2T09BS2F3R0dkM0dRNll6QzRVUUthYlRoQzluYTh2YmNNRHNsRHdhYUhXWkhXaUtDRFRjUG5hc2ZoamlsQ1lQN2IzSUFxUEZiQmRr?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNTlNZm9nSmRoWUx6Nk11dlpZV04wSUgyY25rcTU5Y1dTVVFFTlFTZ1ZEVUN6c2dRS1p5Ym5jNWp3TlI2OFZQM0E2Q2wwREY2VG15a2hJZ1lTbTBoa0l3VEFaSE9tWkx6bnFOd2RlVWtvN0VpWTNGMzJhb0lTby1hVVNBVFV5N1BjY3VOVkdNQnV2WUcxSTVRbHFOWHBYVmhYTWZIZjFzeThRQXRfeWt6eUtlR1lNOHVSdWstM2JiTlRCdw?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+    "link": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXdDM0cwVGluTldEeXRtRkhDbUdLYThDempnb3ZHZUtJZWtyYmF0UFFieWU4VU5yVnJDcm9DdEFRZTA2TEQ2SmY1S0Nta3JNQVNDUTlvakxqcWpGcTJLSVlRX1Bmb2ZzTWdJd3FCUFNtQm91dWlTblMyT2hRM2VvYTBrY3A5UW5HSUxidXdwSzZrR00wN2hzMXBKSkU?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant-backed embodied AI firm Robbyant raises US$896m in first funding round",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2toVkU4TnRCejJJVXZRZEdvTmw5cTdKcFFaRGFiWWwzdUplaVBDNkQ4VzQ4WXltanVBeVN4WXJyUHhhcl9YdVlhaEVjWS1DOE1meV9WaVpoLXRUTm1BOUFkRXNWc0RnV3dtR2ExY005azBPeXFSMkMwQ0wwUFM3LUdTRFhnZ3YzZmJSTnFTeFNBZ1RsNDNWa2NFMktuYnUxeXRXVGdIalZaalA3aDktUUlFcWdJeEI0ZEQ3eVlNV2RCbmZaMmRPNVhoUE5NUdIBzgFBVV95cUxNbDNlS1BvZVRXQk1YeUY2aU8teFM5WlRCa2RqQkdxSVZNN3RtZ2Z4ajBmMHlueHVtRFZQRDc1RWRhM3ZxWF9SUTV6ajdFblZOTmROQTF2MmFDekZWc2FZWXhyR1JPS2FJS3p0cUI2NW1oWWZHQWdkRHdzX0k2ZkNCRk5EOFcxRU5MUmhRV1R4dkEzMGtSem96NDNWdGN1UXV2VFRsUkNXaTEwOUk3bXMzdWlUck9oYThiR2ZXLVkzZURfZnJ6SnMwY3RYaThfQQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "10 robotics funding deals worth more than $1B in 2026",
+    "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Lingbo raises 6 billion RMB to accelerate commercialisation of embodied AI",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUtyTUF3VG05X3Z0THBvUmVfTHBoeS1pby1OLV9JS09mU3Yza1lQZ2FHZklFemdzVjM4N1ZBdGp0RXk1SU1NNktoeWNESU5lSXdvMDBhRVNHU1ZXdDVQVlA5OWJhbEEzdVVIdWxLelB6UnVpUmllQVN2c2QwamJTQlhVbWUwWlBqV0RjSXRKX2JwWUphQlJKQUItZURaLThSSkQySHVFNU5QNnh4amFOZHF3?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group-founded AI firm RobbyAnt raises $1.16 billion in funding round, Money News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1E3M21vdXZQQlFFdktXWjZFUEprZVpVZEN6cWpzbjJVcXdXZ3ZFMzFOb3JEUWJ3ZWRVa3BNZWxFTDc5LWdWYUltOEFOckZBOHJkbFdDaXZaMDlPazZnMjRPTTAyUVFRaGJ1Zm1EYkVpalhrSWgwMFFBSlBQWkxSTTBfY0pQV1doYVk3VlhlNFRMWDlRM1hWNU96SVQ0UQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant Raises $900 Million: China’s Second-Largest Physical AI Round Ever",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2FFY0R5cmpFR1Z5bjFPSlRmYjl3UHRrb0g2R3JUNF9pYjdGdGw4RFlSNkJKNkp5VWF0eGVGcTluV2N1WlA4UE1JMUZPOXNBeW1OeDh2NHZnS2NaNGVlYXQ2TGE4M1p1N0gzc1diRmZzTnhTWDYxZXRFSFBBd0s3Ymo3UmRpdW5oVXZ2eWdEeC1OQUR6V0Utejg1cXk4QzNrRUplYi03eGtBVXI2TjVVTW5oUlQ3VDlNeW5BVDlMZlFlQldG?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant funding hits $900M, four times the reported first target",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWJVRmpFdlhvVGg0M0ZIZnowSXpOaUEzV1diY2Rwa3RYalJ1TmhRblA0eGRsMC1hVm9IR1ZCODZTQkcyZTN2LS01SjNncFkycEExemxIWGFLVFVldUs2NmY2eEttMjBVU2E4TUVuTWpuNWJGczktbVJhelNDRWVzemJkUGg?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Physical Intelligence Raises $1.5 Billion for Robot AI: Reports",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hqdFhGZjVMQWZkN09uOVJYd2hibVI5YzdnelhsTUxiVzRaV1BVY2UyV0tRSDNRV2JVTHRqeW5HT25WYS1LZUozalU2bml1RDNXLV96Sl9CbDFpMGZmV19kWXlweVJ2M0R1OTY1QnNnZnFabXFyTGk1QlZ4UjRtODlmU1ZiYUJSSEY1eW9falN2cEFUMmJGM0FJdkxaRmw4Yy1UWGJ3?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Chinese billionaire Jack Ma's Ant Group robot unit raises $898 million",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTU4R2M3VjBOUHEzMDNwSUJOZjR1RVM3V1ZqYy0wWXBLU05pRlJPWkNtZFpkWUNEUFhEbzUxaTdTb09ZQV9WZVNQQndEOEVCU0J4REZsUWxvNHRtSEk1Q2JUN1JVTHZacjBBOG9UOVpRNW5oMnozN0lCeENGT3VzdDFvelEzVXZJWEFtQk43V1N5M0pzd2RWLVpPN01Odlo4NmZNemhNNjh5ZlBoNlQyaUZB?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Chinese AI company RobbyAnt raises $840 million in Series A round — Channel NewsAsia",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant-backed Robbyant raises $840M Series A for robot foundation models",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODhzcmM1VGZQcGxRdUx1X190ZkhvT3hqMEtmdEVOWXViQWk3RGNvaS1TUTZHdGZEN3Uya2w4eDN0T1RsRTlKRURlcTZ0a1pST2R1ZkxvcjBwbjlkTmxJSE0tOUFuTVNXWUZlSFM5V1hDWFdpdklFcWVUMk04amJ0Y1N6UEdtRUtRemc4MFFSMEhPcWYtbTBEbzQ3UVB6SGtE?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant Funding Raises 6 Billion Yuan for Robot AI",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHM1M1VfenFBand5LVE1NDdCajlNRjRlRVJrcmVuaVloX3l3WUUwVHlSVGJjUlFQSHB5TVFCVVhHLVZLRWRvTXJSWEgxQ2hGUVFRZlVydjkwV2FVaGtkQTEzSkVBZzQ2ZFltLV93d3VuY2NQSjAzR0NNX0Fabm1UUzFJeF9xd2ln?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group Spin-Off Robbyant Raises $896.2M in Funding to Develop AI Models for Robots",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTY4TGxtekdPQlo0cTFCeGN6cUw5bWZQZFVBSC1KRU9ob1QydVlWN2lMLVh0SmxYMHpRTk42T3VISk9UUEZaakMtSTdIaWNCRjhmMnpsWFFwdjBnc0Q2RWNCdlBWbnc5cEdNUWh4SDlsbTFJdjZ3ODRIZlRyVUFPdTVhOF85dVlLUTctZW42UTREdTVRNWUwR1R0WE9xZmdwQkZWY1VxYm1vYkJ1dWlzNDl5RDZVZG53WEUzMHI2TQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant raises nearly $895M in Series A funding to advance robotics",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEluTVRPdzI4YzdCaGoyVm1mckY1dHljWjFKaVZIaTEtckRhZlp1VE84NkkyeTVMUkhEem53RFFtblI1MEJhVkd1MmtJTmZQOHRIb090dVpLbTYySDdvRWxhQk9EY01aTFBZWHVDQ2FaSE9xN1doZE9hLThwVlhrckI2RHByeV8yYjU4QjNmTzNFblYzOGFCYmFkNWFzOFZlUUpDd0xZaW9fMkxF?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant raises $840 million to develop embodied AI foundation models",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmJyNE1RWXR3UWc1WE1jOUdkNTk5cWUxbUtUb0NNQVdUUGkwTFdTSC02ZDBVbHNGTjVlNDIyRGNPNHJ6Zi1faFFsaFFTSDB5WVBzcjB3dVR5Q3VBTVplQUdJQVVIRGxCRHFfdTNLMEpaaHRNVU5icmNfUEFNQ0p2RlU4RS1JdUJDZjRiX191c2JKYXdGWS1DaGtOM1RNRHU0ZjV1dFQ1c2oyY3RxeTVvYnNoSUlrOXJJT0M5bTE3NDdOSUU?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group-Founded AI Startup Raises $840M for Robot Model Development",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1NXMjAtVlpCc213cF9zWGhOdzdwVkNvUk45RGRHZkdLWHNrVGU3NXV2cllOSG1oNWR2SnBuYnZlT3djQjgzR3psMjV6bGtXWnROOGR1Q1VqS1h1REJlQTZNRll5akxSUkV1NnRia0ctbDR0dHdfakx5LXhHZEZReUh5VllSSmY1d2J4Z3I5SmZ0bi13RDdV?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSF9FWmNfUmpfV2JWa2V3V24tbHc0YklwRlNkZTNTZ0lScjB6Y3kyejlyYXdZSmZMN0NKQjk0amdYYmtRWTcwUGxTR2pMcDFmai1GTlJnOFNLVnBLX0ROc01kNG5VUWFFdW5VeEVwNVdzYmxyaS1wTlV0QXVYYmZ3Z1NzS2lVQmxPQjJvVmQzeXk4RVJJNkt3bGVROWJSLXc?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Alibaba-Backed Ant Unit Raises RMB 6 Billion for Humanoid Expansion",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWE5TRTJlcE1nUHhTRTBvWmJZSUQ3MXo5OUZfNWZEYkxvWWItSUMxT25CNDh6UW9EYzNFc3ZaNTBseFEwNXYwNlpxX2ZSMDZ3dmhTVXNySFVUenNsaWFqUl80Z0kwekNVdmZVNDhrTlJfbkZKb094R1pIVXZBMHVaelhVUHJCeVJBVGhLUHVOMm90aV9pMVJIWlVBWG9TR0hmXzNVaGN2aTRQNS11dEpxMDFYeWVWdWFMSkJCcw?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Alibaba’s (BABA) Robotics Unit Robbyant Raises $896M to Develop Humanoid Brains",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGhuV0s5Vkw1X20yS1lYeVFwZURBUXNZQ1ZOa2luZVA3OGVIMUdrcEFQaGZaTTFMbTd4eVQzR1NZek4zX21sNy11MnNHVkxxaVo4MU5NSkNZamlhV1V5dVRrbkx2N29LSzljal9vU0ZrakZIVElZNTRJYmhIeW96cFdTNjhocmdRdWE0VHZPRGJoVXNab0dZM1JkT2N1Y0pPQnBnMS1iM0M?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Goodfire Raises $200M to Help AI Labs Understand How Their Models Behave",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGVpbEtoRGdkUUc3UG1ZUFBCMzEzUWxfMnpGaXJYWklNNExTNU1KcFA1b2FrbGJhVlJncjVtM2pCdWQ4dllhU3NyYW5tdVFPRl82VDIxb2t1cC1Gdk1iUVFUN1hIUHZ0bUx5emFCMndBQ21ha095bWpkWlFrYzU0MmJnN2hxSTQ0WC14RWRieWNsSElZaTVQZWkyajhWMVJiQzFwMnhULU5ZOE1wTkE?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group's RobbyAnt Raises CNY 6 Billion in Series A, Valuation Reportedly Tops CNY 20 Billion",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CbzFNYWJvcEFKWHFJMThia1VpdjlldjVrbE5MZUhUbXhudXNjUVd3Z0Vibk5BV3JGRE90cHpXc0poRkViV2tOMF9fLTdpZTdoTjNndVhPOG13eTkzbVRfeGJaZ0lUNlh4aG5MLUVlVU9GWURyUEE?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Ant Group’s Robot Firm Raises 6B Yuan; First Goal Was 1.5B",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaYmJPUDFLMExiZzQtcW5YLWhuWVFydDVyLU5rTERsT1E0bkNiUUFsTXNlTGN4U1BlaWprUUtzOUh3WVBfRElaWTVlalpiTHlUOGdBbmo5a3pOSHVzRlU1eExUWQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Report: Oak Deer Robotics Nears Completion of New RMB400 million-Plus Funding Round",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGxTMXYzZHlWdE1xb0VXR01SM2R6bzZYeEkteFc1LUEwNmtSZDMzYVdrdEIxR3F6Mnh1NDlOLS1nY2tvUnp3aVQ0MFdhZWJxRWxCd050NEdSSWNNUTBYVGgzamRtQVA5S3JJZ3hmTS1KY3RnMEI3bFQxMWZNZnYtX0Y4bmVzZw?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Robbyant Series A: $840M, 6B Yuan, 20+ Investors",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWlUcWxxN2tUZG0tbS1XUU1KNGFsM0NRNTF0Sm13TlNKV29OVnQzQlk5RmswMVFWUEV0S0xmVk42eFNJUVJ6M01Kd1lUX05sc2JmV2R1aldfZ1lMZ3JYY1k2cU9lYTJZUzJLR2dWcGVfdW5nY1lZMEh5VGVpTFhTaVVnTFJGVmN5M3I4VUFrQnZJWnBoRHVONTJXUQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "MirroS Funding: Angel+ Round as Total Raised Passes $100 Million for Physical AI",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmRiSzVXb2Z1LXlNSUVsOHU3RFlQajBERXB6RWZxaFZ0MWVGYXRoWW1XdWx6dk54YWZsblB4c1BoQ0NUcXpaalc0a2tQUDhhRDQtczYxZ1RkU1IxbTh3aWN0OFIzWWV1WnJTY19xbXFzTTVHNUdxSjkySHdaV1VTS3ZBWTVmZ2ljZHNLajZkc2VnZ0tCdDZxTEtpb0M?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Aniai Raises $15 Million Series A From DI Dongil To Scale Alpha Grill Robot Production",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVzdQMmFKdVF4eHFiZ3BlSGl2TGswYVplRW5CTXRBWEIzY2tlZVVyNUJnU0VvU0xpT2hhWl85aXozdlVSaFM1WXdlZkp6Q19oV3FHd0N3VFJJQjZrQlBMLTVnOWhNWXVneGQ4bmxFZE5SVUQ2SlBtT3JBT1F5cm5XVEpKTW9KWExZNGpwZUdXZHBkWWxTVzFpbFpva1VZU3pQMjRUQThUdkg?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Exclusive: Masai School valuation surges 2.5X to Rs 1,050 Cr in new round",
+    "link": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Plastic Labs Raises $10M to Break the Context Bottleneck Facing AI Agents",
+    "link": "https://www.alleywatch.com/2026/12/plastic-labs-ai-agent-memory-continual-learning-honcho-infrastructure-vineeth-voruganti/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Sourcerer raises $5.8M seed to build the autonomous supply chain",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmgxcGthWlZ5bjRBWUZVaUhEVFRvaC1ndjI2V2N5Zmc5ZW9SRDJBNjB4MDVEaXpGcDh4V0RubmdBM1JuMzdqWFI4OUNUNTlXYkN1LXhKNXdGaUxLOEptckJlRy0tamkwRlZmNWdGZUFGNnY5czRpSjJia0lzcGEtemowY1N1bEpYZjQ5SVRzeHppdFNYMDFMNUd0VUpSVE5lWFhxb0ZYV043MEhwdlVwaXVsZmc2dDZTMHVGLUFB?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Physical AI Safety Startup AidALL Raises USD 760,000 from MYSC for 'Visual Reflex' Robot Tech",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYlJVZW5NQXgwWTZxeEZMM3FHSFpxN0FXR013NGZWQmpOU1FLbnFaVlJvWkJIWEdZbkVFcHpRa2VQM2pEa3ZLSXRWNFZidUNUMlA0?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Agtech Startup Agmo Raises About USD 3M in Series A Funding to Expand SeamOS Overseas",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Zm43Y1NUQjNXZ3JVRk5LWTJiZzQ2NHEtd3kyNTk3VWdIRmIta25aUThXR2piYUw2NGFKXzRzTkt0QUhleFhUbXlkUEVac25HMlNJ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Maimai Technology Raises $33.6 Million to Build Vertical AI Models for Farming",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHVPenhJbTVoOXZlWDlUOTJ4SS1sQm5ZUmNwZ1Jzc1NRYURObU5TN1d6UXhMRVl3RVEwcmpHNDRFR3dzbFk5ZEdJRGZNZW9xMzRCNWdlcktBWGQzOGtZSThSRzBIUEtZRUFMckd5X0VTYm52WW50NzRJanF1ZUxLWDBCZkNPSDZON2fSAYoBQVVfeXFMUDB1T3p4SW01aDl2ZVg5VDkyeEktbEJuWVJjcGdSc3NTUWFETm1OUzdXelF4TEVZd0VRMHJqRzQ0RUd3c2xZOWRHSURmTWVvcTM0QjVnZXJLQVhkMzhrWUk4UkcwSFBLWUVBTHJHeV9FU2JudlludDc0SWpxdWVMS1gwQmZDT0g2Tjdn?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Epicure Robotics Raises $1M Pre-Seed, Targets 1,000 Kiosks",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTNQTjRMM19qOWNySUg2Z0tvOFU2cDRKMFlkMDBYTy01WC10MXFPNmV6b09XLUxlWTVXQ214Y0VYcU1sYlNPSFc1Wm4yYVBFYUdnczlxUHprY2dkMXowUzlRZkktc1h2WXZLb3M4LVZaRE1lZkxLbjhmclhTZWI4T1dfaUZuMDQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Aniai Raises $15M in Series A Funding",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kZk5iSnNZSjhUcjhlWTFrd1I5UlFoSVFaZGRxdkhkYUxBelhMaVhuU2FqTDdjX0g4aGFWQThlUUtxUkJRX1E2bkdDZkxET3dJN09jdHpkaDVIV0hPWVkzTFFTcndocWdvMmdOcjJWSVZhcVZneEg2R01yMmtiUQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Oncology patient AI agent Anruiji lands millions-of-yuan seed round",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUx3VzdaSDJFTEVuT2MzVm9JZ1JtTXpSNURqbFd1Vl9MbUExZ2RLbC1iOGM4VGNBWEI4M2Z2X2Z4bTRpV295LXplUFhzSDgyX2w3dGQ5YVRYMlFLdU1makMzTHRHVnVOcTlsdjVmTFh1b3V2QVJuWUpRbHE2QkFMaWthdFVOTWhHYUxJeUdOaU9SWVJQM3p6QndPUXllcmtUUUNF?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+    "link": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Insurance infrastructure firm Bharatsure acquires pet insurance brand Mellow Care",
+    "link": "https://yourstory.com/2026/12/insurance-infrastructure-firm-bharatsure-acquires-pet-insurance-brand-mellow-care"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Dubai’s Lyrie.ai Unveils $2M Pre-Seed to Secure Autonomous AI Agents",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkxdnBEbEtESEdNZ3ZpejEydVByMGFISktnTnlpZk1BRjVHblBMSXktVTlNOWVselpPb2pMc3BSQ1BwT3NPMDJ3S2ItR1NrcUpCaDBJNTVlR2JKbE85X2F2WkFaZjBqZDRIbXpJZWhtNVVJOFBKWnY5YVFwRUZyNzBKV1lzUTZaa2tkdmhHdTJDOFFyUkFwNg?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Jenz Raises €630K - ArcticStartup",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rekJQXzdVNE03SDNEeVRGQmdEX0drYW9LZ0VvNnlLaVlVR2FqN3lLXzhfdWtiUkE0T3dSVEdJVjZKVWNBak9qSnlHQ3BRRVUwaGJJOVJxRdIBV0FVX3lxTE5rekJQXzdVNE03SDNEeVRGQmdEX0drYW9LZ0VvNnlLaVlVR2FqN3lLXzhfdWtiUkE0T3dSVEdJVjZKVWNBak9qSnlHQ3BRRVUwaGJJOVJxRQ?oc=5"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "DIY Drone Blaster from Microwave Oven Parts",
+    "link": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Worried About a Soggy Computer? Check Out Peter Sripol’s Waterproof Cyberdeck",
+    "link": "https://www.hackster.io/news/worried-about-a-soggy-computer-check-out-peter-sripol-s-waterproof-cyberdeck-6f338c5b2c59"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Get Out and Explore If You Want Your Tamagotchi to Live",
+    "link": "https://www.hackster.io/news/get-out-and-explore-if-you-want-your-tamagotchi-to-live-63b9a2399250"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "A Muon was Detected to Ring This Bell",
+    "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/"
   }
 ]

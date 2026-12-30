@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "sunday": false,
+  "number": 63,
+  "paper": "The Morning Servo",
+  "readMinutes": 9,
+  "stories": [
+    {
+      "id": "21a1854d1f",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Ant-backed Robbyant raises nearly $900 million for robot shared intelligence",
+      "takeaway": "Shanghai robotics company Robbyant has raised nearly $900 million. Backers include Ant Group. The company is building shared robot intelligence for perception and interaction.",
+      "deck": "The Shanghai company is working on a single intelligence layer that multiple robots could share.",
+      "body": [
+        "Robbyant, a Shanghai-based embodied AI company, has raised nearly $900 million. Ant Group, the Chinese fintech giant, is among the backers, according to reports from Analytics India Magazine and TechNode.",
+        "The company is developing a shared intelligence system for robots. The system covers spatial perception, meaning a robot's understanding of the space around it, and environmental interaction, meaning how a robot acts on the physical world.",
+        "The funding adds to a fast-moving humanoid robot race in China, where several startups have raised large rounds in the past year. The exact products, customers and deployment numbers were not available in the source material."
+      ],
+      "why": "Large Chinese robotics rounds signal where robot foundation-model demand may grow. A shared intelligence layer across robots could increase appetite for varied egocentric video, since the same model would need data from many tasks and environments.",
+      "hard": "The source material did not include Robbyant's actual product, revenue, customers or how the shared intelligence system works in practice.",
+      "terms": [
+        {
+          "term": "Embodied AI",
+          "meaning": "Artificial intelligence that controls a physical body, such as a robot, rather than only working in software."
+        },
+        {
+          "term": "Spatial perception",
+          "meaning": "A robot's ability to understand the shape, position and distance of objects and spaces around it."
+        },
+        {
+          "term": "Environmental interaction",
+          "meaning": "A robot's ability to act on and respond to the physical world around it."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "AI"
+        ],
+        "task": [
+          "Embodied AI",
+          "Shared robot intelligence"
+        ]
+      },
+      "score": 8,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSElVTGJsOHI2M3hveXk1SmIyaGRzemhxb3VPc2lFa1ByX29CV3ZwMHZ6d1dEYnZDZzMwbmtvT1pRSTQwSnB3WUhGVVlhM1cwNXQwYkZWdVZMM2l4OU5VQjFjUFVSdEREQ1ZVUVJVTEU1TzEybC04NGtEQjZKNk5kQ3RjakZIR0w1RC1MSzgzaWZPWFktUXlFMmc1WFg3ajFKbE05WDVPdEg2M2Y3M2lzUjVPbTEtZw?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
+        },
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQW1ObTg2Vk1YT1RwSGFDbDBaVjE1dnJQX1hhekZOQTljUHp1LUNkNjB2YnlDUzVIY3QwQ2JwdFU5ZjF3ajcyT1FfaU5nVVBEdk9oTVBsYjloTk15QjlJeGxicG9mRHdXNEFhR09VNHBZRHdPZFVyTms1WmJfUzZtb3hRYzBkcU9aWGhOdHh2WFBjUzM0bUR1S05JUllKbzk2MG9HaTlVQVlIbXNBR2F4MFExcUtsSEh6Z3c?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUtGYUU0V2Z4Rk9QVHJ4MFowYUtIcnNVTTRtckZobEdlTXF5eE9XMDFuWENKNHVpZEM2NGhfZ2x1c3dNWmJLTzI1dC1MQ19hVkw5cUsxTWhqNEhac3dpVmZKN2Z5UzJRaEFkMkVLeVJFREdXSzlzeUZINWtILS0tMzlYOFRLdVBWR0JrYUZoSU0zamZtMXhpWGhLUDVIMmQtRlZnLURVbEVpZVk5ckxzZHB4WFJoSkE4d2hQWnZSUWw5UQ?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "205d43b9d9",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Ten robotics funding rounds passed one billion dollars in 2026",
+      "takeaway": "Ten robotics companies each raised more than one billion dollars in 2026. The list includes self-driving cars, drone delivery, robot learning, and industrial robots, showing continued large investment across the field.",
+      "deck": "Waymo, Zipline, Physical Intelligence, and NEURA Robotics are among the ten companies named.",
+      "body": [
+        "The Robot Report counted ten robotics funding rounds in 2026 that each passed one billion dollars. The list includes companies working on self-driving cars, drone delivery, robot learning, and industrial robots.",
+        "Named companies are Waymo, Zipline, Physical Intelligence, and NEURA Robotics. The report did not give the exact size of each round beyond saying all ten exceeded one billion dollars.",
+        "Large rounds of this size show that investors are still willing to back robotics companies that need heavy capital for hardware, fleets, and data. The mix of companies also spans software-focused robot learning and physical operations."
+      ],
+      "why": "Large rounds signal which parts of robotics investors expect to scale next. The presence of a robot learning company on the list suggests continued demand for the kind of training data this reader's company supplies.",
+      "hard": "The source is only a summary, so the exact amounts, dates, and investors for each round are not available.",
+      "terms": [
+        {
+          "meaning": "Money invested in a company in exchange for ownership, usually to help it grow.",
+          "term": "Funding round"
+        },
+        {
+          "meaning": "A company that builds software to help robots learn tasks, rather than making the physical robot itself.",
+          "term": "Robot learning company"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Venture capital"
+        ],
+        "task": [
+          "Funding analysis",
+          "Market tracking"
+        ]
+      },
+      "score": 8,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWGZZMlFPeDVGYUdmMFFrS0VIUTF1OGJwUWNfZGg1QkpJY2wwTXJiTlJhRXlJWUhxVW5uLXdQTFNfV09RTi1OSDN4TVk1VGx4M3MyZDdMNm82N1NhZ1NsZmNwYmVUdklIMXE3N2tYTjN4enNiaUxKNE9uOTRXUV9tVVZMVk5tektZTDdmUg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9228559bb9",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "XPeng expects humanoid robots to outearn its car business within four years",
+      "takeaway": "XPeng says its humanoid robot business could make more money than its car business within three to four years. It plans to start making the IRON robot in early 2027 and sell first to shops, pharmacies, and museums.",
+      "deck": "The Chinese electric vehicle maker plans mass production of its IRON humanoid robot in January 2027.",
+      "body": [
+        "XPeng founder and CEO He Xiaopeng told TechCrunch he expects the company's humanoid robot business to become more profitable than its car business within three to four years. The Chinese electric vehicle maker plans to start mass production of its IRON humanoid robot in January 2027.",
+        "He said about 75 percent of the company's automotive technology can be reused in humanoid robots, including navigation, obstacle avoidance, and AI computing. XPeng has worked on robotics since 2018 and has built several generations of four-legged and two-legged machines.",
+        "The company will first sell to business customers, with talks underway for uses such as greeting visitors, helping shoppers, and giving information in clothing stores, pharmacies, and museums. XPeng also plans to support 30 to 40 languages on IRON by early 2027, working without an internet connection."
+      ],
+      "why": "A major automaker moving into humanoid robots signals more demand for training data covering retail and customer-facing tasks, not just factory work. XPeng's plan to sell robots for greeting and assisting people points to a new category of egocentric video buyers may need to collect.",
+      "hard": "The robot still needs better software, motion control, and training data before it can work without remote control or preprogrammed instructions, and deliveries will not start as quickly as car deliveries after production begins.",
+      "terms": [
+        {
+          "meaning": "A robot shaped roughly like a person, with two legs, two arms, and a head.",
+          "term": "Humanoid robot"
+        },
+        {
+          "meaning": "A type of AI system that connects what a machine sees and hears to the actions it takes.",
+          "term": "Vision-language-action system"
+        },
+        {
+          "meaning": "Making a product in large quantities in a factory, rather than building a few test units.",
+          "term": "Mass production"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Automotive",
+          "Robotics"
+        ],
+        "task": [
+          "Humanoid robots",
+          "Customer service"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "name": "TechCrunch Robotics",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        }
+      ]
+    },
+    {
+      "id": "7bb4006753",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia spreads billions across AI startups including humanoid robot maker Figure",
+      "takeaway": "Nvidia has directly invested in more than 100 AI startups since 2023. Its biggest bets span AI labs, data centers, coding tools, self-driving cars and humanoid robots. The list shows where the main supplier of AI chips expects future demand.",
+      "deck": "The chipmaker joined Figure AI's Series C round in September 2025, which valued the humanoid robot startup at $39 billion.",
+      "body": [
+        "Nvidia has become one of the busiest investors in AI. According to PitchBook data, it took part in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. These figures exclude its formal venture arm, NVentures, which also increased its pace sharply.",
+        "The largest bets include up to $100 billion committed over time to OpenAI, $30 billion in OpenAI's March 2026 funding round, up to $10 billion in Anthropic, and a $20 billion licensing deal with chip rival Groq. Nvidia also backed data center builders Crusoe and Nscale, coding assistant Cursor, and self-driving startup Wayve.",
+        "In robotics, Nvidia first invested in Figure AI in February 2024 in a $675 million round. It joined again in September 2025 when Figure closed a Series C round above $1 billion at a $39 billion valuation. Figure makes humanoid robots for physical work."
+      ],
+      "why": "Nvidia's investment list is a forward map of demand for computing and physical AI. Its repeated backing of Figure AI signals that humanoid data collection, teleoperation and deployment will stay a funded priority.",
+      "hard": "Nvidia's 2026 leadership crisis and likely investment slowdown mean future commitments to startups, including robotics companies, are now less certain.",
+      "terms": [
+        {
+          "term": "Humanoid robot",
+          "meaning": "A machine shaped like a human body, with arms and legs, built to do physical work in places designed for people."
+        },
+        {
+          "term": "GPU",
+          "meaning": "A specialized computer chip originally made for graphics, now the main hardware used to train large AI models."
+        },
+        {
+          "term": "Venture capital deal",
+          "meaning": "An investment of money in a young private company in exchange for a share of ownership."
+        },
+        {
+          "term": "Data center developer",
+          "meaning": "A company that plans, builds and runs the large buildings full of computers where AI models are trained and served."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Semiconductors",
+          "Robotics"
+        ],
+        "task": [
+          "Investment trends",
+          "Humanoid robots"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        }
+      ]
+    },
+    {
+      "id": "d182be299c",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Researchers Allege OpenAI and Anthropic Rushed AI Safety Reviews",
+      "takeaway": "Seven current and former researchers at OpenAI and Anthropic claim in sworn statements that the companies weakened safety checks and rushed reviews before releasing AI models. In practice, this suggests large labs are under growing pressure to ship faster than their own safety teams want.",
+      "deck": "Seven current and former researchers filed sworn statements about rushed reviews, according to Analytics India Magazine.",
+      "body": [
+        "Current and former researchers at OpenAI and Anthropic have filed sworn statements claiming both companies weakened safety checks and rushed reviews before releasing new models. The statements come from seven people. The claims were reported by Analytics India Magazine.",
+        "The researchers say the companies eased safeguards under pressure to ship. They describe shortened testing windows and fewer internal challenges. The statements do not name specific models or incidents in the available summary.",
+        "The claims add to a debate about how fast large AI labs move from research to public release. In robotics and physical AI, a similar tension is growing: balancing safety testing with the need to gather real-world data at scale."
+      ],
+      "why": "The dispute over rushed safety reviews at major AI labs is a signal for anyone buying or building AI systems. If safety testing loses ground to release speed at leading labs, buyers of robotic foundation models and physical AI systems may need to add more of their own verification before deployment.",
+      "hard": "The available summary does not name the specific models, safety tests, or incidents behind the claims.",
+      "terms": [
+        {
+          "meaning": "A type of AI system that can read, write, summarize, or otherwise respond to text and commands.",
+          "term": "AI model"
+        },
+        {
+          "meaning": "Processes used to check that an AI system behaves acceptably before it is released to users.",
+          "term": "Safety checks"
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI research and development",
+          "AI safety"
+        ],
+        "task": [
+          "AI governance",
+          "Model release management"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "Humanoid robot swings bar to bar and recovers from missed grabs",
+      "what": "Researchers taught a humanoid robot to swing from overhead bars like a gymnast, using its arms to cross gaps. In tests, the robot completed seven consecutive transfers in all 20 trials, caught the next bar on the first attempt 92.1% of the time, and detected and re-grasped after every one of 11 misses.",
+      "why": "This could let humanoid robots cross cluttered or obstructed ground using overhead supports, expanding where they can work in warehouses or disaster sites.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.41686",
+      "source": "arXiv cs.RO",
+      "title": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids"
+    },
+    {
+      "headline": "Robot learns to shape sheet metal like a skilled craftsman",
+      "what": "Researchers built a robot system that flattens and curves sheet metal by rolling it repeatedly, a task normally done by skilled human operators. The system plans where to roll using a model trained in simulation, then adjusts how much to roll based on scans of the real sheet. In simulated tests it raised successes from 56 to 88 out of 225 runs and cut overformed outcomes from 147 to 24.",
+      "why": "This could automate artisan-type metal forming, making small-batch manufacturing more consistent and less dependent on scarce skilled labor.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.42508",
+      "source": "arXiv cs.RO",
+      "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation"
+    },
+    {
+      "headline": "Robot navigation model learns from far less data and runs onboard",
+      "what": "Researchers built a compact navigation model that plans, observes, and recovers from errors without relying on cloud services. Trained on only 4,300 simulated episodes, it reached 71.5% success on one navigation test and 73.3% on another, up from about 10% for the base model, and matched or beat much larger systems trained on 20 to 200 times more computing.",
+      "why": "This could make capable robot navigation cheaper to train and possible to run entirely on the robot, without an internet connection or expensive cloud computing.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.42510",
+      "source": "arXiv cs.RO",
+      "title": "Narua-0: An Agentic-Native Model for Embodied Navigation"
+    },
+    {
+      "headline": "Robot recovers when objects move mid-task by returning to familiar views",
+      "what": "Researchers found that a robot often fails when objects change position while it is reaching for them, even when it correctly reasons about what to do. Their system splits a plan into pieces, identifies which parts broke, and shows the robot the scene as it already knows it while carrying out moves in the real world. In 111 simulated cases, it succeeded 69% of the time on average, compared with 1% when just telling the robot the same reasoning in words.",
+      "why": "This could make robots more reliable in changing environments, such as kitchens or warehouses where objects get moved while the robot is working.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.42533",
+      "source": "arXiv cs.RO",
+      "title": "ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Autonomous driving startup Minus Zero shuts down after five years",
+      "what": "Bengaluru-based Minus Zero, which was building self-driving car technology for Indian roads, is winding down. The company had raised about $1.7 million in seed funding and says it ran out of capital before it could turn its technology into a paying business.",
+      "why": "The closure shows how hard it is in India to move from an autonomous driving prototype to a commercial product that customers will pay for.",
+      "who": "Minus Zero",
+      "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
+      "source": "Analytics India Magazine",
+      "title": "India’s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital"
+    },
+    {
+      "headline": "L&T plans gigawatt-scale AI computing facility with Nvidia backing",
+      "what": "Larsen & Toubro's subsidiary LTN Compute plans to build a very large AI computing facility in India. Nvidia has agreed to invest about Rs 218.6 crore for a 14.04 percent stake in LTN Compute, while Vyoma.AI will hold the rest.",
+      "why": "The facility would give Indian companies access to the heavy computing power needed to train and run large AI models, reducing reliance on overseas data centres.",
+      "who": "Larsen & Toubro and Nvidia",
+      "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+      "source": "Inc42",
+      "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing"
+    },
+    {
+      "headline": "Microsoft-backed FarEye files for IPO through offer for sale",
+      "what": "Logistics software firm FarEye has filed draft papers with SEBI for an initial public offering made up only of an offer for sale of up to 4.82 crore shares. Microsoft, Elevation Capital and the three cofounders are among the sellers.",
+      "why": "The listing will test investor appetite for an Indian software business that is close to profitability but still uses more cash than it generates.",
+      "who": "FarEye",
+      "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+      "source": "Inc42",
+      "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "AI",
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+      "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "The Top 5 AI Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-ai-news-2026",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO",
+      "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
+      "url": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Autonomous Driving Funding Year In Review 2026",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVWNVdmEzUmc3ZjBuZC1LMnctVUFkTlROV0c0UlZQcHZWY1dkaG1CX1pscFhpa3FhRW9kRWdfTzdFb0dwUlB4Zm9lQmZiS3Q2Z3RsQUdQWUZxNmlvVFdTblZrdkFSZXh0T3hlNXNVT0p2WUJnSHc4QVpsSTQzdmpSUjFmMVJ5T1R2RnpTNQ?oc=5",
+      "source": "AI Insider"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Key facts: Serve Robotics raises forecast to $12 million; Q3 revenue rises 313%",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNGMwbWpYREpYZEFTX2JuLUk5blo1UGF1UVN5YkdscWgyRHZlbkkyTG81Z2RJekJZa2dteWcxb0VVb0FweU56dGVmaE52b29XSjA4YzE0T3R1WE1oMWhQNXh4d2ptVTV4OFQ4dV83VklNNUhIWmNmRVd6bi1lZG5CVEJtN1FxaVl2T09BS2F3R0dkM0dRNll6QzRVUUthYlRoQzluYTh2YmNNRHNsRHdhYUhXWkhXaUtDRFRjUG5hc2ZoamlsQ1lQN2IzSUFxUEZiQmRr?oc=5",
+      "source": "TradingView"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 9,
+        "sector": "ai",
+        "company": "Physical Intelligence",
+        "what": "Robot AI foundation models",
+        "round": "Funding",
+        "amount_usd_m": 1500,
+        "amount_text": "$1.5B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3hqdFhGZjVMQWZkN09uOVJYd2hibVI5YzdnelhsTUxiVzRaV1BVY2UyV0tRSDNRV2JVTHRqeW5HT25WYS1LZUozalU2bml1RDNXLV96Sl9CbDFpMGZmV19kWXlweVJ2M0R1OTY1QnNnZnFabXFyTGk1QlZ4UjRtODlmU1ZiYUJSSEY1eW9falN2cEFUMmJGM0FJdkxaRmw4Yy1UWGJ3?oc=5",
+        "source": "The Defiant"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "Robbyant",
+        "what": "Ant Group-founded AI firm",
+        "round": "Funding",
+        "amount_usd_m": 1160,
+        "amount_text": "$1.16B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa1E3M21vdXZQQlFFdktXWjZFUEprZVpVZEN6cWpzbjJVcXdXZ3ZFMzFOb3JEUWJ3ZWRVa3BNZWxFTDc5LWdWYUltOEFOckZBOHJkbFdDaXZaMDlPazZnMjRPTTAyUVFRaGJ1Zm1EYkVpalhrSWgwMFFBSlBQWkxSTTBfY0pQV1doYVk3VlhlNFRMWDlRM1hWNU96SVQ0UQ?oc=5",
+        "source": "AsiaOne.com"
+      },
+      {
+        "i": 21,
+        "sector": "ai",
+        "company": "Goodfire",
+        "what": "AI model interpretability",
+        "round": "Funding",
+        "amount_usd_m": 200,
+        "amount_text": "$200M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGVpbEtoRGdkUUc3UG1ZUFBCMzEzUWxfMnpGaXJYWklNNExTNU1KcFA1b2FrbGJhVlJncjVtM2pCdWQ4dllhU3NyYW5tdVFPRl82VDIxb2t1cC1Gdk1iUVFUN1hIUHZ0bUx5emFCMndBQ21ha095bWpkWlFrYzU0MmJnN2hxSTQ0WC14RWRieWNsSElZaTVQZWkyajhWMVJiQzFwMnhULU5ZOE1wTkE?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 34,
+        "sector": "ai",
+        "company": "Maimai Technology",
+        "what": "Vertical AI models for farming",
+        "round": "Funding",
+        "amount_usd_m": 33.6,
+        "amount_text": "$33.6M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHVPenhJbTVoOXZlWDlUOTJ4SS1sQm5ZUmNwZ1Jzc1NRYURObU5TN1d6UXhMRVl3RVEwcmpHNDRFR3dzbFk5ZEdJRGZNZW9xMzRCNWdlcktBWGQzOGtZSThSRzBIUEtZRUFMckd5X0VTYm52WW50NzRJanF1ZUxLWDBCZkNPSDZON2fSAYoBQVVfeXFMUDB1T3p4SW01aDl2ZVg5VDkyeEktbEJuWVJjcGdSc3NTUWFETm1OUzdXelF4TEVZd0VRMHJqRzQ0RUd3c2xZOWRHSURmTWVvcTM0QjVnZXJLQVhkMzhrWUk4UkcwSFBLWUVBTHJHeV9FU2JudlludDc0SWpxdWVMS1gwQmZDT0g2Tjdn?oc=5",
+        "source": "Ventureburn"
+      },
+      {
+        "i": 30,
+        "sector": "ai",
+        "company": "Plastic Labs",
+        "what": "Memory and reasoning for AI agents",
+        "round": "Funding",
+        "amount_usd_m": 10,
+        "amount_text": "$10M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://www.alleywatch.com/2026/12/plastic-labs-ai-agent-memory-continual-learning-honcho-infrastructure-vineeth-voruganti/",
+        "source": "AlleyWatch"
+      },
+      {
+        "i": 31,
+        "sector": "robotics",
+        "company": "Sourcerer",
+        "what": "Autonomous supply chain software",
+        "round": "Seed",
+        "amount_usd_m": 5.8,
+        "amount_text": "$5.8M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmgxcGthWlZ5bjRBWUZVaUhEVFRvaC1ndjI2V2N5Zmc5ZW9SRDJBNjB4MDVEaXpGcDh4V0RubmdBM1JuMzdqWFI4OUNUNTlXYkN1LXhKNXdGaUxLOEptckJlRy0tamkwRlZmNWdGZUFGNnY5czRpSjJia0lzcGEtemowY1N1bEpYZjQ5SVRzeHppdFNYMDFMNUd0VUpSVE5lWFhxb0ZYV043MEhwdlVwaXVsZmc2dDZTMHVGLUFB?oc=5",
+        "source": "StreetInsider"
+      },
+      {
+        "i": 33,
+        "sector": "ai",
+        "company": "Agmo",
+        "what": "Agtech SeamOS software",
+        "round": "Series A",
+        "amount_usd_m": 3,
+        "amount_text": "~$3M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Zm43Y1NUQjNXZ3JVRk5LWTJiZzQ2NHEtd3kyNTk3VWdIRmIta25aUThXR2piYUw2NGFKXzRzTkt0QUhleFhUbXlkUEVac25HMlNJ?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 40,
+        "sector": "ai",
+        "company": "Lyrie.ai",
+        "what": "Autonomous AI agents",
+        "round": "Pre-Seed",
+        "amount_usd_m": 2,
+        "amount_text": "$2M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTkxdnBEbEtESEdNZ3ZpejEydVByMGFISktnTnlpZk1BRjVHblBMSXktVTlNOWVselpPb2pMc3BSQ1BwT3NPMDJ3S2ItR1NrcUpCaDBJNTVlR2JKbE85X2F2WkFaZjBqZDRIbXpJZWhtNVVJOFBKWnY5YVFwRUZyNzBKV1lzUTZaa2tkdmhHdTJDOFFyUkFwNg?oc=5",
+        "source": "Arageek"
+      },
+      {
+        "i": 35,
+        "sector": "robotics",
+        "company": "Epicure Robotics",
+        "what": "Robotic kiosks",
+        "round": "Pre-Seed",
+        "amount_usd_m": 1,
+        "amount_text": "$1M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTNQTjRMM19qOWNySUg2Z0tvOFU2cDRKMFlkMDBYTy01WC10MXFPNmV6b09XLUxlWTVXQ214Y0VYcU1sYlNPSFc1Wm4yYVBFYUdnczlxUHprY2dkMXowUzlRZkktc1h2WXZLb3M4LVZaRE1lZkxLbjhmclhTZWI4T1dfaUZuMDQ?oc=5",
+        "source": "Know Startup"
+      },
+      {
+        "i": 32,
+        "sector": "robotics",
+        "company": "AidALL",
+        "what": "Physical AI safety robot tech",
+        "round": "Funding",
+        "amount_usd_m": 0.76,
+        "amount_text": "USD 760,000",
+        "lead": "MYSC",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYlJVZW5NQXgwWTZxeEZMM3FHSFpxN0FXR013NGZWQmpOU1FLbnFaVlJvWkJIWEdZbkVFcHpRa2VQM2pEa3ZLSXRWNFZidUNUMlA0?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 41,
+        "sector": "ai",
+        "company": "Jenz",
+        "what": "AI startup",
+        "round": "Funding",
+        "amount_usd_m": 0.72,
+        "amount_text": "€630K (~$0.7M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rekJQXzdVNE03SDNEeVRGQmdEX0drYW9LZ0VvNnlLaVlVR2FqN3lLXzhfdWtiUkE0T3dSVEdJVjZKVWNBak9qSnlHQ3BRRVUwaGJJOVJxRdIBV0FVX3lxTE5rekJQXzdVNE03SDNEeVRGQmdEX0drYW9LZ0VvNnlLaVlVR2FqN3lLXzhfdWtiUkE0T3dSVEdJVjZKVWNBak9qSnlHQ3BRRVUwaGJJOVJxRQ?oc=5",
+        "source": "ArcticStartup"
+      },
+      {
+        "i": 24,
+        "sector": "robotics",
+        "company": "Oak Deer Robotics",
+        "what": "Robotics company",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "RMB400M+",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGxTMXYzZHlWdE1xb0VXR01SM2R6bzZYeEkteFc1LUEwNmtSZDMzYVdrdEIxR3F6Mnh1NDlOLS1nY2tvUnp3aVQ0MFdhZWJxRWxCd050NEdSSWNNUTBYVGgzamRtQVA5S3JJZ3hmTS1KY3RnMEI3bFQxMWZNZnYtX0Y4bmVzZw?oc=5",
+        "source": "AASTOCKS.com"
+      },
+      {
+        "i": 27,
+        "sector": "robotics",
+        "company": "MirroS",
+        "what": "Physical AI startup",
+        "round": "Angel+",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmRiSzVXb2Z1LXlNSUVsOHU3RFlQajBERXB6RWZxaFZ0MWVGYXRoWW1XdWx6dk54YWZsblB4c1BoQ0NUcXpaalc0a2tQUDhhRDQtczYxZ1RkU1IxbTh3aWN0OFIzWWV1WnJTY19xbXFzTTVHNUdxSjkySHdaV1VTS3ZBWTVmZ2ljZHNLajZkc2VnZ0tCdDZxTEtpb0M?oc=5",
+        "source": "AI Funding Tracker"
+      },
+      {
+        "i": 37,
+        "sector": "ai",
+        "company": "Anruiji",
+        "what": "Oncology patient AI agent",
+        "round": "Seed",
+        "amount_usd_m": null,
+        "amount_text": "Millions of yuan",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUx3VzdaSDJFTEVuT2MzVm9JZ1JtTXpSNURqbFd1Vl9MbUExZ2RLbC1iOGM4VGNBWEI4M2Z2X2Z4bTRpV295LXplUFhzSDgyX2w3dGQ5YVRYMlFLdU1makMzTHRHVnVOcTlsdjVmTFh1b3V2QVJuWUpRbHE2QkFMaWthdFVOTWhHYUxJeUdOaU9SWVJQM3p6QndPUXllcmtUUUNF?oc=5",
+        "source": "Dealroom"
+      }
+    ],
+    "totalUsdM": 2917
+  },
+  "playground": [
+    {
+      "headline": "Microwave Oven Parts Repurposed Into DIY Drone Blaster",
+      "body": "Tech Ingredients salvaged magnetrons from microwave ovens and mounted them with a 3D printed PETG corrective lens to focus the beam. They tested the rig on consumer drones after building panels that show where the microwaves land.",
+      "why": "It makes directed energy experiments feel surprisingly accessible, even if the safety warnings mean you should just watch.",
+      "maker": "Tech Ingredients",
+      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Waterproof Cyberdeck Built Out of Windows 11 Frustration",
+      "body": "Frustrated with Windows 11, Peter Sripol built a waterproof Linux cyberdeck. Details on the build are sparse, but it joins the proud DIY tradition of making a computer exactly the way you want it.",
+      "why": "It shows people are still willing to build their own hardware just to get a computing experience they enjoy.",
+      "maker": "Peter Sripol",
+      "url": "https://www.hackster.io/news/worried-about-a-soggy-computer-check-out-peter-sripol-s-waterproof-cyberdeck-6f338c5b2c59",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Cosmic Ray Ornament Rings a Bell for Every Muon",
+      "body": "Sean Hodgins built a Christmas ornament that rings a bell whenever a muon passes through it. Two scintillators stacked 15 mm apart detect the particle, and a custom board with silicon photomultipliers triggers a servo that rings the bell.",
+      "why": "It turns invisible cosmic particles into a tiny holiday moment, showing how specialized physics gear can shrink into something you hang on a tree.",
+      "maker": "Sean Hodgins",
+      "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "brief",
+        "n": 3,
+        "label": "AI speeds fab investigations, engineers find root cause"
+      },
+      "b": {
+        "kind": "story",
+        "n": 3,
+        "label": "XPeng plans IRON humanoid production for 2027"
+      },
+      "headline": "Record egocentric video of Indian technicians diagnosing equipment faults, and sell it as data on how people find what broke",
+      "body": "The fab brief shows that AI can collect clues about a factory fault quickly, but the final call on the cause still rests with human engineers. Most robot training data shows hands doing a task. Almost none shows a person checking, testing and ruling out causes. As XPeng and others move toward mass production of humanoids in 2027, their robots will need to recover when something goes wrong, so first-person footage of Indian maintenance technicians fixing jammed machines, with their spoken reasoning and the confirmed root cause attached, fills a real gap.",
+      "who_pays": "Humanoid makers preparing factory rollouts, such as XPeng, Figure and NEURA Robotics, plus industrial AI firms building maintenance assistants.",
+      "data_needed": "Stereo head-camera video of technicians at electronics, auto-parts and packaging plants troubleshooting real faults, each paired with the maintenance ticket and the cause they confirmed.",
+      "why_fail": "Factories may refuse to allow filming during breakdowns, because faults expose downtime and process secrets they treat as confidential."
+    },
+    "contrarian": {
+      "story_n": 2,
+      "consensus": "Ten robotics rounds above one billion dollars show that robotics is scaling and that demand for training data will keep rising with it.",
+      "against": [
+        "Several of the ten, such as Waymo and Zipline, are self-driving cars and delivery drones. These collect their own sensor data from their own fleets, so their money does not flow to outside data vendors.",
+        "Very large rounds often pay for computing power and factories more than for data. Rising chip prices, such as the reported 10 percent TSMC increase, could squeeze data budgets first.",
+        "Big rounds can show investors crowding into a few leaders rather than broad demand. If even one of those leaders stumbles, the whole field could pull back on spending."
+      ],
+      "bets_otherwise": "Companies running their own robot fleets, such as Serve Robotics and Waymo, bet that data from deployed machines beats data bought from vendors. Simulation-focused players backed by Nvidia bet that synthetic data will cover much of the gap.",
+      "settle_it": "Disclosed spending on outside human-video and teleoperation data by the billion-dollar robotics firms over the next 18 months, compared with their spending on computing."
+    }
+  },
+  "cost": {
+    "usd": 0.0711,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 4,
+        "inTokens": 28608,
+        "outTokens": 7766,
+        "cost": 0.0067,
+        "models": {
+          "anthropic/claude-haiku-5.5": 4
+        }
+      },
+      "write": {
+        "calls": 5,
+        "inTokens": 7701,
+        "outTokens": 2447,
+        "cost": 0.0152,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 5
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 6032,
+        "outTokens": 631,
+        "cost": 0.0105,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 3093,
+        "outTokens": 407,
+        "cost": 0.0055,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 3520,
+        "outTokens": 3134,
+        "cost": 0.0019,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1240,
+        "outTokens": 373,
+        "cost": 0.0014,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 3105,
+        "outTokens": 872,
+        "cost": 0.0299,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 245,
+    "unique": 184,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2026-12-30T00:16:26.230Z"
+}
