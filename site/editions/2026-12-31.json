@@ -1,0 +1,702 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "sunday": false,
+  "number": 64,
+  "paper": "The Morning Servo",
+  "readMinutes": 10,
+  "stories": [
+    {
+      "id": "883c147296",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "1X ships first NEO humanoid robots to US homes",
+      "takeaway": "Norwegian firm 1X has started delivering its NEO humanoid to friends and family in the US. The robot now works on its own, without remote operators, as the company tests it before wider sales.",
+      "deck": "Developers are next in line, from 2027, with no date yet for general household sales.",
+      "body": [
+        "Norwegian robotics company 1X has begun delivering its NEO humanoid robots to the first customers in the United States. The first units went to friends and family of employees in the San Francisco Bay Area. Los Angeles is the next delivery area.",
+        "The company said NEO now operates autonomously, without remote human control. It can enter unfamiliar spaces, map them, identify people and objects, navigate, and attempt tasks from user commands. Previously, the robot relied partly on remote operators in what 1X called Expert Mode.",
+        "1X is rolling out deliveries in three phases. Friends and family with pre-orders come first. Developers who want to build applications and do research get units from 2027. General household sales have no announced date. Deliveries will prioritise people near an active service centre."
+      ],
+      "why": "This is an early sign that a humanoid robot maker believes it can run in real homes without a person supervising each action. If that holds, it points to rising demand for varied home manipulation data: opening doors, picking up objects, and handling household items.",
+      "hard": "The company has not shown independent evidence that NEO can reliably do useful household work on its own outside a small, early test group.",
+      "terms": [
+        {
+          "term": "Humanoid robot",
+          "meaning": "A robot with a roughly human-like body, including a head, torso, arms and legs, built to work in human spaces."
+        },
+        {
+          "term": "Onboard computing",
+          "meaning": "Processing done on the robot itself rather than on a separate computer or by a remote person."
+        },
+        {
+          "term": "Software development kit",
+          "meaning": "A set of tools that lets outside developers build and test their own applications for a product."
+        },
+        {
+          "term": "World Model",
+          "meaning": "A system that helps a robot build and use an internal picture of its surroundings to plan movement."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Humanoid robots",
+          "Home robotics"
+        ],
+        "task": [
+          "Home manipulation",
+          "Autonomous navigation"
+        ]
+      },
+      "score": 7,
+      "sources": [
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027"
+        }
+      ]
+    },
+    {
+      "id": "e015b7a4c7",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Anyware Robotics claims system turns most robot demos into reliable industrial work",
+      "takeaway": "Anyware Robotics says its combination of a foundation model, a memory system, and Pixmo robots can turn a high share of working demos into dependable industrial labor. The claim is that reliability reaches 99.9 percent.",
+      "deck": "The company pairs general-purpose AI with a memory layer and its Pixmo robot arms for warehouse work.",
+      "body": [
+        "Anyware Robotics says it has a deployment method for physical AI that makes robot demos more likely to become real industrial labor. The company pairs foundation models, which are large AI systems trained on broad data, with a memory system called Instinct and its Pixmo robots.",
+        "The central claim is that about 90 percent of AI robot demos can be turned into reliable industrial work. Anyware Robotics says its approach brings reliability to roughly 99.9 percent.",
+        "The report did not include details on which tasks, sectors, or customers were involved, or how the reliability figure was measured."
+      ],
+      "why": "If the claim holds, it points to a maturing market for robot foundation models and to the kind of physical tasks where training data and deployment support will be needed next.",
+      "hard": "The source is a short summary without independent testing details, customer names, or explanation of how the 99.9 percent reliability figure is calculated.",
+      "terms": [],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Warehousing and logistics"
+        ],
+        "task": [
+          "Robot deployment",
+          "Manipulation"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckZFR3ZQTXhlSlNTdXp0Yzc5U1hhb2czTEIzT1hCZ3NxY3l0YUxOMnZMc3J3dklrakowUktzQ0ltTDRweENvMVpHcWtmYVRjZkt0QTh4Q1ZyaFRKMTVRVjl0OVJiRU1XZno4WWRHcFozSzFoSDNQampjTWhqZXRYQ19ReDZPRG5IaXlXQUM5MjA4amowQnlwMHgwaFAwaVB0LURLcFdpWHhfb1EtMmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cbb9f8e25f",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "FBI investigates hack that stole Google Gemini AI model code",
+      "takeaway": "Hackers broke into a Google cloud testing environment in December and took copies of code from two Gemini AI models. Google says customer data and training data were not accessed, but what exactly was taken is still unclear.",
+      "deck": "The breach happened on December 24 and 25, and Google has not confirmed whether model weights were taken.",
+      "body": [
+        "The FBI is investigating a cyberattack on Google that let hackers steal code from two Gemini AI models called Gemini 4 Hydrogen and Carbon. The Financial Times reported the investigation, citing a person familiar with the matter. Google is cooperating with the agency.",
+        "The intrusion happened on December 24 and 25 in a standalone cloud testing environment, Google said. An attacker used employee credentials to exploit a vulnerability and obtain copies of code. Google said its security teams then blocked the attacker's access to that environment.",
+        "Google said there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. But online speculation has focused on whether model weights were stolen. Weights are the numerical parameters that determine how an AI model produces its outputs, and they would be highly valuable if taken."
+      ],
+      "why": "The uncertainty about whether model weights were stolen matters for anyone tracking the security of AI systems. A leak of weights could let others copy or probe a model in ways that stolen source code alone would not allow.",
+      "hard": "Google has not confirmed exactly what was taken, so the real severity of the breach is still unknown.",
+      "terms": [
+        {
+          "term": "Model weights",
+          "meaning": "The numerical values inside an AI model that determine how it responds to an input."
+        },
+        {
+          "term": "Exfiltrate",
+          "meaning": "To secretly copy data out of a system that you are not supposed to remove it from."
+        },
+        {
+          "term": "SEC filing",
+          "meaning": "A formal document a public company submits to the US Securities and Exchange Commission about material events."
+        },
+        {
+          "term": "Cloud testing environment",
+          "meaning": "A separate, isolated online workspace where a company tries out software before full release."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI",
+          "Cybersecurity"
+        ],
+        "task": [
+          "Security incident response",
+          "Model protection"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ]
+    },
+    {
+      "id": "14b2d58091",
+      "section": "ai",
+      "kicker": "AI",
+      "headline": "Nvidia-backed cloud firms face a financing squeeze as the chipmaker pulls back",
+      "takeaway": "Companies that rent out Nvidia chips are heavily indebted and depend on Nvidia's backing to keep building data centers. Nvidia is now tightening that support, which could make it harder and more expensive for AI companies to rent the computing power they need.",
+      "deck": "Nvidia has funded, supplied and rescued these firms — and may now compete with them.",
+      "body": [
+        "Nvidia has spent years propping up a group of companies known as neoclouds, which buy its chips and rent out the computing power. Nvidia invested in firms such as CoreWeave, Crusoe, Lambda and Nebius. It was also CoreWeave's fourth-biggest customer at the time of that company's IPO, and it stepped in to rescue the listing when it risked failing. Some of these firms rent chips right back to Nvidia.",
+        "That support created competition for Amazon, Microsoft, Google and Meta, making it harder for those giants to demand discounts or corner the chip market. But the model depends on heavy borrowing. CoreWeave's debt more than tripled in a year, and it recently raised $3 billion in equity after analysts estimated it would burn more than $27 billion in cash next year alone. Lenders are getting nervous about financing more data center construction.",
+        "The pressure on Nvidia is also changing. Jensen Huang was briefly ousted as CEO this year amid a scandal involving a neocloud that may have helped send chips to China. Nvidia's interim leadership signaled that promises to buy unused compute from neoclouds could be voided if construction slipped. A new chief compliance officer is likely to make deals slower and more formal. Nvidia has said it will now rent chips directly to some customers, making it a competitor to the firms it once backed."
+      ],
+      "why": "If neoclouds struggle to finance new data centers, AI labs such as OpenAI and Anthropic could find it harder to rent the computing power they need to train models. That delay could slow the rollout of new AI systems and shift more demand toward whoever still has spare capacity.",
+      "hard": "It is unclear whether the older Nvidia chips that neoclouds use as loan collateral will hold their value as newer chips arrive and AI companies learn to do the same work with less hardware.",
+      "terms": [
+        {
+          "term": "Neoclouds",
+          "meaning": "Companies that buy large numbers of AI chips and rent out the computing power to other businesses that develop or run AI models."
+        },
+        {
+          "term": "Hyperscalers",
+          "meaning": "The largest cloud computing providers, such as Amazon, Microsoft, Google and Meta, which operate huge data centers and buy enormous numbers of chips."
+        },
+        {
+          "term": "GPU-backed loans",
+          "meaning": "Loans where the borrower uses graphics processing units, the chips used for AI computing, as collateral. The lender can seize the chips if the loan is not repaid."
+        },
+        {
+          "term": "Compute",
+          "meaning": "The processing power needed to train or run an AI model, usually rented by the hour or by usage."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "AI infrastructure",
+          "Cloud computing"
+        ],
+        "task": [
+          "Data center financing",
+          "AI compute supply"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "A general AI agent can steer a surgical robot through suturing without task-specific training",
+      "what": "Researchers gave a general-purpose AI model control of a simulated surgical robot and asked it to complete a full needle pass in suturing: picking up the needle, pushing it through both sides of a wound, and pulling it out. The model was not trained on this task, but received written instructions and learned from past failures during development. On 12 new test scenes, with one attempt each, it completed all 12 steps on 9 scenes and carried out a clean, safety-compliant pass on 6 scenes (50%).",
+      "why": "It suggests that general AI agents may one day take on surgical subtasks without needing a bespoke skill for each procedure, potentially reducing the cost of programming surgical robots.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.46256",
+      "source": "arXiv cs.RO",
+      "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training"
+    },
+    {
+      "headline": "Removing idle robot frames during data cleanup can erase crucial gripper skills",
+      "what": "When robot demonstration videos are cleaned up, motionless frames are often cut to save space. The researchers found this can remove the exact moments when the robot closes or opens its gripper. In stacking and pouring data, nearly half of gripper events were cut or dropped under one rule. Robots trained on the trimmed data later opened or closed the gripper far less often: pouring closes dropped from 97% to 45%, and stacking releases dropped from 95% to 53%.",
+      "why": "It points to a practical, fixable mistake in robot training pipelines that can silently make a robot much worse at grasping, and provides an audit to catch it before training.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.46019",
+      "source": "arXiv cs.RO",
+      "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning"
+    },
+    {
+      "headline": "Robots can learn to track human motion on one GPU in under two hours",
+      "what": "Researchers trained a humanoid robot to mimic a motion library of 129,000 clips in 1.5 hours on a single graphics processor. The system completed 99.97% of clips without falling, with less than a centimeter of average local error, and worked on unseen actors and a physical Unitree G1 robot without further fine-tuning on real hardware.",
+      "why": "It dramatically reduces the computing cost and time needed to teach humanoid robots a wide range of movements, making general-purpose motion skills more accessible.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.45543",
+      "source": "arXiv cs.RO",
+      "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL"
+    },
+    {
+      "headline": "Robots can share one action language across arms, hands, legs and grippers",
+      "what": "Researchers built a common vocabulary for robot actions that works across different bodies: arms, multi-fingered hands, mobile bases, four-legged robots and humanoids. Software trained on one robot body transferred to three different robots without retraining, achieving 57.92% average success on a suite of 50 manipulation tasks.",
+      "why": "It could reduce the costly per-robot adaptation now needed when moving learned skills between machines, and lets improvements to the physical control layer benefit many robots at once.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.45982",
+      "source": "arXiv cs.RO",
+      "title": "One Action Protocol for All Robots"
+    },
+    {
+      "headline": "Language models can directly write a robot's control program, skipping standard training",
+      "what": "Researchers asked large language models to design a robot's control network and set its internal values directly, using trial and error rather than the usual training process. On a suite of 40 manipulation tasks, these written-from-scratch controllers achieved average success rates of 91.60% for one type and 94.25% for another, using a single set of fixed settings across all tasks.",
+      "why": "It suggests a route to building robot skills without the usual large datasets and computing power, which could make custom robot behaviours much cheaper to produce.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.45610",
+      "source": "arXiv cs.RO",
+      "title": "Can Large Language Models Directly Construct Neural Robot Policies?"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Self-driving startup Minus Zero shuts down after five years",
+      "what": "Bengaluru-based Minus Zero is closing after about five years. It had raised roughly $3 million and built a team of around 20 people. The founders said the cost of full Level 4 autonomy, an unclear business model, and technology tuned too tightly to Indian roads made the business unsustainable.",
+      "why": "Its wind-down shows how hard it is for Indian deep-tech startups working on physical AI to reach paying customers before running out of money.",
+      "who": "Minus Zero",
+      "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+      "source": "Inc42",
+      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More"
+    },
+    {
+      "headline": "Dvar AI raising maiden $6 million round led by General Catalyst",
+      "what": "Bengaluru-based Dvar AI is raising $6 million in a pre-seed round co-led by General Catalyst and Picus Capital, with QED Investors participating. The company helps enterprises evaluate, fine-tune and deploy AI models through a single interface.",
+      "why": "It adds to growing investor interest in India's AI infrastructure startups, which help businesses run models without building their own systems.",
+      "who": "Dvar AI",
+      "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+      "source": "Entrackr",
+      "title": "Update: Dvar AI set to raise maiden $6 Mn round co-led by General Catalyst and Picus Capital"
+    },
+    {
+      "headline": "AI overtakes fintech as investor focus shifts in 2026 startup funding",
+      "what": "Indian startups raised $12.9 billion in 2026, roughly flat from $13 billion in 2025. AI cloud firm Neysa raised the year's largest round at $1.2 billion, while fintech major CRED raised $900 million.",
+      "why": "The data shows AI moving to the centre of Indian startup funding, with large rounds going to companies building AI infrastructure and services.",
+      "who": "Entrackr",
+      "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+      "source": "Entrackr",
+      "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21"
+    },
+    {
+      "headline": "Indian defence startups work on connecting AI systems across battlefield",
+      "what": "Homegrown defence AI startups are building platforms to link drones, radars and intelligence tools. Neuralix AI has developed a common AI services platform, EKAM, for the Indian Army's secure network.",
+      "why": "Connecting separate AI systems matters for Indian defence modernisation, but the harder problem is making standalone deployments work together at scale.",
+      "who": "Neuralix AI",
+      "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+      "source": "Inc42",
+      "title": "India’s Defence AI And The Missing Link"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "ByteDance tests SeedWorld robot training on real hardware",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KVGpDLWMwTzZ2UTFqUDFYcVBYU0tYNWNBZlE5SnhVUWRjNWdQRHBNMDRfYVdzaE9JblBoZEVralRrUmJsdHZRRl9feEQ2d0VubERaVGdtZWZUZkVMbVlhT0txenU3TUtCaFJMc1JrNHhfYjNvSTltUXRCLThlZw?oc=5",
+      "source": "CEO Economy"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Robotic lab sets up and runs optics experiments on demand",
+      "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+      "source": "Robohub"
+    },
+    {
+      "kicker": "AI",
+      "headline": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "From Alzheimer’s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups",
+      "url": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "India",
+      "headline": "Rigetti Installs 108-Qubit Quantum Computer at C-DAC in Bengaluru",
+      "url": "https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTRfSi1OSFJnaHI1MVJ6Wms4Z21GcTYtSnNWRTl3QkNLUGpYNzBhSVlDMEVvdGhkTzMwVFc1MmJkMTZ6TTZfX1d5emZlV2kwU2NjUnU2b3ZLWFBqeFZDNWFVUjM4VGEtZXFXUUsxQnZJa0didk8yOXIzNUJRdlE2TWEtQ2tfUVNheXQ1MEhCckxfLUhT?oc=5",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "Indian AI startups (aggregate)",
+        "what": "Indian AI startups aggregate funding",
+        "round": "Funding",
+        "amount_usd_m": 1700,
+        "amount_text": "$1.7B",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+        "source": "Analytics India Magazine"
+      },
+      {
+        "i": 13,
+        "sector": "robotics",
+        "company": "Ant Group robotics firm",
+        "what": "Robotics and embodied AI firm",
+        "round": "Funding",
+        "amount_usd_m": 900,
+        "amount_text": "$900M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2pWRnVOc1VBYzI1VzFVSlY0Vjg4RlNQTWgtXzJXMkFYb05tLUJDTE8zSlBVM0Q2X0h5all5cnF0V0pSMThsdnVhOS1PQWJ5NjF6ZVFpVVB6eWFxYVl1NmxUQl9zd2RWY0Y4WnM3d09nVVhuU3R0U2thSUJueW8ySTNILWUtN0gzWHRZcEthMVZjbTN2cWJtZ3pHSGRYZ3BLN3pRU0dQSmt1c0h6QXh2RjJubHdNSlJ0MmpjNTlqZnpJeF9LbjliYVJIcTdRNjBFNzExZDV3?oc=5",
+        "source": "Tech Times"
+      },
+      {
+        "i": 7,
+        "sector": "ai",
+        "company": "Exa",
+        "what": "AI search for agents",
+        "round": "Funding",
+        "amount_usd_m": 500,
+        "amount_text": "$500M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWhrUlFpTzZUMlBrOVVPNjFESHdHUDFWeFdGdFpaSWtVN3c5VFNVWUc0eWt4Rldublo3MmRneHpDM3pzbDFMeEFzRTkwNFROTlpROWhGMlEzR1paMGtPeURkR2JRSENjclBMbHRBajRsWHVuZmpobjlZdEZ1LV9ta0RHbzREdFdacHduMGVVSVdFVC04ZmZ6ZlA4RTlSWG9XWWc?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 19,
+        "sector": "deeptech",
+        "company": "Indian space startups (aggregate)",
+        "what": "Indian space startups aggregate funding",
+        "round": "Funding",
+        "amount_usd_m": 350,
+        "amount_text": "$350M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://analyticsindiamag.com/ai-news/indian-space-startups-draw-350-mn-in-2026-as-sector-enters-commercial-phase",
+        "source": "Analytics India Magazine"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Pudu Robotics",
+        "what": "Service and commercial robots maker",
+        "round": "Funding",
+        "amount_usd_m": 150,
+        "amount_text": "$150M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2RsY0Fha2RIaFZpVUV0UGpZNm1ObEU3SU9mTGlQc2lCX3JTRXNSN3Y2SndjbTZma3c4dmV1SHRLZG5JYmdlczVSbVducmtvZlJHOUpmd2RnSjdtVExLcm02QlJCRnlNX3dUTGhfc1NZQXk4elFqYWhxODhpaGtJQWtvOXhkQUZ4SGdwY2lxcnpWQQ?oc=5",
+        "source": "Briefs Finance"
+      },
+      {
+        "i": 16,
+        "sector": "robotics",
+        "company": "Foundry Robotics",
+        "what": "Autonomous manufacturing robotics",
+        "round": "Debt",
+        "amount_usd_m": 40,
+        "amount_text": "$40M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkpjNGFUdUNHM1hPVzNxNVRiTzl3c2YzeGNrcERuX053RHpSTWUwOHhIWmZkdlppeVlScTNpOFlUd2FJcGhqVzJJbHgxSmF3dEJDNmRGQm52d2UzUHZVbVhBR0NGNlFfdTJNdS1ZanRCTkhyR3oybGNrdGg4WnNxaEM5TmRTRndJY2VQd2xlZ09mNHVsSkRveHZNYldfTDhRcFQ3OWp2NkZhZDJLZnRYSFVkN1ZHU2I4bHhYS09QSlFfOTYtblpTWEJpQzY1LWR6Vm1HRVZGcHo1Yy1DTmc?oc=5",
+        "source": "Robotics & Automation News"
+      },
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "Rerun",
+        "what": "Robotics data platform",
+        "round": "Series A",
+        "amount_usd_m": 36,
+        "amount_text": "$36M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVoxUmdKSlZIT1hqeW1xX3dtWmNrM2tfeGxkM2pEMkNsR3FpNm96S2VMMGRwVlBCV0NnQjFISy1CRkFCVU9XQThxOW5rbTFxNDM1TnNWbExTZXhUS2lQUmNja255VkRSMjZRRm1wMkVsR0pKNzJqNC1UdWxFQk8tOGpLUEhjVzM2anZoNjRhOTBDSDBtQjNJ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 14,
+        "sector": "robotics",
+        "company": "Simbe Robotics",
+        "what": "Retail inventory robots maker",
+        "round": "Series A",
+        "amount_usd_m": 26,
+        "amount_text": "$26M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa0wybEdEOExRMEg2Y1FnaGJ1cmlQX201bWhLLXhZUE90WmJBMVFiUVJ3U05IMUVSd3pnUFhnc1Nna243eVRZZzNnb1FkVjNNRnA4aU1CdU9idUFYZ20tdjYtV2FLRXBORFEwNGJnSjN1ODJ6c1hQcVd4U0F5LVprN1lRbw?oc=5",
+        "source": "The Robot Report"
+      },
+      {
+        "i": 21,
+        "sector": "robotics",
+        "company": "Orbital Gridworks",
+        "what": "Power technology company stake",
+        "round": "Acquisition",
+        "amount_usd_m": 20,
+        "amount_text": "$20M",
+        "lead": "Micropolis Robotics",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX2QycHRyWmVCSlRDa2xTWVpEOTM4OHBRYWRNak1yUE8teGEtenozaWR2eW56YW5ZYmxwOVpWY3ZubGI3WUY4VHVSMF94YmpKb1lwbFZod1RNVk1hTy1lSnlpS2RoUXJGNDVpSElrUEJ1cmdmblpjQkYtT1VzNW9PZ2FLVWNsVDU3enhhbE9qU3U0bHlGVzZZcTBPY252am85UEpZaG9RbjhXTndaLVlaNGpiWGFybVM5b3ZfZTd1ODBpWlh3ZUg0UUVHTjhkQnVxUVhPNVM0RGJHRzlaRnVFZk5waXpnLW8yc0RvakhmcXktVWkySjVIaGx2SS1hb3NjVjRTSjF0SDU?oc=5",
+        "source": "Business Upturn"
+      },
+      {
+        "i": 15,
+        "sector": "robotics",
+        "company": "Storm Intelligence",
+        "what": "AI massage robotics platform",
+        "round": "Funding",
+        "amount_usd_m": 15,
+        "amount_text": "$15M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41M2tZZWNKNTZJR1R1Z24zNVM1VXkxdHlKMFpOcTRwbEpqSzh4YzlxaUhtSnVJSGFKU3k3WEFldFVzMC0yY25DWTl6X3dBVHc0WlJraFdQUmhWMWpCMDdDdHliQzBRSUFxUzhVRTZOVTUybzdZZGxnQXk3MTnSAXxBVV95cUxONTNrWWVjSjU2SUdUdWduMzVTNVV5MXR5SjBaTnE0cGxKaks4eGM5cWlIbUp1SUhhSlN5N1hBZXRVczAtMmNuQ1k5el93QVR3NFpSa2hXUFJoVjFqQjA3Q3R5YkMwUUlBcVM4VUU2TlU1Mm83WWRsZ0F5NzE5?oc=5",
+        "source": "Ventureburn"
+      },
+      {
+        "i": 23,
+        "sector": "ai",
+        "company": "Seoul National University startups portfolio",
+        "what": "Startup investment portfolio",
+        "round": "Funding",
+        "amount_usd_m": 8.5,
+        "amount_text": "$8.5M",
+        "lead": "Tech holding firm",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85YVlnNTE3bVJUTHFlMnc3c241cUMyMHdpMjI3UWtDWkdmellrRXZmYmticXFIaktiTHhtZDdNNHpsT0xkQWtGcDFzWnR3V0piMWNr?oc=5",
+        "source": "Wowtale"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "Dvar AI",
+        "what": "AI infrastructure startup",
+        "round": "Pre-seed",
+        "amount_usd_m": 6,
+        "amount_text": "$6M",
+        "lead": "General Catalyst and Picus Capital",
+        "india": true,
+        "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
+        "source": "Entrackr"
+      },
+      {
+        "i": 10,
+        "sector": "robotics",
+        "company": "Pebblous",
+        "what": "Physical AI data platform",
+        "round": "Bridge",
+        "amount_usd_m": 2.4,
+        "amount_text": "$2.4M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa0kxUUtNRi1WeHRESUZkQ1lOS1VkbkxVT2lCLVBiLUplbzNHR09tM01BSUJuT0w0aGhzYmRJZUZ1bmJfVUhCQWZHSFliWGZIQmF4TFI1MHJCX3VaYTZIMmpHanFuNWV5a3IyNDQ0Nk5JbUlGYk5xRG51ekVhMmU4VXBqekVubzRvVjBram1tcHdvQQ?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 8,
+        "sector": "ai",
+        "company": "Lovable",
+        "what": "AI app builder platform",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Nvidia and Google",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0l6V0RxQ0l5aVdRU04yRG10c3NBYzhlbHh6Z0kyRUNoV3RXOWxVbENWektES3JFUnktMzVzUnM5blBsQUNGdElMTGZYZm92VzhmbmFhOGdkZDdYVDh2eWJtbmxUNUd3dmxUcG93ZkR4dlV4bGhadGV0M19QWkQxLVBzU2hrSzdQNnJF?oc=5",
+        "source": "TechRepublic"
+      },
+      {
+        "i": 9,
+        "sector": "ai",
+        "company": "Frontier AI company (South Korea)",
+        "what": "Frontier AI model developer",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "4.6 trillion won",
+        "lead": "South Korean government",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT3kxZ1cwc1BfS1NLYzVTaENRZDhPNjFwaE8weWIzVS1oUFJPSkNEZ05NdVdqWmU5bi12TlpBazVBXzI1QzQ0NFRqcFB1Nm1JS01NanVWak01NFh0UXZBVjBrek1MYWMwQjBFMGVmMnJ6SDVPOXFWSXVPckJZaFpJelN1alZIWUNuSkF6aFp2R2w4OHUyVGlv?oc=5",
+        "source": "MLQ.ai"
+      },
+      {
+        "i": 22,
+        "sector": "ai",
+        "company": "ai-omatic",
+        "what": "Hamburg AI startup",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "KSB",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXVUT0FoSGhJQ0RSUE1ETC1jNHBxMTdSdVprSFNqWmpaY3Zfd3BLeG4yUkEtV08xWmloU1lEdk1KQldPNGVmVzlsX2lvdnpKQTFUUXplU25wMG5zUzRLbXE3TnZUeU1GVFoyWW5tV3J0ZzUtSkEzamhlUnF4X05nRDlSYkJyQmd3WkJOd0NTbllneFJYMEVhVzFsTFFEUE1iRkY1LXpoUWlGN2tOUm1vRnFuZklqSlA3RVVJRUVSbC1jZ2xBMklFcDlXLVY3VkFfRW80LXBJT1ZwUjN3N2x5aW9qa3RxX2Z5S3p5Vg?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "Quantillium",
+        "what": "Autonomous financial intelligence AI",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Wand AI",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWEhscnFiRkxIUDRmb2hDNks3S2Q5WnhKWmZCNmd0MmFhN29MV1VPUjNLa2ludzRiREhSVzBIbVZKRk5yV3lJR2RDXzNNQnRHNFJuMmxuWFptSmh3QmNvV1h3d3B4TURxd3RObGl0SExqTTlQQzBiTVFjZVlfY2RCelhQcHEySG4zNDZkZG9OdmV2dXd1RjhLNlBmUktna0xVRy1laG5Id0tsRVRUMnRBTnJ5V21QYlNrbFNmV19VWk1pYXhqeGtROXA1c3o4VDNIRzdkWmZQNWFFeHIxSFFGT2piRG9JcXlyeUxyN29R?oc=5",
+        "source": "AiThority"
+      }
+    ],
+    "totalUsdM": 3754
+  },
+  "playground": [
+    {
+      "headline": "Bullet-shaped 3D-printed drone hits 451 mph world record",
+      "body": "An Australian engineer set a new drone speed record at 451 mph with a 3D-printed, bullet-shaped quadcopter. A drone pilot worked with Bambu Lab for printers and funding, then raced it to the top of the record books.",
+      "why": "It shows how fast 3D-printed airframes and hobby-grade parts can go when someone decides to make a drone shaped like a bullet.",
+      "maker": "Australian engineer and Bambu Lab",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPbjZhTlN5WDlJVGVwcVh6WDBFUFhKc0pPOW9rM09RXzVZT2RTNVJWUGswdnUzTVBtYWU3Zk96b0NEU0lsaElkVm1mSk5xQm9Fa3FNY3MzTjZsSmt1OFFPalZIdkk2QmYtaXZ5cXJRd1pMbGFUTVJlVFl0S2hqMnl4RzlHa3pVeUd5WkVuNzI4Vlg3VVRzYmlSYVdsZ0Uzc3A3TElucjV0Y3N3WTNhRldJSE00WmYyLThmS3RnVjNJSFlsTGFINXVFbnV1c0xTX24zLThZUi1fQlREY2R1N00zWVZRY0dZQi1yN3lRQlY3RFlyektBd1ZZUVd3SjFXb0xTSjlNY294OWk0QTF1b2VSbEpYRnRLRkxEZGlGZy1abldObXBNQmpsc3JFekJMLTZyMHZqcjB1c3lXYldaMkxRdUNlLTlULXRRU05pWUV5bzN5U2t5U2IwR3lab2xUUU1EdUttR3I1WUFDUURkYko1cVpMbEZibDhtNVZjU1pYYmJVZw?oc=5",
+      "source": "Tom's Hardware"
+    },
+    {
+      "headline": "Low-cost biped learns to walk happy, sad, or neutral",
+      "body": "Researchers trained a single policy to let a low-cost bipedal robot walk with happy, neutral, or sad styles. The style changes show up mainly in head posture and how actively the robot moves. It runs onboard and handles pushes and sensor noise.",
+      "why": "It hints at expressive robot movement becoming a built-in feature rather than a separate animation layer.",
+      "maker": "EmoLo research team",
+      "url": "https://arxiv.org/abs/2612.45594",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "A pile of matchboxes learned to play tic-tac-toe",
+      "body": "A pile of 304 matchboxes learned to play tic-tac-toe back in 1961. Each box held colored beads for legal moves, and winning games added more beads of the same color, gradually shaping better play.",
+      "why": "It is a reminder that learning machines can be made from almost anything, including matchboxes and beads.",
+      "maker": "Donald Michie and Roger Chambers",
+      "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Table hockey gets automatic ESPN-style commentary",
+      "body": "Simon Edwardsson built a system that generates live commentary for his kids' table hockey games. It watches the action and produces the kind of running commentary you would hear on a sports broadcast.",
+      "why": "It shows how AI commentary can make small real-world games feel like televised sports.",
+      "maker": "Simon Edwardsson",
+      "url": "https://www.hackster.io/news/automatically-generating-the-espn-treatment-for-table-hockey-games-58fa55dad271",
+      "source": "Hackster.io"
+    }
+  ],
+  "think": {
+    "collision": {
+      "a": {
+        "kind": "story",
+        "n": 2,
+        "label": "Anyware pairs robot AI with memory layer"
+      },
+      "b": {
+        "kind": "brief",
+        "n": 2,
+        "label": "Robotic lab runs optics experiments on demand"
+      },
+      "headline": "Record long, multi-day egocentric video of Indian lab technicians running repeat setups, sold as data for robot memory systems",
+      "body": "Anyware's pitch is that a memory layer, a store of what the robot did and saw before, turns shaky demos into dependable work. Its robots do warehouse tasks, but the same idea applies to labs, where the optics robot shows buyers want machines that set up experiments again and again. Following the same technicians in Indian testing and calibration labs across weeks would capture what single-clip datasets miss: how people recall where things were, fix setups that drifted, and reuse steps from yesterday.",
+      "who_pays": "Robot foundation model teams building memory or long-horizon features, plus lab-automation firms that need to show reliability over many runs.",
+      "data_needed": "Stereo egocentric video of the same workers and benches over several weeks, with logs linking each session to earlier ones and notes on equipment state at start and end.",
+      "why_fail": "Labs may refuse repeated filming because of client confidentiality, and buyers may not yet know how to train on linked multi-week footage."
+    },
+    "contrarian": {
+      "story_n": 1,
+      "consensus": "1X shipping NEO to US homes shows humanoids are ready to work unsupervised in houses and will soon need huge volumes of home data.",
+      "against": [
+        "The first units are a small, hand-picked batch, and 1X has said remote human operators can step in, so this may be closer to a supervised pilot than true autonomy.",
+        "General sales have no date and developers come only from 2027, which suggests the hardware and software are not yet reliable or cheap enough for normal homes.",
+        "Paying customers for humanoids are mostly factories and warehouses, so near-term data demand may stay industrial while home data stays a niche research purchase."
+      ],
+      "bets_otherwise": "Anyware Robotics, and industrial-first humanoid and arm makers such as Agility Robotics and Figure's factory deployments, are betting that structured commercial sites come well before homes.",
+      "settle_it": "Published figures on how many NEO tasks in homes finish without a remote operator, tracked over six to twelve months, would settle it."
+    }
+  },
+  "cost": {
+    "usd": 0.071,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 4,
+        "inTokens": 28521,
+        "outTokens": 7262,
+        "cost": 0.0065,
+        "models": {
+          "anthropic/claude-haiku-5.5": 4
+        }
+      },
+      "write": {
+        "calls": 4,
+        "inTokens": 6805,
+        "outTokens": 2153,
+        "cost": 0.0132,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 4
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 6229,
+        "outTokens": 836,
+        "cost": 0.0115,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 4617,
+        "outTokens": 518,
+        "cost": 0.0059,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 2721,
+        "outTokens": 1636,
+        "cost": 0.0011,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 3038,
+        "outTokens": 493,
+        "cost": 0.006,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "think": {
+        "calls": 1,
+        "inTokens": 2812,
+        "outTokens": 780,
+        "cost": 0.0268,
+        "models": {
+          "anthropic/claude-opus-5.5": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 205,
+    "unique": 172,
+    "feeds": 29,
+    "failedFeeds": [
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA"
+    ]
+  },
+  "generatedAt": "2026-12-31T00:16:52.414Z"
+}
