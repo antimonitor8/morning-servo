@@ -1,0 +1,500 @@
+{
+  "date": "2027-01-01",
+  "weekday": "Friday",
+  "sunday": false,
+  "number": 65,
+  "paper": "The Morning Servo",
+  "readMinutes": 3,
+  "stories": [],
+  "research": [
+    {
+      "headline": "One machine flies, walks and swims without changing shape",
+      "what": "Researchers built a drone that can fly, walk on land and paddle in water using the same body. Four lattice-like structures driven by five actuators redirect the rotors' airflow for flight control, then rotate to provide walking legs and swimming paddles. The drone took off from sand, low shrubs and water in tests.",
+      "why": "A single machine that moves across air, land and water could inspect or carry things through places that stop ordinary drones or ground robots.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.48680",
+      "source": "arXiv cs.RO",
+      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence"
+    },
+    {
+      "headline": "Robots given a sense of pain last longer before breaking",
+      "what": "Researchers gave robots two warning signals for each joint: one that says a joint is weak, and another that says the current movement is hurting it. The robots adjusted their motion to protect the painful joint while continuing their task. In simulation across eight kinds of joint damage, robots with this pain sense travelled 4 to 6 times farther before a joint failed than normal controllers.",
+      "why": "This could let robots keep working longer on worn or damaged parts instead of stopping, useful for machines doing hard, repetitive work.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.47391",
+      "source": "arXiv cs.RO",
+      "title": "Pain as a Common Interface Between Failure Models and Robot Policies"
+    },
+    {
+      "headline": "New test bench measures how robots handle wobbly block towers",
+      "what": "Researchers built a standard test using Jenga-style towers to see how robots handle tasks where every touch changes what can happen next. It includes 6,000 recorded human demonstrations and 6,000 simulated ones. The tests show many robots make real progress even when they do not finish the task, something simple pass-or-fail scores miss.",
+      "why": "A shared, reproducible test for long, fiddly two-handed tasks could help labs compare robot skills more fairly and spot partial progress.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.47800",
+      "source": "arXiv cs.RO",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation"
+    }
+  ],
+  "india": [
+    {
+      "headline": "AI startups raise $2.2 billion in 2026, four times last year",
+      "what": "Indian AI startups raised close to $2.2 billion in 2026, almost four times the previous year, nearing fintech funding levels. Three AI companies became unicorns, and Reliance, Adani, Amazon, Microsoft and Google announced combined investments of $290.5 billion in India led by AI and data centres.",
+      "why": "It marks AI as the central investment theme in India's tech sector, reversing a slowdown in startup funding and drawing large domestic and global capital into the country's AI infrastructure.",
+      "who": "Inc42; Indian AI startups and large conglomerates",
+      "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
+      "source": "Inc42",
+      "title": "2026 In 10 Charts: The Year AI Took Over Everything"
+    },
+    {
+      "headline": "Government names six Indian AI models for processing official documents",
+      "what": "The Ministry of Electronics and IT identified open-weight models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and GnAI that can be downloaded from the government's AIKosh platform and run on government-owned infrastructure. The ministry said foreign-hosted models could expose sensitive information to storage and processing outside government control.",
+      "why": "It gives government departments a local alternative to foreign AI services for drafting, summarising and translating official documents, reducing dependence on outside platforms for sensitive work.",
+      "who": "Ministry of Electronics and Information Technology",
+      "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+      "source": "Inc42",
+      "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives"
+    },
+    {
+      "headline": "Andhra Pradesh offers NVIDIA H100 GPUs at ₹100 an hour",
+      "what": "Students and startups in Andhra Pradesh can access NVIDIA H100 GPUs, high-performance chips used to train and run AI models, at ₹100 per hour. The initiative removes the large upfront cost of buying the hardware.",
+      "why": "It lowers the cost barrier for smaller developers and researchers to work with leading AI computing hardware, potentially widening participation in India's AI ecosystem outside large companies.",
+      "who": "Government of Andhra Pradesh",
+      "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+      "source": "Analytics India Magazine",
+      "title": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "China Physical AI Roundup: AI² Robotics Unveils AlphaBrain 2.0, Plus Xiaomi, Alibaba and ByteDance",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRE1LeF9mejNlOGhobUdjeVkxNEpvODZlVFJET25aWlJKUUltVS1kQ2Rjdi0waGJEdHlVNnFYZGlfN3hnUTgxQ3kxYlkzMmNLcDNRRnl0YVhfTUU0WGh2T3BTcGZBZzFmTDNScGxEaGF1MC1kX0VTMEpEeHFJeWNGY1Nkb3pTODhFeThVWTlweFFiZVQzX3dKZFlHU3paNTBHMEcyX1NZYjhUcXRLMVJQclVaeXhjNWlVeU5jSVlkUHVsSnlfSEdxaFM1RXBNeF9RYXUzLQ?oc=5",
+      "source": "AI Insider"
+    },
+    {
+      "kicker": "India",
+      "headline": "Investors warm to India’s robotics startups, but hurdles remain",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmkzczdRUmlaTGpSeVFTU0ZBOHZ0eFZ1ZHVOaVhnaHZYdV9WRE5WUzdWRXl2S3BRdVZaLXJ1dl9RdGZSMlk5MGdhV2xRTkJjN3pkYVFlMVdZUUNtaEdBdk9CSnBWRDMxSW9kT1pnaWJJcHhmcGJEWkxScmozWktabkkzZnZnV184NTllT21UT3gtbkJWSVJrQUZUMGJwSDF0YWhueVBnNVUtNGE3Ync4all2NNIBuAFBVV95cUxQUUxtMFFKRGxqNFdZcWJIUzVaNElINnhvM1k5MmVoZjFVc3J4MTRTb1pLWTQwaXh4bFFoZTNMS2NkSEdXWHRRX0NVYjVKT1FfUkxsYjM0ZmRCMGE4ckpOOXZTMlQ3QUE5TktCSmlSdmM0VkFNdG45UUtmSktVekhyWmZBUWNFZDV5a1lmZ2RwanBkRE1xYXZZWnpiMDRfVXpWRkN5MWtKTGpwQXI3UnZIX0lDYm9NNWpX?oc=5",
+      "source": "Livemint"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "CES 2027: Samsung’s Rumoured Humanoid, Intel’s Nova Lake, and Every Big Leak So Far",
+      "url": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Blind Texas Man Raises Safety Concerns About Tesla Robotaxis, Demands Changes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmxsMkpQckpfTnFBaWRLVEZscXdsZUl5ZFZFOUdnNnZONTlxdmdfMlZVcnh0eGMyQjdXdmVUbWcwNjBlMjV3ZUpPUldiV2dKMlNRQzgzN0FQdzRvQTlZLVRFOHg2RTFlVW05VGNkLWtpRktLeThfdzQ1aUNIZ3ppMUhqLVlGYkJ3WnIxaW5uYjhrQno3c2tCWFJ6NFh4X3NYYnJTWWlDVXA?oc=5",
+      "source": "Gadget Review"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "What ByteDance’s SeedWorld Preview Offers Robot-Agent Builders",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHNKTWp0OEFfUUdydFdINTlJTEhhYlhkdVZZSzlLNndzemh1b2NRdlNwY1poYnVCZjBwWHhHa0lSLVlTRTFubTV3dXo2alloRVJPSGljSXJOYlN3WTdKc3VqbloxUXhZOHR2X056LUloZXpVTnNtU0NOR0VldDdrQ1ZkTWo4OGtNeDBr?oc=5",
+      "source": "Forkast News"
+    },
+    {
+      "kicker": "AI",
+      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "CellRUA: A shared runtime for industrial robot-use agents",
+      "url": "https://arxiv.org/abs/2612.47752",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF8tVnBzVHI0WlJfQXZ3b1J6cUhBYmIyMEVWTjZJeW9lbk1wNkdteDBhX052c3NVdUpNRzREMC0zSEpKVi1WaXlKRllQZlU1b21sRzlId1RES3UzLUdNM0lWcnlCeXJlMU1mdWd0TUZHbHdZemlTeVhkMXp1N1M4NmdiVmdlM0NyeFJISW1jMWFfV3hBcUE4?oc=5",
+      "source": "TechCrunch"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 20,
+        "sector": "ai",
+        "company": "WhiteFiber",
+        "what": "AI data center infrastructure",
+        "round": "Debt",
+        "amount_usd_m": 200,
+        "amount_text": "$200M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFhGM3dQQzlVUTA5dHBQVGM0R2hTMkhwR04zeVh6X1VLVWZURGJmRFhGX2U1ZFVyLWM0UE9Ta2owbG81OURzcWladFBLNEZ0UFQ1QkNUdXA5LVQtanYteEVDcEJXNllZb3dUcnktcFZ5Q2dvQjUtMU02blpXYUVBelg4T3RTME9rbjhfbUJaQXRqNGRmZGo0NHZLZFgxS0R1c2lr?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 8,
+        "sector": "ai",
+        "company": "Terray",
+        "what": "Agentic AI drug discovery",
+        "round": "Series C",
+        "amount_usd_m": 157,
+        "amount_text": "$157M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN1FOUDVFNUw5SVRWbFB1Vm9rcGpBcUVTMlFOa0lQVURZWmlHYUVaSTdxREFMVXlwU0RiSlhwNGF4ZjhHdG1LSXBTeDd4TUszNW0zN2xueHpUU2V6Ri1VeHdqajRheFRXZzlTR1dLZGpNc2MzWUJBazBZNV9aUE5wb2lsb182QzFHM05sVjc1bzNBODBod1BhTTFzTXZMUHFpUTQxbzh3OVlDa21IWHV4bW9RY2tnWm9RX09Hc2xDbXE2dHFmSVEwZ3pfZFlkSXVTdTNkWHhkWldtU2oydFZYZkRoWkNlN1drcFdR?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 0,
+        "sector": "robotics",
+        "company": "Tiger Robot",
+        "what": "Humanoid robot joint actuators",
+        "round": "Funding",
+        "amount_usd_m": 150,
+        "amount_text": "$150M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGk0YUlDODh4YzIweXhPNEZQZlRSMGxtUFhQckpGVmdZcmV0MVZodHY1MFZZeWYyTzhrci1kaklBc01oX1hPbGZDMmVUeXRaMVM3MmFhbzNKYnBuSUtXbmVNZ0FKSWlQTkd1NWtBNTZFdVBJT3pHbmw4NUVMcnAyeWlYb2J5SU9xUXBSUk9MelZhc3Fy0gGUAUFVX3lxTE9YaTRhSUM4OHhjMjB5eE80RlBmVFIwbG1QWFBySkZWZ1lyZXQxVmh0djUwVll5ZjJPOGtyLWRqSUFzTWhfWE9sZkMyZVR5dFoxUzcyYWFvM0picG5JS1duZU1nQUpJaVBOR3U1a0E1NkV1UElPekdubDg1RUxycDJ5aVhvYnlJT3FRcFJST0x6VmFzcXI?oc=5",
+        "source": "Ventureburn"
+      },
+      {
+        "i": 9,
+        "sector": "ai",
+        "company": "Ellipsis Health",
+        "what": "AI-powered care management",
+        "round": "Funding",
+        "amount_usd_m": 70,
+        "amount_text": "$70M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2JZQnZvZTBST0pZN3BIZ29HeEQtdjZiV0dwZ04zX2RtYlNobC1PTWpyRTRoeUVOVlNQNjA4NGw2bDlRVTllNWk1MDhrbS0wVTRvbkxCS1VrX29KQVhyOGN2X1NyalF2U01GVmhlbTRsR0dMeXdXSzlSdEdwVUx2cGQ0MFBJM0lJQTh4TU1CSlJreFkzUmxJV3FVZ25fQmI5eElrd2hFMm15Wl9GMGtWS3JxdThRRU1Q?oc=5",
+        "source": "Digital Health News"
+      },
+      {
+        "i": 3,
+        "sector": "robotics",
+        "company": "Manifold AI",
+        "what": "World models for industrial robots",
+        "round": "Series A1",
+        "amount_usd_m": 45,
+        "amount_text": "$45M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUUpLWEc5bnBvWHpYamRCdDFXYXBfOTFBQzVwWGtsZ1JEcHZkZHFXa2dCVFctbEJkSHN3YWxIVHluNXJqbFU5UkxZNmFoYkZwY2pib0RkZVNVVXRpVlhLejhEdGphbmduNE1BeUUxTS1sOHpva2E5ZXRYREtIV0FlSGl5MUVoYjFzZ3F3ZTRESVFuQdIBkgFBVV95cUxOUUpLWEc5bnBvWHpYamRCdDFXYXBfOTFBQzVwWGtsZ1JEcHZkZHFXa2dCVFctbEJkSHN3YWxIVHluNXJqbFU5UkxZNmFoYkZwY2pib0RkZVNVVXRpVlhLejhEdGphbmduNE1BeUUxTS1sOHpva2E5ZXRYREtIV0FlSGl5MUVoYjFzZ3F3ZTRESVFuQQ?oc=5",
+        "source": "Ventureburn"
+      },
+      {
+        "i": 16,
+        "sector": "ai",
+        "company": "Zeno",
+        "what": "Legal AI startup",
+        "round": "Acquisition",
+        "amount_usd_m": 32.4,
+        "amount_text": "Up to €30M ($32.4M)",
+        "lead": "Wolters Kluwer",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnVpNTJJNnJVS0Zuem9hTW5zanlMV1ZUem83dl9rbkNPM1NpOHRkV0dZcmJxa05sOG9EX1VaTURDdGFiVVNnbHY1N2I3WENaejJpS1BCTllxemJ0ZmhsNlRRU1Z4Y3RVcUc0UG5YN3VmTEw2OGc0UjVzSkc1OHoyY1FQZGs4bmtWZmJnX2VIdkFYRWJVOUhFeDR4MnZwOUFzek9nN3lSYXIyOW5W?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 18,
+        "sector": "ai",
+        "company": "Sterling",
+        "what": "AI agents for investment portfolios",
+        "round": "Funding",
+        "amount_usd_m": 30,
+        "amount_text": "$30M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGhXYXJIQ3lnWURpNWI5VGNoMGdpYkQtMjNnNW43LTRZTHNUcGxyaFo4UjRaQXI4Q0RpSnk3dkVWeWE3VHhUREhMZks4ZTZ2dXByem83N2w4SW1TeUlvRExrOXhnVzFaN0ZxT29JbWFQRTRRVHpKODVkN2lpN3IwSTZJWnZLSUtyQ3M1Z0t4Mk42NHgtRU5vdTdXdzFrSW5HLV9kQ2ZSb01vd0h5RVI2VEoxYjNHa21yT1E?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 19,
+        "sector": "ai",
+        "company": "Earendil",
+        "what": "Open source AI harness Pi",
+        "round": "Funding",
+        "amount_usd_m": 25,
+        "amount_text": "$25M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2cwWWZiZDNBNmlBQVY4ejBvVDhpeWFQeS1ScFdWOVE0VVJSa0tJWUd1bUoyMENSNFBsaU00dmRSd2hQWmxzMmRCbm8zYkdBNGREbVFHWlZxb2I1d3VSdjBEbFUzX0drV0VobW9yMEVFMjFaQ1V4UWdjR2ZVLXJFQVVpYkhfTnk0WGN5TG1MQUlMcm9BNVc0UTFyeW41VWJENGgxMXJiRlI1NXpTc0p6TA?oc=5",
+        "source": "AI Insider"
+      },
+      {
+        "i": 21,
+        "sector": "ai",
+        "company": "AuxoAI",
+        "what": "Forward deployed AI services",
+        "round": "Series A",
+        "amount_usd_m": 20.7,
+        "amount_text": "$20.7M",
+        "lead": "NTTVC",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMm1UV3dvX3lUMnJCQkE3TXVyY29jbXhZbzV1VUFGWFRMU2hTZ1FxQmgwQVVLenNhcVJuSHRRSW8tVlR5bHZyNTVaanZfU0p1U3VXbldyYk5WU2ZqZnVqaklxb0F5WDJ4MzRtdHpoU0J6TkpCYWN0bnhXc2Rnb2plRkt2Rlp4ZUhEaDU4SndSTTFCTFBaLTFlMWxUYTJkU1pldUFwXzVCR2lBRjBqTkNCNXBJZHdjeGNEblpha2h6dEFYNFhrSVR6ZlBMQ0ltVHU3d1ZlQ1lkRnljYlpjYzJVbElMTkFnMUc5NmI5TExCLWo4Vkx0aHhvUXAxS0JXdzJfeHc?oc=5",
+        "source": "Dailyhunt"
+      },
+      {
+        "i": 2,
+        "sector": "robotics",
+        "company": "AerosoarX",
+        "what": "AI drone swarm software",
+        "round": "Funding",
+        "amount_usd_m": 15.1,
+        "amount_text": "$15.1M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNek5lX1BjMnE5dW12dHVFOUxFY3FhSmJsb2pIZUcyZ2xmQ1ctdHdMYmE5azNPd0NwdzNIU2dDOUJyZVFKNmNMOG50SUhwZnBYX2M2ZVo3VVNJUFJFYjNRTmxPQWttczlFOWdkTjFtX3BPb3d3SFFIYzVsUGh4d0s3MHdGbnNDN095WEMwYVUzeXpDNlZkczRYejg3Tk90aEE?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 15,
+        "sector": "ai",
+        "company": "Case45",
+        "what": "Precision oncology AI",
+        "round": "Funding",
+        "amount_usd_m": 8,
+        "amount_text": "$8M+",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJBOGJqWEFQWDRfbkNoSElGM1VfaHVPWFlBYXN2LUNyem1ubkVPQXd5RFRNeDdZSmVVUTNHU1B0TmlhU0FRUjBnUjZWd0lvaWJSbmNoWEtCMmR6cEZyYW1iaVNYc2FRbWZJV2g4anhlQUdDaDhjenhiSl9mRnZIN2dWam5TUQ?oc=5",
+        "source": "MobiHealthNews"
+      },
+      {
+        "i": 7,
+        "sector": "robotics",
+        "company": "CASBOT",
+        "what": "Humanoid robots",
+        "round": "Series A",
+        "amount_usd_m": 4.5,
+        "amount_text": "$4.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNSVEdvTWUyVjFoNFdhTXdmbGJGUDB5dHdEMzNoTW5Sa2ZoNEw2dDlYZ3RoMjJjVDZMSXA4bTRYZ2tMdXpCR2xMSThUcTVWNE5yTW9McUVPNmlfX3ZUenJCZnFqcHFuREVuZXdnQlFvZUNxbTRkZW5BTXQ2TVlqc3VBR3o2NmZ3WlZLdjhqemJ5ZDg?oc=5",
+        "source": "Dealroom"
+      },
+      {
+        "i": 13,
+        "sector": "robotics",
+        "company": "Nauticus Robotics",
+        "what": "Underwater robotics",
+        "round": "Debenture exchange",
+        "amount_usd_m": 2.5,
+        "amount_text": "$2.5M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcENSWWh2bTdjZFBNVHBaSUk0R0x0ajVQZEMzS0NGVlJZV2RBTmRhZkh0ZTE0VXEzM0FBYi1tUTJOaWotSzhETS16aVp5RXExYXJpOTNpTlZFLTAtT1IxSmZ0Q2x3Z0lBczhSeTd4V2pBSmRweXdPczJtVGdwVWh3aldIQWJfbWdsQ0ljTXRRU054NjI2MlYwbkZUcjNUTG9RMG9hcjhBYw?oc=5",
+        "source": "kalkine.com"
+      },
+      {
+        "i": 11,
+        "sector": "ai",
+        "company": "Drivers4Me",
+        "what": "Driver booking platform",
+        "round": "Pre-Series A",
+        "amount_usd_m": 2,
+        "amount_text": "$2M",
+        "lead": "Not disclosed",
+        "india": true,
+        "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+        "source": "Inc42"
+      },
+      {
+        "i": 24,
+        "sector": "ai",
+        "company": "Vocals",
+        "what": "Voice AI copilot for technicians",
+        "round": "Funding",
+        "amount_usd_m": 1.5,
+        "amount_text": "€1.3M ($1.5M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVpOUlRXZURpZGJ2WWZtejZyMHVPamhfT08tT0dNNlpiaVFHeVFHZURHUW9mOGhMUlo1bjhGY1hZZTIwcWx5MTFxZ1Jidlc4T1JrWDd3YjE2VlhOZ2w5bnB0MzUzZEM4Q21xajBxd1FfZk5LMFo2WkYtTjRrOFVnRmItbDFBOEJhUVQyTTl1LUFwZVcyN29ES1l2ckw1a3lFVlIza1dEb18yQWtDR2VqV2d2N1ByUmhOanUxWV9FcDBKWVRnQVFjSHhNNzdKaG0zZjVINDVnamI?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 25,
+        "sector": "ai",
+        "company": "intoDNA",
+        "what": "DNA damage and repair insights AI",
+        "round": "Funding",
+        "amount_usd_m": 1.1,
+        "amount_text": "€1M ($1.1M)",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQWcybFg4TFJOdkJwcUxwT0Frbl9xbHFWSUs3WU1mMjZOQmxpZ3ZxT1ZfRzdHUUNscHB5R2hTRmI2NE1BWEFla0xCR3Y3R09kMFJWcHE2aEFHUzNnaWZXQlhUN0ZwMHdSVzhKQzRrY2h0dUhhSXBLRlAwUUhrdWV6ZVZpSF9rQlBlZEZoeUtFNlVaeW1wdHk0VHVJUEhwOTFLYzZPa3dKbGZwU05rcmhMVllaa2N4bDBJdWlNWEkwS3g3dmFlcWJqMWhZMjFOY19pTVRvSEdCVVVsbEIxT3c?oc=5",
+        "source": "Google News: AI deals"
+      },
+      {
+        "i": 1,
+        "sector": "robotics",
+        "company": "MScape",
+        "what": "Robotics company funding (Pre-A and Series A)",
+        "round": "Pre-A and Series A",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGRvRUN6ajg3bFlWSXJ2SUIzYkc3UFEyYU5VQ1FNcE44V2MtMnRZZGIxMkVNSTdBTEtuNjJJalVVMHN1MUF3TDM3WEFoLWRDV2lacGQxRmRjTGZSNUE1WDFfeE1fbll5MF9ZZ24teTlPOTcyaUhVVDR3NkVneHpDd1dhSzVaSVdGejVwMTZFUGNKYjl4VlJOYU5EcTJlYkZZb2MzN2pvcmRZcml1Y19Cenozc2ZGNERrRmM5UlhCeHN2MlpOcm1ZSzBpeXFXMkE?oc=5",
+        "source": "Gasgoo"
+      },
+      {
+        "i": 4,
+        "sector": "ai",
+        "company": "Air Space Intelligence",
+        "what": "AI airspace management software",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "FAA",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYmFRanFRX3p6dDl5V2tRWnhkOFZlbUtGcXdrV3p4YkllNFJ5STd3LXkzNEdVenU5WTlDcTdnNXFKSUVGLWJtUEQxZVkzQmQ2c2FPUU5SbWwyWmFTd0IxY3dHSVdYVzJSOE9YcE9PZnJjS2s3NVd1MUVPNEJmZEZwOF9seW94STNlVFhvUHhjMXBER0JCUG80NGtXNzlWaUJUd2JXbER5Y1A4MVItZUQ1T0hBcHVTbTFaQ0VNc3djYWl0cmxkMFhPSWRBMWt2Wmd5cGZMN1FHRUxGYmhsaWNsLU9EWlJ2Q0xLLVNuWkpKY2tMYjBDb0Vj0gH8AUFVX3lxTFBVQ0NtMndoMmN2NGt2aTBURDFUWFlwc3h4RFNmWEJmQXRSckpUcVFJX3NIelFBTTl0UW41UEZLQjdmalpYV3UteVg4R0pZOUZTcURlNGNVSnRDYmRlTHNiLW9yVkpHMU1EUHZuUWJxSWRBanJGU1pUdU1pWTdYN1hCeWpVeERjNnEyMkd0UVZvN0pNNEU2VFQ2QnRfd0M1bFhGZkhjTUZEanBXSU5mdVZqZk1DeWZ5SEp5cVRmb25Tc2VQT3hkSVZRY296LVdaREJqTGduX05fS0hRN0p3T0tIajFIWmhidjkzMUFvOGZaZTlCQWhUWUtxQ3NWdQ?oc=5",
+        "source": "ET Enterprise AI"
+      },
+      {
+        "i": 6,
+        "sector": "robotics",
+        "company": "Acua Ocean",
+        "what": "Autonomous SWATH craft counter-drone defences",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVC1GaHI4aUFjNUNDMkdKNnpkdzVYRkNoQ3pxaFZ2Z3IyWkJaVHF5M05QSzNuNVZ6dFpHb3RGWFNadmVXQVp1YTVuYjFITlV0UGh6TWktN2pneElFT2ZqRU5qaDRBbUJMSzAyend1eUVmUEVjRUkyaTdWM1RhLWQ5U3lmR3JySnJjQVJDaHdHcXN0VzkxTG9IZE9NRmxGZ0pUbEHSAa8BQVVfeXFMUGNBbjgzODhWUVFTc0NSQjI2WUNiaXU2ck9aSzBUb0Ruc3pDcVJHT05RUjRRSGh5MkpFM3I5MFE4QUd0U1RTalByenIyYjc2LURrOHdPYlNxVkhPOWFKLUxHNERESU9oaTByWUp2YkZJMmZjc0I1cDNYSDRYazFBTHpMS2ZhUFVHbUdEZ0kwV0RHOWFrNnRsYVJnMkJrZ01RNEI0VThMUWVjelRMYWVmYw?oc=5",
+        "source": "Baird Maritime"
+      },
+      {
+        "i": 17,
+        "sector": "ai",
+        "company": "NuPlay AI",
+        "what": "Enterprise AI startup",
+        "round": "Funding",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "IndiGo Ventures",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemJIdzZSQTJDZ0I1d2hibDFLVTNieEdRNmFUUV9GVEx3T0NMTE1SQlhCZUxTR3NlNUpnUjhlT2VsdnJFTTlFRUNZdG5uUFgzTEFVQkNTNTFSSHBsbllibFNOUURSR1QwMEU0RHNkcFZHUWU0dnY5MmdhSVNKc04zcHJvREdHb0N4Y3M5OTQyUTR5c3FWcUxxUTdNY0VHdw?oc=5",
+        "source": "Whispers in the Corridors"
+      },
+      {
+        "i": 23,
+        "sector": "ai",
+        "company": "peopleIX",
+        "what": "AI workforce analytics",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "SD Worx",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOV9RSTdkMXpZTWVVMV9OY3BlTTdDRXF5OHFUMVE3aG15NG5sNFdxZ2o2b3pfeFVXX25HTVJHbkgyMHlNWDZPY0dLN3FHS2JHeGJudXNkbE8tT2dBSUZJbE92UFNBMmNiUmlKYVhoaUFfUUhWMFhmaG9pbzd5VFFaSnlla2RIRzAwZk5kTTNyTHVxQ1pleTJHQ0NCM0x4MU9IUzB3ZC1qTnpWcm5janR3ZEl2Z3F0MVE?oc=5",
+        "source": "Google News: AI deals"
+      }
+    ],
+    "totalUsdM": 765
+  },
+  "playground": [
+    {
+      "headline": "Christmas tree robot flees the cat using SLAM",
+      "body": "Builder yesotech mounted a Christmas tree on an omniwheel base and taught it to spot the household cat with DINOv2 vision, estimate depth, map the floor, and plot an escape route. The tree arrives when summoned and rolls away before the cat can climb it. The cat now seems unbothered by the whole arrangement.",
+      "why": "A self-driving, cat-evading Christmas tree shows mobile robot components getting cheap and flexible enough for one-off household mischief.",
+      "maker": "yesotech",
+      "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Paper cup strings become a silk-stringed musical instrument",
+      "body": "Stringraphy arrays paper cups on thirteen-meter silk strings, played with rosin-dusted gloves to make the strings judder and the cups resonate like a violin. The concept was invented in 1992 by Kazue Mizushima, and Trigraphy performs bass and soprano versions alongside guitar.",
+      "why": "It shows how very old childhood physics can be scaled and refined into a genuinely expressive acoustic instrument.",
+      "maker": "Trigraphy",
+      "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Long centipede robot climbs walls and survives lost footholds",
+      "body": "Researchers built a kilogram-scale robot with up to twelve legs tipped in passive microspine feet and tested it on slopes from 50 to 90 degrees. Longer bodies with more segments climbed steeper surfaces, recovered after losing attachments, and kept moving vertically even with gaits that could not hold the robot statically.",
+      "why": "It hints at a cheap, simple route to robust climbing based on many distributed contacts instead of careful quasi-static grip.",
+      "maker": "Massimiliano Iaschi and colleagues",
+      "url": "https://arxiv.org/abs/2612.48389",
+      "source": "arXiv cs.RO"
+    },
+    {
+      "headline": "Claude helps resurrect abandoned internet-of-things gadgets",
+      "body": "Builders are pairing coding agents with old cloud-locked hardware, like turning Amazon Echo devices into voice and speaker satellites for Home Assistant. One maker brought a wireless energy meter back to life by ripping out its cloud dependency, with Claude doing software work while the human handled soldering and PCB probing.",
+      "why": "It shows AI capable enough to help strip out proprietary cloud services and unlock perfectly good abandoned hardware.",
+      "maker": "Joe Rice-Jones, Kacper Grabowski and others",
+      "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+      "source": "Hackaday"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0219,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 3,
+        "inTokens": 23033,
+        "outTokens": 6085,
+        "cost": 0.0053,
+        "models": {
+          "anthropic/claude-haiku-5.5": 3
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 6361,
+        "outTokens": 431,
+        "cost": 0.0068,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 2824,
+        "outTokens": 449,
+        "cost": 0.0041,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 2677,
+        "outTokens": 2040,
+        "cost": 0.0013,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 3184,
+        "outTokens": 554,
+        "cost": 0.0043,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 163,
+    "unique": 143,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Tech Funding News",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2027-01-01T00:16:04.931Z"
+}
