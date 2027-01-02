@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-02",
+    "weekday": "Saturday",
+    "number": 66,
+    "lead": "Robot and drone makers turned to SPACs for capital in 2026",
+    "stories": 1,
+    "readMinutes": 5,
+    "costUsd": 0.0265
+  },
+  {
     "date": "2027-01-01",
     "weekday": "Friday",
     "number": 65,

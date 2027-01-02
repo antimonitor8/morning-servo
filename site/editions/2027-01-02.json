@@ -1,0 +1,372 @@
+{
+  "date": "2027-01-02",
+  "weekday": "Saturday",
+  "sunday": false,
+  "number": 66,
+  "paper": "The Morning Servo",
+  "readMinutes": 5,
+  "stories": [
+    {
+      "id": "5090f6b18d",
+      "section": "robotics",
+      "kicker": "Robotics",
+      "headline": "Robot and drone makers turned to SPACs for capital in 2026",
+      "takeaway": "Six robotics-related startups went public via shell-company mergers in 2026, the most since 2021. Smaller hardware firms see this as an easier route to fund big physical projects than venture capital.",
+      "deck": "Agility Robotics raised $365 million through its merger with a shell company and private investors.",
+      "body": [
+        "Six robotics-related startups in defense, space, and transportation went public through SPAC mergers in 2026, according to PitchBook. That is the highest number since 2021, when 18 did. Several more companies announced SPAC deals expected to close in 2027, including robotaxi developer May Mobility and self-driving truck firm PlusAI.",
+        "Humanoid robot maker Agility went public on Nasdaq in November after merging with Churchill Capital Corp XI, a SPAC. Agility raised $201 million from private investors and $164 million from the SPAC's public shareholders. Executives said the move helped fund a $300 million contract, its largest. Other companies using SPACs include autonomous freight firm Einride and cargo drone maker Elroy Air.",
+        "Many small hardware companies struggle to raise enough from venture capital because physical assets like machinery are costly and depreciate. A SPAC offers more predictable funding than a traditional IPO, which typically suits companies with far higher revenue. FORT Robotics reported about $16 million in trailing 12-month revenue before its planned 2027 SPAC, well below the roughly $800 million average for traditional IPOs."
+      ],
+      "why": "Public-market demand for capital-hungry robot makers signals which sectors, such as humanoids, drones, and autonomous trucks, are scaling commercially. Those deployments will likely drive new demand for egocentric training data across more diverse tasks and settings.",
+      "hard": "Most of these companies are still losing money and have yet to prove their products at larger scale, so the long-term payoff for investors remains uncertain.",
+      "terms": [
+        {
+          "term": "SPAC",
+          "meaning": "A shell company with no business of its own that merges with a private company to take it public."
+        },
+        {
+          "term": "IPO",
+          "meaning": "Initial public offering, the first sale of a company's shares on a public stock exchange."
+        },
+        {
+          "term": "PIPE",
+          "meaning": "Private investment in public equity, money committed by selected investors alongside a SPAC merger."
+        },
+        {
+          "term": "Reverse merger",
+          "meaning": "A private company goes public by combining with a company that is already listed."
+        }
+      ],
+      "tags": {
+        "industry": [
+          "Robotics",
+          "Defense"
+        ],
+        "task": [
+          "Funding analysis",
+          "Market trends"
+        ]
+      },
+      "score": 6,
+      "sources": [
+        {
+          "name": "TechCrunch Robotics",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRXWldFZUZ2eHpkelBnUjZ6YXE1cDVmelZqT2ZuVTNyVUhXaWpSc3NLblZDaDJ0VDR6T0FkQktLLVU4WFhKVXFKYk1vbVllYUctNEdmb3FQOHctREhsX05jWnZFMjBCMXMzVUs0UUl1bVhwdmdPZ2hYak5jZE13a2QzQ3JWb2M5emFNQlkxWXJ3NlotZ2Zj?oc=5"
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "headline": "One robot model can now reason and act in real time",
+      "what": "Researchers built a single robot control system that takes in text, images and video and decides, several times per second, whether to think through a step in words or to move a pair of robot arms. They trained it on 13,500 hours of recorded reasoning and robot demonstrations. In independent tests it was the highest-scoring freely available robot model on one benchmark and completed a bimanual task in 32 seconds, the fastest of 19 systems tested.",
+      "why": "Folding reasoning and motion into one model removes the usual delays of separate systems, which could make robots respond faster in real work.",
+      "who": "UC Berkeley, Stanford and collaborators, with Cianglu AI researchers",
+      "url": "https://arxiv.org/abs/2612.49210",
+      "source": "arXiv cs.RO",
+      "title": "Ora: Real-Time, Long-Context Robot Intelligence"
+    },
+    {
+      "headline": "A test of 150 everyday human skills shows humanoid robots are still far behind people",
+      "what": "Researchers drew on an assessment used for young children to build a checklist of 150 tasks covering thinking, communication and both fine and gross physical movement for a simulated humanoid robot. The best system they tested scored 54 percent overall.",
+      "why": "Having a shared yardstick based on human development makes it easier to see which everyday abilities robots still lack.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.50307",
+      "source": "arXiv cs.RO",
+      "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots"
+    },
+    {
+      "headline": "Robots struggle when goals or surroundings change mid-task",
+      "what": "Researchers created a benchmark that changes a robot's instructions or its environment partway through a task, then checks whether the robot keeps, revises or drops its earlier plan. Leading robot control models performed far worse when a change made a previously successful action no longer useful, and some failed when a revised goal made an earlier adjustment essential.",
+      "why": "Real workplaces and homes change constantly, so measuring how robots adapt to mid-task surprises matters for practical use.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.49708",
+      "source": "arXiv cs.RO",
+      "title": "RoGE: Benchmarking Robot Adaptation in a Changing World"
+    },
+    {
+      "headline": "Robot learns household tasks by reading about human demonstrations, not practicing",
+      "what": "Researchers built a robot agent that watches recorded human demonstrations once and turns them into a text knowledge base it can consult during new tasks. Using only camera images and no model training, it scored 93.2 percent on a household task leaderboard, the highest score there, including on 16 tasks that had no demonstrations at all.",
+      "why": "Learning from written summaries of demonstrations instead of simulation practice could make it cheaper and faster to teach robots new chores.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.49828",
+      "source": "arXiv cs.RO",
+      "title": "Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations"
+    },
+    {
+      "headline": "Robot teaches itself to build risky structures between real-world tests",
+      "what": "Researchers gave language model agents a working block-building controller and a physics simulator, and let them design new structures, study simulated failures and revise their code between physical trials. Unfamiliar structures that collapsed with the original controller were completed 15 out of 24 times by the revised programs, and two revised programs ran unchanged on a real robot arm, finishing 7 out of 12 risky builds.",
+      "why": "Robots that practice and improve themselves between real trials could extend their own abilities without engineers writing new code.",
+      "who": "Unknown",
+      "url": "https://arxiv.org/abs/2612.49850",
+      "source": "arXiv cs.RO",
+      "title": "What Can a Robot Teach Itself in Simulation Between Real-World Trials?"
+    }
+  ],
+  "india": [
+    {
+      "headline": "Zepto raises Rs 444 crore in pre-IPO placement led by Glade Brook",
+      "what": "Quick commerce company Zepto raised Rs 444.4 crore from 10 investors in the first tranche of a pre-IPO placement. The money reduces the fresh issue in its planned IPO from Rs 8,010 crore to Rs 7,565.6 crore.",
+      "why": "This is a funding event for a large consumer platform, but it does not involve AI or robotics.",
+      "who": "Zepto",
+      "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+      "source": "Inc42",
+      "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement"
+    },
+    {
+      "headline": "Adani commits $100 billion to AI data centres",
+      "what": "The Adani Group plans to invest $100 billion in AI data centres as one of five 'generational bets'. The group identified energy, infrastructure and AI as the new currency of national power.",
+      "why": "A large capital commitment to the physical infrastructure that AI models need to run, which could expand India's AI computing capacity.",
+      "who": "Adani Group",
+      "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+      "source": "YourStory",
+      "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres"
+    },
+    {
+      "headline": "Ashwini Vaishnaw warns AI models are creating new cyber threats",
+      "what": "Electronics and IT Minister Ashwini Vaishnaw said increasingly powerful AI models are creating a new category of cyber threats. He said existing security mechanisms may be exposed and digital systems may need their architecture rethought.",
+      "why": "Signals government thinking on how AI will force changes to India's cybersecurity approach and digital regulation.",
+      "who": "Ministry of Electronics and Information Technology",
+      "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+      "source": "YourStory",
+      "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw"
+    },
+    {
+      "headline": "AI startups in India raise nearly $2.19 billion in 2026",
+      "what": "AI startups raised nearly $2.19 billion in 2026, up from $559 million a year earlier. Inc42 began tracking AI as a separate sector in July 2025, partly explaining a fall in money counted as SaaS funding.",
+      "why": "Shows a sharp increase in investor money going to Indian AI companies even as broader enterprise software funding fell.",
+      "who": "Inc42",
+      "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+      "source": "Inc42",
+      "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026"
+    }
+  ],
+  "briefs": [
+    {
+      "kicker": "Robotics",
+      "headline": "Tesla's Optimus Gen 3 Robots Play Soccer, Demo Other Work Tasks",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHowdV9ncXZwV09VSFNDWU9ZMjV2eHJxN3BvZjZVcXJ2QVlyLWZqU19VSll1QTdlWnJVR2dUODIycjJyeEpjcHJsbkY4NXJ0bW1OYThUUVpCUGlLeFZ1dXRIYUdoVHNmVm51dmFtdnlWRWxOYXJnSWZTbjN1clROY1FTakhIbDVOb1lIX2ZEMzJQWElZbnh2dWVneWxNNWM?oc=5",
+      "source": "Gizmodo"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI"
+    },
+    {
+      "kicker": "AI",
+      "headline": "The Coming of Age for AI Coding Agents",
+      "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "kicker": "Elsewhere",
+      "headline": "Trump Confirms Drone Threat to Mar-a-Lago From Cuba",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91ejdjQ0hQVW5HLVJxMUoydmxzNHZXSURndkxvZG5kOGRIdEpzczNBNnU3aENkdkFKVzJDLXlDdDNrUk9VQ09nYmxYQ2lucjNuV1hMQlNRMk5kQWdLWjZ6SjVzOHhXNWRuY1RNN0JfaHJRUQ?oc=5",
+      "source": "BeritaJejaring.co.id"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Is your organization ready for robots?",
+      "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "source": "The Robot Report"
+    },
+    {
+      "kicker": "Robotics",
+      "headline": "Physical AI’s Next Act — Industry Leaders Share Their Predictions for 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaHJTSjRYQThyN0tYNFlHZTlYcXJXX0t4QjBBcXltQ0RYRFRxWElIWUNRb1o0dTVWbWg4S25JR0NIbEotWWtia1pxOFZCOVdrTWNWRlluVGVPaFNnMDF4VG92cWs5VWszS0VXTVBKdTJRMUh5clRCTjZaMW8xUkRTbmVaX0IxbEp4STMzWElNMHd3QU1GbnAwU2E5V3NPZTVMQjlraGQ0bkVoeFdIMHc?oc=5",
+      "source": "AI Insider"
+    }
+  ],
+  "money": {
+    "rounds": [
+      {
+        "i": 4,
+        "sector": "robotics",
+        "company": "Shield AI",
+        "what": "Autonomous military drone and AI pilot",
+        "round": "Acquisition",
+        "amount_usd_m": 5300,
+        "amount_text": "$5.3B",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3ZkVGlhZ3pPdWRlWWJvc1ZhQnZkY0JYZXRmaGVvWUtjREM0MkFBYWprN0pBZFdtSFBMN3lkOExlX1h0U3RZYno5aXdwMXlDTEt4UHhFNFd3QVNWVzlRREU2czR5N2hoSUlHUGNYRFZ6TGN4TDdEZlZNZXRzNXdidnhHd1JSSFdNVWhMVThyV2t6a0hHTVp4RmhVMUJ4WGtfUi1OeE9tM1E0LXVOQ3hkLVRFZTFhVzFxcWJlbHVyZnBBbzA1VWNqTG9QRl9Xa0h0c1RV?oc=5",
+        "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+        "i": 7,
+        "sector": "ai",
+        "company": "Actively",
+        "what": "AI startup",
+        "round": "Funding",
+        "amount_usd_m": 68,
+        "amount_text": "$68M",
+        "lead": "Not disclosed",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVi00bEhUNDF5YXlqUkptZmg2bHdTV3ptM0thakxWNnZ3WjBmTmN5MnNueHNYZkdxUW5TUkV5QVVER1VpT3BLdm9yWHg0MmlCaVRaRU9sa3BVOFdPZGNmZXFQU201b3RDeDF4Z3I5YUZEbmEyTFI0UXN3Mkl6Mm5pbXVyQ3QxWHVIRXFiTnlEb3BnWDFiZ2ZVemg0Wl9BN0hKVk5TMmE3VGZTLXZrNEVDcmdLRnVPQ1FPTHBlYzBGOA?oc=5",
+        "source": "NewsBytes"
+      },
+      {
+        "i": 1,
+        "sector": "ai",
+        "company": "Zepto",
+        "what": "Quick commerce company",
+        "round": "Pre-IPO placement",
+        "amount_usd_m": 50,
+        "amount_text": "₹444 Cr ($50M)",
+        "lead": "Glade Brook Capital",
+        "india": true,
+        "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+        "source": "Inc42"
+      },
+      {
+        "i": 3,
+        "sector": "ai",
+        "company": "DeepX",
+        "what": "AI chip developer",
+        "round": "Acquisition",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Hitachi Construction Machinery",
+        "india": false,
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXBsd0V6NGhLdEhMTGJaaml4bFg3VUw0ekM3UC1xZnJuLXg2Szc5d3ZQRTNlcjZvQ2RNUU5IbmxWYl9pUlgtV3BfdTJCSmgwSU15a3FjekpreWo5OEFVcGhHU2VqMDAxLXdkS1RxdDBWWW1xZUt4a0t4Ty0wRThIZjBaemxYOXRSdFMzdjZ3M0M5UU5qR2JkUlQzOXkycFRqWGJ0VFJhYmx5SGRQMUNjTS1vRU8?oc=5",
+        "source": "Industrial Vehicle Technology International"
+      },
+      {
+        "i": 6,
+        "sector": "ai",
+        "company": "Voicezen",
+        "what": "Conversational AI startup",
+        "round": "Strategic stake",
+        "amount_usd_m": null,
+        "amount_text": "Undisclosed",
+        "lead": "Airtel",
+        "india": true,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXNMaFRYcGZWNUZZWTU1bDJZQVo3LTZ1Y1FiRTRBLWlia0tMR1BaaU9pOHVQQVoxLVZlcXQwQjhrZHhJMjlaQ2RnWkkxSDRhSkZkX1FsUzNZN1RzNlFfTFpKWDM4SDAzOWtkSTF4MkFLNTFNTjNpaFJHMXltVFhVWnpWTFc5Vi1MeUM3dG5pOWE4cmlrdEJBRnVCSDkzYmd1ZUE?oc=5",
+        "source": "HT Tech"
+      }
+    ],
+    "totalUsdM": 5418
+  },
+  "playground": [
+    {
+      "headline": "Clamshell e-paper typewriter skips distractions and saves everything",
+      "body": "HVT Lab built a folding writing deck with a 4.26-inch e-paper display, an ESP32-S3 brain, and a 40-key mechanical keyboard. It doubles as a Bluetooth keyboard, autosaves to an SD card, and adds a glow with a rigid LED filament strip. WiFi mode lets you manage files from other computers.",
+      "why": "Shows how a focused single-purpose device can be assembled from accessible parts with full documentation.",
+      "maker": "HVT Lab",
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "source": "Hackaday"
+    },
+    {
+      "headline": "Armband lets you type with gestures while walking",
+      "body": "A maker called Almostinventor built a wearable text-entry device for times when a keyboard doesn't fit, like walking with AR glasses. The armband senses movements and turns them into words, aiming at practical text input away from a desk.",
+      "why": "Points toward less awkward input methods for wearables and heads-up computing.",
+      "maker": "Almostinventor",
+      "url": "https://www.hackster.io/news/this-armband-has-a-way-with-words-5f7d4dd03941",
+      "source": "Hackster.io"
+    },
+    {
+      "headline": "Real Linux kernel runs inside WebAssembly",
+      "body": "unkernel compiles an actual Linux kernel to WebAssembly, so syscalls run natively rather than through a full hardware emulator. Created by Pooya Parsa, it runs in browsers and also works server-side as a lightweight sandbox in Rust or Python.",
+      "why": "Makes disposable Linux micro-VMs cheap enough to spin up inside browsers or Cloudflare workers.",
+      "maker": "Pooya Parsa",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison"
+    },
+    {
+      "headline": "Drone sows wildflowers along a motorway junction",
+      "body": "A flying gardener drone scattered seeds on embankments at the M3 junction 9 in Hampshire to help turn the roadside into a wildflower meadow. The BBC and Portsmouth News both covered the planting.",
+      "why": "Suggests drones could quietly handle large-scale ecological plantings in awkward spots.",
+      "maker": "Unknown",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUdDNZS05jbUFEaDcxOEgxaEJZc2dodDcxeldhcHg1Zng1U0pyS2xsYjVJc091dWJLYUw2RkpLbjBwa0J6MkdzejFSUFptN2t6aEdBdE9xUWpjeHM?oc=5",
+      "source": "BBC"
+    }
+  ],
+  "think": null,
+  "cost": {
+    "usd": 0.0265,
+    "cap": 1,
+    "steps": {
+      "triage": {
+        "calls": 3,
+        "inTokens": 21110,
+        "outTokens": 5025,
+        "cost": 0.0046,
+        "models": {
+          "anthropic/claude-haiku-5.5": 3
+        }
+      },
+      "write": {
+        "calls": 1,
+        "inTokens": 2183,
+        "outTokens": 605,
+        "cost": 0.0035,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "india": {
+        "calls": 1,
+        "inTokens": 4222,
+        "outTokens": 487,
+        "cost": 0.0075,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "research": {
+        "calls": 1,
+        "inTokens": 5800,
+        "outTokens": 718,
+        "cost": 0.0071,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      },
+      "money": {
+        "calls": 1,
+        "inTokens": 1660,
+        "outTokens": 617,
+        "cost": 0.0005,
+        "models": {
+          "anthropic/claude-haiku-5.5": 1
+        }
+      },
+      "playground": {
+        "calls": 1,
+        "inTokens": 1497,
+        "outTokens": 488,
+        "cost": 0.0033,
+        "models": {
+          "deepseek/deepseek-v4-pro-0813": 1
+        }
+      }
+    }
+  },
+  "sources": {
+    "fetched": 138,
+    "unique": 121,
+    "feeds": 29,
+    "failedFeeds": [
+      "Import AI",
+      "Google DeepMind",
+      "r/robotics",
+      "r/LocalLLaMA",
+      "Show HN",
+      "Hacker News"
+    ]
+  },
+  "generatedAt": "2027-01-02T00:15:53.987Z"
+}
